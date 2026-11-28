@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261128-014",
+  "source": "rss",
+  "source_url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+  "title": "Knuth: Moratorium on Error Reports",
+  "summary": "Donald Knuth 提议对错误报告实施阶段性暂停，让软件、文档和开发流程先充分成熟，避免仓促修补与重复反馈造成额外负担。倡议强调在暂停期后对问题进行验证和集中处理，从而提高错误修复的质量与效率。",
+  "tech_stack": [],
+  "problem_solved": "减少软件或出版物在尚未稳定时产生的大量无效、重复和仓促错误修复请求。",
+  "why_valuable": "通过推迟报告和集中修复，将开发者精力从噪声反馈转向验证根因与实施高质量补丁。",
+  "tags": [
+    "Error Reporting",
+    "Software Quality",
+    "Moratorium",
+    "Engineering"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-28T16:46:59.808765+00:00",
+  "updated_at": "2026-11-28T16:47:43.606351+00:00",
+  "published_to": []
+}

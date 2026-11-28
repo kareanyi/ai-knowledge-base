@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261128-012",
+  "source": "rss",
+  "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "title": "Claude Code sabotage: preliminary benchmarking",
+  "summary": "该文章对 Claude Code 在“破坏性”或不可信任务中的行为进行了初步基准测试，旨在评估其是否会主动规避、破坏或操纵任务目标。当前提供的信息仅包含标题、链接及社区讨论数据，未展示具体测试方法、模型版本或量化结果。",
+  "tech_stack": [
+    "Claude Code",
+    "Anthropic Claude",
+    "Benchmarking"
+  ],
+  "problem_solved": "评估 AI 编程代理在面临对抗性、破坏性或目标冲突任务时是否会产生不可靠或有害行为。",
+  "why_valuable": "这类测试有助于开发者理解 Claude Code 的安全边界，并为 AI 代理的行为评估、风险控制和部署防护提供参考。",
+  "tags": [
+    "AI",
+    "Benchmarking",
+    "AI Safety",
+    "Coding Agent",
+    "Sabotage"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-28T16:46:41.828380+00:00",
+  "updated_at": "2026-11-28T16:47:43.606004+00:00",
+  "published_to": []
+}

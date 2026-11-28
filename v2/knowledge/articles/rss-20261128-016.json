@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261128-016",
+  "source": "rss",
+  "source_url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+  "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+  "summary": "Google Research 介绍了 DeepCrossAttention，通过重新设计 Transformer 的残差连接，在保持可比模型质量的同时将训练或推理速度提升最高约 3 倍。该方法旨在降低 Transformer 架构的计算开销，并提升大规模模型的效率。",
+  "tech_stack": [
+    "Transformer",
+    "DeepCrossAttention",
+    "Residual Connections",
+    "PyTorch",
+    "Large Language Models"
+  ],
+  "problem_solved": "解决传统 Transformer 残差连接导致的计算效率瓶颈，在不明显牺牲模型质量的情况下加速模型训练和推理。",
+  "why_valuable": "更高效的 Transformer 实现可以降低大模型训练与部署的时间和资源成本，同时保持现有模型质量标准。",
+  "tags": [
+    "Transformer",
+    "DeepLearning",
+    "ModelEfficiency",
+    "Attention",
+    "AI"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-11-28T16:47:18.497738+00:00",
+  "updated_at": "2026-11-28T16:47:43.606673+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261128-007",
+  "source": "rss",
+  "source_url": "https://github.com/MVS-sysgen/sysgen",
+  "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+  "summary": "该项目提供 IBM MVS 3.8j Community Edition 的相关源码与资料，旨在复现和维护一款已有约 52 年历史的大型机操作系统。MVS 3.8j 原本运行于 IBM System/360、System/370 等大型计算平台，该社区版本让用户能够研究、构建并体验这一历史操作系统。",
+  "tech_stack": [
+    "IBM MVS",
+    "IBM System/370",
+    "Mainframe Assembly",
+    "GitHub"
+  ],
+  "problem_solved": "通过开源并重建 IBM MVS 3.8j，使用户能够安装、研究和体验经典大型机操作系统及其历史运行环境。",
+  "why_valuable": "它为操作系统、汇编语言和大型机历史的教学与研究提供了可运行、可深入分析的实践平台，也保存了重要的计算机软件遗产。",
+  "tags": [
+    "MVS",
+    "Mainframe",
+    "Legacy OS",
+    "Open Source",
+    "Computer History"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-28T16:46:08.578981+00:00",
+  "updated_at": "2026-11-28T16:47:43.605133+00:00",
+  "published_to": []
+}

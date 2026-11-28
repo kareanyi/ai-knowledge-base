@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261128-001",
+  "source": "rss",
+  "source_url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+  "title": "If AI takes every job who will buy things?",
+  "summary": "文章探讨一个假设性的经济问题：如果 AI 和自动化取代绝大多数工作，劳动者的收入来源将随之消失，进而可能削弱社会购买力和消费需求。核心在于审视技术性失业、收入分配与未来商品需求之间的联系，但现有内容未包含文章正文或具体政策主张。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Automation"
+  ],
+  "problem_solved": "分析 AI 全面取代就业后可能出现的收入下降、消费需求萎缩及经济循环失衡问题。",
+  "why_valuable": "它促使决策者提前思考技术性失业的分配效应，以及全民基本收入、机器人税等潜在应对机制的必要性。",
+  "tags": [
+    "AI",
+    "Automation",
+    "Employment",
+    "Economics",
+    "Universal Basic Income"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-11-28T16:45:39.060975+00:00",
+  "updated_at": "2026-11-28T16:47:43.596558+00:00",
+  "published_to": []
+}

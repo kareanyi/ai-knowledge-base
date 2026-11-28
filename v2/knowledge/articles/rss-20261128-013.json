@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261128-013",
+  "source": "rss",
+  "source_url": "https://www.filfre.net/2026/11/diablo-ii/",
+  "title": "Diablo II",
+  "summary": "这是一篇围绕经典动作角色扮演游戏《Diablo II》的技术回顾，预期重点分析其游戏引擎、程序实现与系统设计。当前输入仅包含标题、链接及 Hacker News 讨论元数据，未提供文章正文，因此无法确认具体案例和结论。",
+  "tech_stack": [
+    "C++",
+    "DirectX",
+    "Game Engine",
+    "Reverse Engineering"
+  ],
+  "problem_solved": "通过剖析《Diablo II》的技术实现，帮助读者理解经典商业游戏引擎与交互系统的设计方法。",
+  "why_valuable": "对游戏开发、引擎研究和数字游戏史爱好者而言，它能连接经典游戏的历史背景与底层技术细节。",
+  "tags": [
+    "Game Development",
+    "Game Engine",
+    "Diablo II",
+    "Reverse Engineering",
+    "Game History"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-28T16:46:48.073983+00:00",
+  "updated_at": "2026-11-28T16:47:43.606165+00:00",
+  "published_to": []
+}

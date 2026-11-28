@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261128-010",
+  "source": "rss",
+  "source_url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+  "title": "Audible removes download option for purchased audiobooks",
+  "summary": "文章讨论 Audible 取消了用户已购买有声书的下载选项，购书者可能无法再通过应用获取可离线收听的文件。该变化涉及数字内容所有权、DRM 限制和平台兼容性，并引发了用户对消费权益及服务变更的讨论。",
+  "tech_stack": [
+    "Audible",
+    "Audiobook DRM",
+    "Mobile Apps",
+    "Offline Streaming"
+  ],
+  "problem_solved": "揭示流媒体平台在用户购买数字内容后仍可限制下载和离线使用权所带来的消费者权益问题。",
+  "why_valuable": "它提醒数字内容购买者区分“购买许可”和“拥有可下载文件”，并推动平台提供更透明、更公平的内容访问政策。",
+  "tags": [
+    "Digital Rights",
+    "DRM",
+    "Audiobooks",
+    "Consumer Rights",
+    "Platform Lock-in"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-28T16:46:22.657115+00:00",
+  "updated_at": "2026-11-28T16:47:43.605677+00:00",
+  "published_to": []
+}

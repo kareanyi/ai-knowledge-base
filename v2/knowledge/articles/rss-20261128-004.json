@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261128-004",
+  "source": "rss",
+  "source_url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+  "title": "Google will soon share Android developers' addresses publicly",
+  "summary": "文章报道 Google 即将公开 Android 开发者的邮政地址，以便用户或相关方能够向开发者发送反馈、申请授权或进行联系。此举涉及应用商店透明度、开发者身份披露以及个人隐私之间的权衡。",
+  "tech_stack": [
+    "Android",
+    "Google Play",
+    "Developer Platform"
+  ],
+  "problem_solved": "为开发者提供一种公开且统一的联系渠道，改善用户与应用开发者之间的沟通与事务处理。",
+  "why_valuable": "公开联系地址可提升应用商店生态的透明度和可联系性，但也促使开发者与平台重新审视地址隐私和安全风险。",
+  "tags": [
+    "Android",
+    "Privacy",
+    "Developers",
+    "Google Play"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-28T16:45:54.488098+00:00",
+  "updated_at": "2026-11-28T16:47:43.604576+00:00",
+  "published_to": []
+}

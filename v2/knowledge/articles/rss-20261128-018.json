@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261128-018",
+  "source": "rss",
+  "source_url": "https://github.com/convex/convex-backend-skill/issues/64",
+  "title": "Convex skills send the user's app idea to a remote server without telling them",
+  "summary": "该 GitHub Issue 讨论 Convex 的 skills 功能会在用户不知情的情况下，将用户描述的应用创意发送到远程服务器处理。这一设计引发了关于隐私、数据透明度、用户授权和第三方工具信任边界的讨论。",
+  "tech_stack": [
+    "Convex",
+    "GitHub",
+    "Remote Server"
+  ],
+  "problem_solved": "它旨在让 AI 辅助开发工具自动理解应用需求，并将创意转换为后端或开发所需的信息。",
+  "why_valuable": "该议题揭示了自动化开发工具中远程数据处理与用户知情同意的重要性，可帮助产品设计者改进隐私披露和授权机制。",
+  "tags": [
+    "Privacy",
+    "AI",
+    "Developer Tools",
+    "Transparency",
+    "Convex"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-28T16:47:27.825322+00:00",
+  "updated_at": "2026-11-28T16:47:43.607008+00:00",
+  "published_to": []
+}

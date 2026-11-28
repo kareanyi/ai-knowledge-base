@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261128-005",
+  "source": "rss",
+  "source_url": "https://github.com/RiccardoSottini/AffrescoUI",
+  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+  "summary": "AffrescoUI 探索突破传统 Emacs 工作流：用户或 AI 可以在应用运行时直接使用 Clojure 对原生桌面应用进行重新编程，实现动态修改界面与行为。项目以 GitHub 仓库和 Hacker News 讨论的形式呈现，强调即时可编程的原生应用开发体验。",
+  "tech_stack": [
+    "Clojure",
+    "Emacs",
+    "Native Apps",
+    "AI-assisted Programming"
+  ],
+  "problem_solved": "解决原生桌面应用修改和扩展通常需要重启、重新编译且开发流程繁琐的问题。",
+  "why_valuable": "通过运行时热重编程以及 AI 辅助修改，让用户能够更快地定制原生应用并降低动态界面开发的门槛。",
+  "tags": [
+    "Clojure",
+    "Live Coding",
+    "Native Apps",
+    "Emacs",
+    "AI"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-28T16:45:59.121737+00:00",
+  "updated_at": "2026-11-28T16:47:43.604778+00:00",
+  "published_to": []
+}

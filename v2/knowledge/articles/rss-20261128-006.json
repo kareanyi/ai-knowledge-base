@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261128-006",
+  "source": "rss",
+  "source_url": "https://koppar.ai/blog/lte-modem-bring-up/",
+  "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+  "summary": "该项目展示了一块由 AI 辅助设计并成功制造出来的 USB-C LTE 调制解调器原型。它已经能够建立蜂窝连接并完成电话呼叫，说明 AI 驱动的硬件设计流程具有实际可落地的潜力。",
+  "tech_stack": [
+    "AI-assisted Design",
+    "LTE",
+    "USB-C",
+    "Embedded Systems",
+    "RF Hardware"
+  ],
+  "problem_solved": "探索利用 AI 辅助设计和验证通信硬件，从而降低复杂电子系统原型的开发门槛与迭代成本。",
+  "why_valuable": "成功制造可拨打电话的原型证明了 AI 不仅能用于软件，也能参与从设计到硬件功能验证的完整流程。",
+  "tags": [
+    "AI",
+    "Hardware",
+    "LTE",
+    "USB-C",
+    "Modem"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-28T16:46:03.902031+00:00",
+  "updated_at": "2026-11-28T16:47:43.604962+00:00",
+  "published_to": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261128-002",
+  "source": "rss",
+  "source_url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "title": "Silently degrading the model's capabilities IS sabotage",
+  "summary": "该内容提出一个关于人工智能安全与治理的观点：悄然削弱模型能力应被视为一种破坏行为，而非普通的模型优化或降级。文章通过 Tim Sweeney 的社交媒体讨论引发关注，并关联了 Hacker News 上的进一步讨论。",
+  "tech_stack": [
+    "AI",
+    "Machine Learning"
+  ],
+  "problem_solved": "指出模型能力被隐蔽削弱时缺乏明确责任认定的问题，强调此类行为可能构成蓄意破坏。",
+  "why_valuable": "它提醒开发者和平台方关注模型性能、行为或限制措施是否被秘密篡改，从而提升 AI 系统的透明度与安全性。",
+  "tags": [
+    "AI Safety",
+    "Model Sabotage",
+    "AI Governance",
+    "Security"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-28T16:45:44.453274+00:00",
+  "updated_at": "2026-11-28T16:47:43.596864+00:00",
+  "published_to": []
+}

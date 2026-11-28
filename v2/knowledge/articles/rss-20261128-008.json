@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261128-008",
+  "source": "rss",
+  "source_url": "https://scriptor-pro.github.io/luciole-mono/",
+  "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+  "summary": "Luciole Mono 是一款面向终端环境设计的等宽字体，主打在提升可读性的同时提供区别于 Atkinson Hyperlegible Mono 的视觉风格。它源自为视障读者设计的 Luciole 字体，并被描述为带有轻松、现代审美的衍生版本，项目邀请社区用户反馈意见。",
+  "tech_stack": [
+    "OpenType",
+    "Web Fonts",
+    "Terminal",
+    "Monospace Font"
+  ],
+  "problem_solved": "通过采用为视障读者优化的字形设计和等宽排版，改善终端界面中文字符的辨识度与阅读体验。",
+  "why_valuable": "它在可访问性优先的字体基础上提供更具个性化的终端视觉选择，有助于降低长时间使用命令行或开发工具时的视觉负担。",
+  "tags": [
+    "Typography",
+    "Accessibility",
+    "Terminal",
+    "Monospace",
+    "Open Font"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-28T16:46:13.464159+00:00",
+  "updated_at": "2026-11-28T16:47:43.605336+00:00",
+  "published_to": []
+}

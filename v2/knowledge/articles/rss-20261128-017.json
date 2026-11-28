@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261128-017",
+  "source": "rss",
+  "source_url": "https://tabernet.es/",
+  "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+  "summary": "Tabernetes 是一个实验性 Kubernetes 集群项目，将浏览器标签页作为集群节点，利用用户日常打开的多个标签页模拟分布式计算资源。项目探索了浏览器环境参与容器编排与集群管理的可能性，为低成本、客户端侧的集群实验提供了新思路。",
+  "tech_stack": [
+    "Kubernetes",
+    "Browser Extensions",
+    "JavaScript",
+    "Distributed Systems"
+  ],
+  "problem_solved": "通过把浏览器标签页抽象为 Kubernetes 节点，让开发者无需专用服务器即可搭建和试验多节点集群。",
+  "why_valuable": "它降低了 Kubernetes 集群实验与演示的门槛，并展示了浏览器作为分布式计算节点这一具有创新性的架构方向。",
+  "tags": [
+    "Kubernetes",
+    "Browser",
+    "Distributed Systems",
+    "Cluster",
+    "WebAssembly"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-28T16:47:23.632924+00:00",
+  "updated_at": "2026-11-28T16:47:43.606841+00:00",
+  "published_to": []
+}
