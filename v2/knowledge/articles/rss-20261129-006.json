@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261129-006",
+  "source": "rss",
+  "source_url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+  "title": "Your family should have a shared two-factor authentication code",
+  "summary": "文章提出一个观点：家庭成员应当共享同一个双因素认证（2FA）验证码，而不是各自注册独立账号。这暗示了围绕 TOTP 验证码轮换、家庭账户托管与凭据共享的设计思路，同时也触及了安全边界与共享密钥所带来的风险。内容以个人博客文章形式发布，并在 Hacker News 社区引发讨论（122 分、38 条评论）。",
+  "tech_stack": [
+    "TOTP",
+    "Authenticator Apps",
+    "Passkeys",
+    "OAuth",
+    "Hardware Security Keys"
+  ],
+  "problem_solved": "解决家庭成员共同使用同一在线服务时，需要重复注册账号、难以统一管理多因素认证凭据的问题，让 2FA 码可以在家庭内部安全共享和轮换。",
+  "why_valuable": "它把常被忽视的家庭级账号与凭据管理问题提出来，为多用户共享服务设计了一种更实用、更少摩擦的双因素认证交互方式，同时促使人们重新审视验证码共享带来的安全与隐私权衡。",
+  "tags": [
+    "Security",
+    "Two-Factor Authentication",
+    "Credential Sharing",
+    "Identity",
+    "Family"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-29T16:52:36.923787+00:00",
+  "updated_at": "2026-11-29T16:54:49.887487+00:00",
+  "published_to": []
+}

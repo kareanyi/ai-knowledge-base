@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261129-019",
+  "source": "rss",
+  "source_url": "https://tinysfo.com/",
+  "title": "Show HN: I made a tiny live replica of SFO",
+  "summary": "这是一个运行于浏览器中的旧金山国际机场（SFO）实时微缩复刻项目，集成了实时航班、空中交通管制、定制涂装、AirTrain、BART 等元素。项目由一位湾区居民制作，旨在通过熟悉的机场细节和彩蛋向故乡致敬，并为用户提供互动探索体验。",
+  "tech_stack": [
+    "Browser JavaScript",
+    "Real-time WebSockets/SSE",
+    "Live Flight Data APIs",
+    "Map and Interactive Rendering"
+  ],
+  "problem_solved": "通过浏览器中的交互式实时机场模拟，让用户直观查看航班动态、交通管制和机场交通系统。",
+  "why_valuable": "它将航空数据、实时仿真与个人化内容结合，既提供实用的机场动态可视化，也具备很高的娱乐和文化纪念价值。",
+  "tags": [
+    "Web Simulation",
+    "Live Tracking",
+    "Aviation",
+    "SFO",
+    "Interactive Map"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-11-29T16:54:38.739790+00:00",
+  "updated_at": "2026-11-29T16:54:49.888482+00:00",
+  "published_to": []
+}

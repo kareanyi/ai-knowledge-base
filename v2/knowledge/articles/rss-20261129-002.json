@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261129-002",
+  "source": "rss",
+  "source_url": "https://github.com/sctplab/usrsctp",
+  "title": "A portable SCTP userland stack",
+  "summary": "usrsctp 是一个可移植的用户态 SCTP 协议栈，用于在用户空间提供 SCTP 传输能力，而无需依赖操作系统的内核网络协议栈。项目支持将 SCTP 集成到应用程序、模拟器及跨平台网络环境中，并可通过标准套接字接口进行使用。",
+  "tech_stack": [
+    "C",
+    "SCTP",
+    "User-space Networking",
+    "BSD Sockets"
+  ],
+  "problem_solved": "解决应用程序或跨平台环境缺少灵活、可移植且无需内核修改的 SCTP 协议实现的问题。",
+  "why_valuable": "它降低了 SCTP 的移植和集成门槛，便于在用户态测试、仿真及构建专用网络应用。",
+  "tags": [
+    "SCTP",
+    "Networking",
+    "User-space",
+    "Portable",
+    "Open Source"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-29T16:51:55.264351+00:00",
+  "updated_at": "2026-11-29T16:54:49.881715+00:00",
+  "published_to": []
+}

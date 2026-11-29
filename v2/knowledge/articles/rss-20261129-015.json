@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261129-015",
+  "source": "rss",
+  "source_url": "https://github.com/dwmkerr/hacker-laws",
+  "title": "Hacker Laws",
+  "summary": "Hacker Laws 是一个汇集软件工程与计算机科学领域经验法则、原则和常见陷阱的开源知识库，涵盖缓存、分布式系统、代码审查及系统设计等主题。项目通过简洁、可复用的定律帮助开发者理解复杂决策，并在团队沟通和技术面试中提供共同语言。",
+  "tech_stack": [
+    "Markdown",
+    "GitHub"
+  ],
+  "problem_solved": "将软件工程中的隐性经验整理成易于查阅和复用的原则性知识，降低理解复杂技术决策与常见工程陷阱的成本。",
+  "why_valuable": "这些法则能够为架构设计、故障排查和团队协作提供经过实践检验的思考框架，并快速建立对软件工程常见规律的系统认知。",
+  "tags": [
+    "Software Engineering",
+    "Best Practices",
+    "Developer Reference",
+    "Computer Science",
+    "Open Source"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-11-29T16:54:15.792744+00:00",
+  "updated_at": "2026-11-29T16:54:49.888185+00:00",
+  "published_to": []
+}

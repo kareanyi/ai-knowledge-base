@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261129-017",
+  "source": "rss",
+  "source_url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+  "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+  "summary": "文章讨论了 WordPress 站点大量运行已停止维护（EOL）的 PHP 版本这一安全隐患，并指出到 1 月将有超过 50% 的 WordPress 站点受到影响。重点在于推动站点及时升级 PHP、采用受支持的版本，以减少兼容性、性能及安全风险。",
+  "tech_stack": [
+    "PHP",
+    "WordPress"
+  ],
+  "problem_solved": "揭示并推动解决 WordPress 站点使用已停止支持的 PHP 版本所导致的兼容性、性能和安全风险。",
+  "why_valuable": "过时的 PHP 版本会降低站点安全性、稳定性及可维护性，及时升级对于保护大量 WordPress 网站和降低运维风险至关重要。",
+  "tags": [
+    "WordPress",
+    "PHP",
+    "Security",
+    "Maintenance",
+    "WebServer"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-29T16:54:28.840619+00:00",
+  "updated_at": "2026-11-29T16:54:49.888371+00:00",
+  "published_to": []
+}

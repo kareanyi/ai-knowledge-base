@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261129-012",
+  "source": "rss",
+  "source_url": "http://telecom.csail.mit.edu/judy-sammel.html",
+  "title": "Get a Cable Modem Go to Jail (1999)",
+  "summary": "该内容指向一篇发表于 1999 年的文章，标题以 Cable Modem 和“进监狱”的戏剧化表达探讨早期宽带接入相关问题。文章托管于 MIT CSAIL 的电信研究页面，并带有 Hacker News 讨论记录，呈现了网络文化与技术史的传播脉络。",
+  "tech_stack": [
+    "Cable Modem",
+    "TCP/IP",
+    "HTML",
+    "宽带接入"
+  ],
+  "problem_solved": "文章围绕 1990 年代末有线调制解调器服务的接入、运营或相关法律争议展开讨论。",
+  "why_valuable": "它保留了互联网早期宽带发展与网络社区讨论的历史记录，有助于理解现代宽带接入服务的演变。",
+  "tags": [
+    "Internet History",
+    "Broadband",
+    "Cable Modem",
+    "Telecom",
+    "Hacker News"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-29T16:53:54.317822+00:00",
+  "updated_at": "2026-11-29T16:54:49.887974+00:00",
+  "published_to": []
+}

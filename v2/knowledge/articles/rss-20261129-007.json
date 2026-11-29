@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261129-007",
+  "source": "rss",
+  "source_url": "https://github.com/abedegno/borland-reborn",
+  "title": "Borland's DOS compilers, rebuilt from their own binaries",
+  "summary": "该项目尝试利用 Borland DOS 编译器自身的二进制文件，通过逆向分析和重新实现来重建这些历史编译器。其目标是复现或改进经典的 DOS 编程工具链，并为研究早期编译器实现及软件遗产保存提供可维护的源码基础。",
+  "tech_stack": [
+    "DOS",
+    "x86 Assembly",
+    "Turbo Pascal",
+    "Turbo C",
+    "Reverse Engineering"
+  ],
+  "problem_solved": "它解决了历史 Borland DOS 编译器因专有、闭源且逐渐老旧而难以维护、研究和继续使用的问题。",
+  "why_valuable": "重建后的源码能够揭示早期编译器设计细节，支持兼容性修复、跨平台移植，并降低依赖已消失专有工具链的风险。",
+  "tags": [
+    "Reverse Engineering",
+    "DOS",
+    "Compilers",
+    "Legacy Software",
+    "Software Archaeology"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-11-29T16:52:54.907461+00:00",
+  "updated_at": "2026-11-29T16:54:49.887571+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261129-003",
+  "source": "rss",
+  "source_url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+  "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+  "summary": "文章探讨 Perplexity 与 Cloudflare 的决策模型是否在内容排序、网络服务或信息处理过程中存在对中国相关信息的偏见。其核心价值在于审视主流 AI 搜索与网络基础设施背后的排序机制，以及这种机制可能造成的地域或文化偏差。",
+  "tech_stack": [
+    "Perplexity",
+    "Cloudflare",
+    "AI Search",
+    "Ranking Algorithms",
+    "Bias Evaluation"
+  ],
+  "problem_solved": "揭示并评估 Perplexity 和 Cloudflare 的模型与决策机制可能对中国相关内容产生的偏见。",
+  "why_valuable": "对 AI 搜索和网络服务中的地域、文化及政治偏见进行独立审视，有助于提升平台决策的透明性与公平性。",
+  "tags": [
+    "AI Bias",
+    "Search Ranking",
+    "Perplexity",
+    "Cloudflare",
+    "Algorithmic Fairness"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-29T16:52:04.067760+00:00",
+  "updated_at": "2026-11-29T16:54:49.881831+00:00",
+  "published_to": []
+}

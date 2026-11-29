@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261129-018",
+  "source": "rss",
+  "source_url": "https://github.com/pocketbase/pocketbase/issues/7872",
+  "title": "PocketBase has moved off GitHub",
+  "summary": "PocketBase 宣布将项目开发或主要活动从 GitHub 迁移，相关的迁移说明发布在 GitHub Issue #7872，并引发 Hacker News 社区的广泛讨论。现有内容未提供迁移目标、具体原因及后续贡献流程。",
+  "tech_stack": [
+    "PocketBase",
+    "Go",
+    "GitHub",
+    "Hacker News"
+  ],
+  "problem_solved": "通过调整项目托管与协作平台，PocketBase 可以改变 issue、代码讨论和社区贡献的管理方式，以适应项目及开发者的新需求。",
+  "why_valuable": "此次迁移直接影响 PocketBase 用户的追踪、反馈和参与方式，也有助于开发者了解该项目未来的维护与社区治理方向。",
+  "tags": [
+    "PocketBase",
+    "Open Source",
+    "GitHub",
+    "Migration",
+    "Developer Tools"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-29T16:54:33.071884+00:00",
+  "updated_at": "2026-11-29T16:54:49.888430+00:00",
+  "published_to": []
+}

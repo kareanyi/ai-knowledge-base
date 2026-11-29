@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261129-008",
+  "source": "rss",
+  "source_url": "https://danilafe.com/blog/verifiable_language/",
+  "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+  "summary": "这篇文章探讨如何设计一种既能进入主流开发场景、又具备形式化可验证性的编程语言。文章重点关注语言规范、类型系统、证明与编译器实现之间的一致性，以及形式化方法在真实软件开发中的落地挑战。",
+  "tech_stack": [
+    "Formal Verification",
+    "Proof Assistants",
+    "Dependent Types",
+    "Type Systems",
+    "Verified Compilers"
+  ],
+  "problem_solved": "解决传统编程语言难以对语义、规范和实现进行端到端形式化验证的问题，并探索兼顾可靠性与实用性的语言设计路径。",
+  "why_valuable": "为构建可用于关键系统的可验证编程语言提供设计思路，推动软件正确性从测试和代码审查转向数学证明。",
+  "tags": [
+    "Formal Verification",
+    "Programming Languages",
+    "Theorem Provers",
+    "Type Systems",
+    "Language Design"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-29T16:53:17.595448+00:00",
+  "updated_at": "2026-11-29T16:54:49.887661+00:00",
+  "published_to": []
+}

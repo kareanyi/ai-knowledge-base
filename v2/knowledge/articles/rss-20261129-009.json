@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261129-009",
+  "source": "rss",
+  "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "summary": "该 GitHub Issue 讨论 Google Antigravity CLI 的 ACP（Agent Client Protocol）在使用 custom-agent 模式时，每 token 消耗约 4 倍配额的问题。问题可能表明自定义代理的调用链或计费机制存在额外开销，并引发社区对配额消耗、透明度与优化方式的关注。",
+  "tech_stack": [
+    "Google Antigravity CLI",
+    "Agent Client Protocol",
+    "Custom Agent",
+    "LLM API",
+    "GitHub"
+  ],
+  "problem_solved": "识别并暴露 ACP 使用 custom-agent 时单位 token 配额消耗异常升高的问题，为排查代理调用开销和优化配额使用提供线索。",
+  "why_valuable": "明确的配额放大现象会直接影响开发者的使用成本与预算控制，也为工具维护者定位计费或上下文传递缺陷提供了可复现线索。",
+  "tags": [
+    "ACP",
+    "LLM Agents",
+    "Quota",
+    "Token Usage",
+    "Developer Tools"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-29T16:53:22.781935+00:00",
+  "updated_at": "2026-11-29T16:54:49.887732+00:00",
+  "published_to": []
+}

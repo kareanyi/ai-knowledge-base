@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261129-013",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/2609.37693",
+  "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+  "summary": "文章围绕大模型推理中的数值精度与硬件效率展开，核心观点是：FP64 通常没有必要，INT8 足以满足许多计算需求，而 FP4、FP6 和 FP8 正在成为更现实的低精度计算选择。内容旨在比较低精度数值格式在实际加速器上的性能、精度损失与部署价值，但现有输入未包含论文正文或实验细节。",
+  "tech_stack": [
+    "INT8",
+    "FP4",
+    "FP6",
+    "FP8",
+    "FP64"
+  ],
+  "problem_solved": "通过降低 AI 推理的计算与显存成本，缓解高浮点精度带来的吞吐量、能耗和硬件利用率限制。",
+  "why_valuable": "低精度计算有望让模型在消费级设备及高吞吐 AI 加速器上更快、更省电地运行，同时扩大本地与边缘推理的可部署性。",
+  "tags": [
+    "Quantization",
+    "Low Precision",
+    "AI Inference",
+    "Hardware Acceleration",
+    "Edge AI"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-29T16:54:00.407138+00:00",
+  "updated_at": "2026-11-29T16:54:49.888074+00:00",
+  "published_to": []
+}

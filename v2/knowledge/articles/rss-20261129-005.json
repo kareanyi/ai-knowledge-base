@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261129-005",
+  "source": "rss",
+  "source_url": "https://pequalnp.com/pnp",
+  "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+  "summary": "该文章介绍了一个通过众包多个 AI Agent 来共同攻克 P 等于 NP 问题的项目，试图将复杂数学问题的求解能力分散到多个自动化智能体及其协作流程中。现有内容仅提供项目链接和 Hacker News 讨论数据，未展示具体方法、实验结果或问题求解进展。",
+  "tech_stack": [
+    "AI Agents",
+    "Crowdsourcing",
+    "LLM-based Problem Solving"
+  ],
+  "problem_solved": "项目试图利用众包 AI Agent 的集体推理与协作能力，辅助研究和解决 P 等于 NP 这一尚未解决的核心计算复杂性难题。",
+  "why_valuable": "它探索了 AI Agent 在开放式科研与高难度数学问题上的协作价值，也为自动化假设验证、推理聚合和复杂问题分解提供了实践案例。",
+  "tags": [
+    "P vs NP",
+    "AI Agents",
+    "Crowdsourcing",
+    "Automated Reasoning",
+    "Complexity Theory"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-29T16:52:22.237462+00:00",
+  "updated_at": "2026-11-29T16:54:49.887387+00:00",
+  "published_to": []
+}

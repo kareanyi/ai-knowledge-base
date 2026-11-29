@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261129-010",
+  "source": "rss",
+  "source_url": "https://www.shelterpub.com/domes",
+  "title": "Domes",
+  "summary": "文章介绍了 Shelter Publishing 发布的“Domes”主题内容，重点可能涉及圆顶建筑及其相关设计。该条目在 Hacker News 获得了 28 分和 10 条评论，但现有信息未包含具体项目、技术方案或正文细节。",
+  "tech_stack": [
+    "Architecture",
+    "Dome Structures"
+  ],
+  "problem_solved": "介绍圆顶结构相关的建筑知识或设计实践，为该主题提供专题内容入口。",
+  "why_valuable": "圆顶结构具有独特的空间利用与工程特征，相关专题可帮助读者了解其设计原理和应用价值。",
+  "tags": [
+    "Architecture",
+    "Domes",
+    "Engineering",
+    "Design"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-11-29T16:53:27.520620+00:00",
+  "updated_at": "2026-11-29T16:54:49.887813+00:00",
+  "published_to": []
+}

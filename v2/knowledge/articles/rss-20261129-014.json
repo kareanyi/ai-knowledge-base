@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261129-014",
+  "source": "rss",
+  "source_url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+  "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+  "summary": "文章探讨 Posit 算术如何通过可变精度、动态范围和饱和表示等机制，在部分数值计算任务中超越传统二进制浮点数。内容重点在于比较 Posit 与 IEEE 754 浮点表示的精度、效率及适用边界，并讨论其在科学计算中的潜力。",
+  "tech_stack": [
+    "Posit Arithmetic",
+    "IEEE 754",
+    "Floating-Point Arithmetic",
+    "Numerical Computing",
+    "Unum"
+  ],
+  "problem_solved": "针对传统浮点数在精度、动态范围与计算效率之间难以兼顾的问题，Posit 算术提供了可按需求调整精度和指数范围的新数值表示方案。",
+  "why_valuable": "它有望改善科学计算和机器学习等工作负载中的数值精度与性能，并为超越现有二进制浮点架构提供新的设计方向。",
+  "tags": [
+    "Posit",
+    "Floating-Point",
+    "Numerical-Computing",
+    "IEEE-754",
+    "Computer-Architecture"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-11-29T16:54:11.025005+00:00",
+  "updated_at": "2026-11-29T16:54:49.888131+00:00",
+  "published_to": []
+}
