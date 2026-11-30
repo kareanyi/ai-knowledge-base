@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261130-014",
+  "source": "rss",
+  "source_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+  "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+  "summary": "文章介绍了 Claude Mythos 5.2 在 AWS GovCloud 环境中的公共部门网络防御应用，帮助美国政府安全团队发现系统漏洞并强化公共部门网络安全。通过将 Claude 的能力部署到政府云环境，该方案面向对安全、合规和主权要求较高的组织。",
+  "tech_stack": [
+    "Claude",
+    "Mythos 5.2",
+    "AWS GovCloud",
+    "Generative AI",
+    "Cybersecurity"
+  ],
+  "problem_solved": "帮助公共部门网络安全团队更高效地识别云环境中的漏洞和安全风险。",
+  "why_valuable": "它将生成式 AI 引入符合政府安全与合规要求的云环境，从而提升公共部门漏洞发现和安全运营效率。",
+  "tags": [
+    "AI",
+    "Cybersecurity",
+    "GovCloud",
+    "Public Sector",
+    "Vulnerability Detection"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-30T21:00:50.731549+00:00",
+  "updated_at": "2026-11-30T21:01:41.101939+00:00",
+  "published_to": []
+}

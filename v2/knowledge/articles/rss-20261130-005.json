@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261130-005",
+  "source": "rss",
+  "source_url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+  "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+  "summary": "该内容报道开源项目 Heretic 的开发者 Philip Emanuel Weidmann 去世的消息，并附有 Reddit 讨论帖与 Hacker News 讨论页面。现有文本仅包含标题、来源链接及互动数据，未提供 Heretic 的具体技术实现、项目功能或事件背景。",
+  "tech_stack": [],
+  "problem_solved": "报道 Heretic 开发者突然离世这一事件，并向相关技术社区提供讨论与信息汇总入口。",
+  "why_valuable": "该信息有助于 Heretic 用户及大语言模型技术社区了解项目维护状态，并可能推动社区接管项目维护或形成纪念讨论。",
+  "tags": [
+    "Heretic",
+    "Open Source",
+    "LLM",
+    "Developer News",
+    "Community"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-11-30T21:00:07.271596+00:00",
+  "updated_at": "2026-11-30T21:01:41.100746+00:00",
+  "published_to": []
+}

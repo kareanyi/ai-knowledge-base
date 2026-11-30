@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261130-004",
+  "source": "rss",
+  "source_url": "https://devicedaw.github.io/",
+  "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+  "summary": "Device 是一款免费且开源的数字音频工作站（DAW），支持 macOS、Windows 和 Linux。其目标是让用户能够在不同桌面操作系统上进行音频制作，并通过开源方式推动音乐创作工具的透明化与可扩展发展。",
+  "tech_stack": [
+    "Digital Audio Workstation",
+    "Cross-platform Desktop",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "problem_solved": "它为音乐创作者提供了一款免费、跨平台且可自行修改和扩展的音频制作工具。",
+  "why_valuable": "跨平台支持和开源模式降低了专用录音与编曲软件的成本，并提高了工具的可定制性和透明度。",
+  "tags": [
+    "DAW",
+    "Open Source",
+    "Audio Production",
+    "Cross-platform",
+    "Music"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-11-30T20:59:59.663067+00:00",
+  "updated_at": "2026-11-30T21:01:41.100588+00:00",
+  "published_to": []
+}

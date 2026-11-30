@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261130-002",
+  "source": "rss",
+  "source_url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+  "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+  "summary": "德国 IT 工程师 Philip Emanuel Weidmann 被发现死亡于印度博帕尔，他是开源项目 Heretic 的开发者。现有内容未提供死亡原因、调查进展或 Heretic 的具体技术细节。",
+  "tech_stack": [],
+  "problem_solved": "文章主要报道 Heretic 开发者 Philip Emanuel Weidmann 突然死亡事件，并涉及当地警方调查。",
+  "why_valuable": "该事件让公众关注独立软件开发者的离世，并可能促使业界重新审视开源项目维护者的健康与支持机制。",
+  "tags": [
+    "Heretic",
+    "OpenSource",
+    "Developer",
+    "News"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-11-30T20:59:50.332214+00:00",
+  "updated_at": "2026-11-30T21:01:41.093834+00:00",
+  "published_to": []
+}

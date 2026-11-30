@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261130-018",
+  "source": "rss",
+  "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "title": "We Must Pace the Frontier, Part 2",
+  "summary": "文章讨论如何为前沿 AI 的能力扩张设定节奏，并主张在模型能力持续快速提升的背景下加强安全评估、治理与谨慎决策。结合相关报道中 Anthropic 暂停或推迟部分模型发布的动向，文章重点关注前沿研发节奏与公共风险控制之间的平衡。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Anthropic Claude",
+    "Frontier Models",
+    "AI Safety",
+    "AI Governance"
+  ],
+  "problem_solved": "应对前沿 AI 能力增长过快可能带来的安全、治理和社会风险，并探索兼顾创新与风险控制的开发节奏。",
+  "why_valuable": "它为正在快速演进的 AI 产业提供了关于何时、以何种条件继续推进前沿模型以及如何建立治理机制的重要讨论框架。",
+  "tags": [
+    "AI",
+    "AI Safety",
+    "Governance",
+    "Frontier AI",
+    "Policy"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-30T21:01:26.860645+00:00",
+  "updated_at": "2026-11-30T21:01:41.102344+00:00",
+  "published_to": []
+}

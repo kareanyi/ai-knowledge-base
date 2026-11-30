@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261130-007",
+  "source": "rss",
+  "source_url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+  "title": "A 5090 has more transistors than existed on the planet in 1972",
+  "summary": "文章将 NVIDIA RTX 5090 芯片的晶体管数量与 1972 年全球晶体管总量进行对比，展示高性能计算硬件在数十年间的巨大跃升。内容通过历史数据直观呈现晶体管规模增长，以及现代旗舰 GPU 对早期计算机产业能力的超越。",
+  "tech_stack": [
+    "JavaScript",
+    "HTML",
+    "Data Visualization"
+  ],
+  "problem_solved": "以直观的历史尺度量化现代旗舰 GPU 的晶体管规模及其相对早期计算硬件的数量级优势。",
+  "why_valuable": "该对比帮助读者更直观地理解半导体工艺进步和摩尔定律对现代计算性能发展的深远影响。",
+  "tags": [
+    "GPU",
+    "Transistors",
+    "Semiconductors",
+    "Computer History",
+    "Data Visualization"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-11-30T21:00:19.040012+00:00",
+  "updated_at": "2026-11-30T21:01:41.101043+00:00",
+  "published_to": []
+}

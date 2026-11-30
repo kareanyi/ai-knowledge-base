@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261130-001",
+  "source": "rss",
+  "source_url": "https://www.crowdgpt.net/",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "summary": "CrowdGPT 是一个由用户协作训练的 AI 项目，目标是汇集社区成员的数据、反馈或训练贡献以改进模型。现有内容仅包含项目主页、讨论链接及少量社区互动数据，未提供具体架构、训练方法或实现细节。",
+  "tech_stack": [],
+  "problem_solved": "通过群体协作降低 AI 训练和迭代对单一团队或集中式数据来源的依赖。",
+  "why_valuable": "它探索了利用社区集体贡献持续完善 AI 的路径，并可能促进开放协作与共享资源建设。",
+  "tags": [
+    "Collaborative AI",
+    "Crowdsourcing",
+    "Community Training",
+    "Generative AI"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-11-30T20:59:45.304024+00:00",
+  "updated_at": "2026-11-30T21:01:41.093602+00:00",
+  "published_to": []
+}

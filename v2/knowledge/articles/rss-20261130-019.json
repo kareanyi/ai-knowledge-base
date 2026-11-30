@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261130-019",
+  "source": "rss",
+  "source_url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+  "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+  "summary": "文章探讨如何在 Linux 内核中定位隐藏在 TCP 流量控制机制背后的限速问题，并结合 Nginx 场景进行调试与内核贡献实践。重点在于分析 TCP 限流行为、定位内核中的关键路径，以及通过实际案例验证修复效果。",
+  "tech_stack": [
+    "Linux Kernel",
+    "TCP/IP",
+    "Nginx",
+    "Kernel Debugging",
+    "Network Performance"
+  ],
+  "problem_solved": "帮助开发者诊断 Linux TCP 流量中难以察觉的隐式限速问题，并确定导致 Nginx 网络性能受限的内核原因。",
+  "why_valuable": "揭示 TCP 限速与内核实现细节之间的关系，可减少生产环境中的网络性能排查时间，并为相关内核改进和上游贡献提供实践参考。",
+  "tags": [
+    "Linux",
+    "TCP",
+    "Nginx",
+    "Kernel",
+    "Performance"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-11-30T21:01:35.536790+00:00",
+  "updated_at": "2026-11-30T21:01:41.102432+00:00",
+  "published_to": []
+}
