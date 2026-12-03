@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261203-018",
+  "source": "rss",
+  "source_url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+  "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+  "summary": "加拿大皇家骑警突袭了卑诗省的一处住宅，该住宅被怀疑是朝鲜运营的远程工作“笔记本农场”之一，可能为朝鲜工作人员提供伪装成合法远程工作的海外就业。该事件反映了朝鲜通过海外网络犯罪和远程员工体系筹集外汇以及规避国际制裁所带来的网络安全和执法挑战。",
+  "tech_stack": [],
+  "problem_solved": "报道此次执法突袭，揭示朝鲜借由海外住宅和远程工作网络开展收入活动并规避国际制裁的运作模式。",
+  "why_valuable": "该事件有助于公众理解朝鲜海外收入网络、虚假远程招聘以及相关国家安全风险，并提升对跨境网络犯罪活动的警惕。",
+  "tags": [
+    "Cybersecurity",
+    "North Korea",
+    "Remote Work",
+    "Laptop Farm",
+    "Law Enforcement"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-03T10:03:00.442227+00:00",
+  "updated_at": "2026-12-03T10:03:06.994997+00:00",
+  "published_to": []
+}

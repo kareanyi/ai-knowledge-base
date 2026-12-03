@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261203-008",
+  "source": "rss",
+  "source_url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "summary": "该内容是一篇 WireGuard 邮件列表中的讨论文章，主题涵盖后量子密码学与 WireGuard 的结合、WireGuard v2 的规划，以及近期 AI 领域的新发现。文章还汇总了社区评论链接和讨论热度，但当前提供的正文信息较为有限。",
+  "tech_stack": [
+    "WireGuard",
+    "Post-Quantum Cryptography",
+    "VPN",
+    "Cryptography",
+    "Artificial Intelligence"
+  ],
+  "problem_solved": "探讨如何为 WireGuard 引入后量子密码学，以应对未来量子计算机对现有 VPN 加密安全性的威胁。",
+  "why_valuable": "它将网络隐私基础设施的长期安全升级与 WireGuard 后续版本演进及 AI 进展结合起来，为相关领域的研究者提供重要议题和讨论线索。",
+  "tags": [
+    "WireGuard",
+    "Post-Quantum",
+    "Cryptography",
+    "VPN",
+    "AI"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-03T10:01:43.931425+00:00",
+  "updated_at": "2026-12-03T10:03:06.993086+00:00",
+  "published_to": []
+}

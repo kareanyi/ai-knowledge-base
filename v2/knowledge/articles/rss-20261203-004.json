@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261203-004",
+  "source": "rss",
+  "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "summary": "该文章是一项关于向后量子密码迁移的联合声明，讨论量子计算发展背景下现有公钥密码体系所面临的长期安全风险。内容重点强调相关组织应协同推进标准化、部署与迁移准备，以保障数据在“收集并解密”威胁下仍具有机密性和完整性。",
+  "tech_stack": [
+    "Post-Quantum Cryptography",
+    "Quantum Computing",
+    "Public-Key Cryptography",
+    "Cryptographic Migration",
+    "Cybersecurity"
+  ],
+  "problem_solved": "为应对量子计算可能破解现有公钥密码算法所造成的“收集并解密”风险，推动企业和关键基础设施尽早采用后量子密码。",
+  "why_valuable": "密码系统更新周期长且涉及广泛基础设施，提前规划和迁移有助于降低量子威胁到来时出现安全断层与系统失修的风险。",
+  "tags": [
+    "Post-Quantum Cryptography",
+    "Cryptography",
+    "Quantum Security",
+    "Migration",
+    "Cybersecurity"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-03T10:01:08.274960+00:00",
+  "updated_at": "2026-12-03T10:03:06.992255+00:00",
+  "published_to": []
+}

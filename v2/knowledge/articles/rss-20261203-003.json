@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261203-003",
+  "source": "rss",
+  "source_url": "https://github.com/dellarb/registreasy",
+  "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+  "summary": "Registreasy 是一个轻量级、自托管的 Docker 镜像仓库，只需单个容器即可部署。它通过 Docker Compose 提供一个可推送账户、一个只读拉取账户，并可选启用匿名拉取，以兼顾部署简洁性与基本访问控制。",
+  "tech_stack": [
+    "Docker",
+    "Docker Compose",
+    "Container Registry"
+  ],
+  "problem_solved": "解决个人或小团队自托管 Docker 镜像时，完整权限系统配置复杂、轻量 CLI 工具功能不足的问题。",
+  "why_valuable": "它以极低的部署和维护成本提供自托管镜像推送、拉取及基本认证能力，适合在多台主机间管理私有镜像。",
+  "tags": [
+    "Docker",
+    "Self-hosted",
+    "Registry",
+    "DevOps",
+    "Containers"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-03T10:01:03.161362+00:00",
+  "updated_at": "2026-12-03T10:03:06.984938+00:00",
+  "published_to": []
+}

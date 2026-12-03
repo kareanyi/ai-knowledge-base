@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261203-016",
+  "source": "rss",
+  "source_url": "https://irl.meta.com/",
+  "title": "Meta Announces IRL App",
+  "summary": "Meta 宣布推出名为 IRL 的应用，目标是连接线上社交与现实世界体验，让用户发现并参与线下活动。该发布引发 Hacker News 社区讨论，获得 156 分和 183 条评论，反映出用户对新型社交产品的关注。",
+  "tech_stack": [
+    "Meta Platform",
+    "Mobile App",
+    "Social Networking"
+  ],
+  "problem_solved": "通过数字化工具发现和参与现实世界中的社交活动，缓解线上交流与线下体验之间的割裂。",
+  "why_valuable": "它可能为 Meta 拓展现实世界社交场景、增强用户互动并获取新的增长入口。",
+  "tags": [
+    "Meta",
+    "Social App",
+    "Social Network",
+    "IRL",
+    "Product Launch"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-03T10:02:43.070631+00:00",
+  "updated_at": "2026-12-03T10:03:06.994616+00:00",
+  "published_to": []
+}

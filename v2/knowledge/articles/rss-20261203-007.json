@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261203-007",
+  "source": "rss",
+  "source_url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+  "title": "After a year of tinkering, my factory is finally running smoothly",
+  "summary": "文章记录了作者历时一年完善其自动化“工厂”系统并最终实现稳定运行的过程，重点在于通过持续调试将 AI 辅助开发或工作流从实验性方案推进到可日常使用的状态。当前提供的内容仅包含标题和讨论链接，未展示文章正文，因此无法确认具体组件与实现细节。",
+  "tech_stack": [
+    "AI Agents",
+    "LLM",
+    "Software Development Automation"
+  ],
+  "problem_solved": "将原本依赖人工操作、零散且不稳定的 AI 辅助开发流程，升级为可重复执行、可靠运行的自动化生产系统。",
+  "why_valuable": "它展示了 AI 自动化工具在长期迭代后如何真正融入工程实践，同时为构建类似代理化开发工作流的人提供经验参考。",
+  "tags": [
+    "AI",
+    "Agents",
+    "Automation",
+    "Developer Tools",
+    "Engineering"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-03T10:01:39.382616+00:00",
+  "updated_at": "2026-12-03T10:03:06.992882+00:00",
+  "published_to": []
+}

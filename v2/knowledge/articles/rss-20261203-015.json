@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261203-015",
+  "source": "rss",
+  "source_url": "https://github.com/laravel/go",
+  "title": "Laravel Go",
+  "summary": "Laravel Go 是 Laravel 官方推出的 Go 语言集成项目，旨在让 Go 开发者能够使用 Laravel 相关服务与能力。仓库提供了面向 Laravel 生态的 Go 工具或 SDK，但现有内容未包含具体功能、安装方式及示例。",
+  "tech_stack": [
+    "Go",
+    "Laravel",
+    "REST API"
+  ],
+  "problem_solved": "为需要在 Go 应用中集成 Laravel 服务或构建 Laravel 相关工具的开发者提供语言层面的支持。",
+  "why_valuable": "它扩展了 Laravel 生态的可用语言边界，使 Go 团队能够复用 Laravel 的现有基础设施并减少跨语言集成成本。",
+  "tags": [
+    "Laravel",
+    "Go",
+    "SDK",
+    "Cloud",
+    "API"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-03T10:02:37.743950+00:00",
+  "updated_at": "2026-12-03T10:03:06.994419+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261203-001",
+  "source": "rss",
+  "source_url": "https://ai-killchain.airwars.org",
+  "title": "Anatomy of an AI Kill Chain",
+  "summary": "《Anatomy of an AI Kill Chain》是一篇针对军事系统中 AI 目标识别与打击流程的调查性分析，重点拆解从数据收集、目标筛选到决策和行动的责任链。文章旨在揭示自动化决策、人类监督缺失以及误伤风险如何共同构成现代战争中的伤害机制。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Computer Vision",
+    "Geospatial Analysis",
+    "Data Visualization"
+  ],
+  "problem_solved": "该内容试图解释 AI 如何参与军事目标生成，以及技术系统中的不确定性、偏差和问责缺口如何导致平民伤亡与战争责任难以追溯。",
+  "why_valuable": "它将抽象的 AI 风险与真实的军事决策流程连接起来，为公众理解自动化武器、目标选择机制及其问责问题提供了清晰视角。",
+  "tags": [
+    "AI",
+    "Military Tech",
+    "Kill Chain",
+    "Targeting",
+    "Accountability"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-03T10:00:46.316006+00:00",
+  "updated_at": "2026-12-03T10:03:06.984394+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261203-010",
+  "source": "rss",
+  "source_url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+  "title": "Anthropic and OpenAI should release their secret internal models",
+  "summary": "文章主张 Anthropic 和 OpenAI 应公开发布其内部使用但尚未对外提供的模型，以缩小内部研发能力与外部可用模型之间的差距。文章认为，这些内部模型具有重要的科研价值、评估价值和经济价值，而企业保持长期保密会限制创新并强化行业集中。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Large Language Models",
+    "Foundation Models",
+    "Model Evaluation"
+  ],
+  "problem_solved": "解决领先 AI 实验室内部模型与公众可用模型之间存在能力差距、且关键模型长期缺乏透明度和可研究性的问题。",
+  "why_valuable": "公开发布内部模型可以让研究者和企业利用其能力进行安全评估、科学研究与应用创新，并促进更开放和公平的 AI 生态发展。",
+  "tags": [
+    "AI",
+    "LLM",
+    "Open Source",
+    "Transparency",
+    "Model Release"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-03T10:01:54.487163+00:00",
+  "updated_at": "2026-12-03T10:03:06.993485+00:00",
+  "published_to": []
+}

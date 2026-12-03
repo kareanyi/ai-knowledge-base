@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261203-019",
+  "source": "rss",
+  "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+  "title": "NSA advises immediate transition to post-quantum cryptography",
+  "summary": "美国国家安全局（NSA）建议相关组织立即启动向后量子密码（PQC）的迁移，以应对量子计算可能对现有加密体系构成的威胁。此次行动强调尽早部署抗量子算法，并通过系统盘点、迁移规划和持续验证降低“先收集、后解密”带来的长期数据安全风险。",
+  "tech_stack": [
+    "Post-Quantum Cryptography",
+    "Quantum Computing",
+    "Cryptographic Migration",
+    "Network Security"
+  ],
+  "problem_solved": "降低量子计算发展导致现有公钥加密体系失效、敏感数据遭到解密的国家安全风险。",
+  "why_valuable": "推动关键基础设施和政府系统及时完成抗量子密码升级，保护长期保密信息并避免未来出现大规模密码迁移滞后。",
+  "tags": [
+    "Post-Quantum Cryptography",
+    "Cybersecurity",
+    "Quantum Security",
+    "Cryptography",
+    "NSA"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-03T10:03:05.999339+00:00",
+  "updated_at": "2026-12-03T10:03:06.995197+00:00",
+  "published_to": []
+}

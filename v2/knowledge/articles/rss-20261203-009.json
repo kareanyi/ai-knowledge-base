@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261203-009",
+  "source": "rss",
+  "source_url": "https://guitarist.tools",
+  "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+  "summary": "guitarist.tools 是一个开源的吉他练习工作室，核心功能包括从歌曲中提取分轨，并通过 Neural Amp Modeler（NAM）设备模型构建吉他音色与练习环境。项目面向希望隔离主唱、贝斯、鼓等伴奏部分，并使用更真实吉他音色进行跟弹练习的独立音乐人。",
+  "tech_stack": [
+    "Neural Amp Modeling",
+    "Audio Stem Separation",
+    "Guitar Signal Processing",
+    "Web Audio",
+    "Open-Source Software"
+  ],
+  "problem_solved": "它解决了吉他手在歌曲跟练中难以单独移除原始吉他或分离伴奏、缺少可控且高保真吉他音色的问题。",
+  "why_valuable": "通过分轨提取与可切换的 NAM 音色模型，用户能获得更接近真实乐队环境的个性化练习工具。",
+  "tags": [
+    "Guitar",
+    "Music Practice",
+    "Stem Separation",
+    "Neural Amp Modeling",
+    "Open Source"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-03T10:01:49.863613+00:00",
+  "updated_at": "2026-12-03T10:03:06.993298+00:00",
+  "published_to": []
+}

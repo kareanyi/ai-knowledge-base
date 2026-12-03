@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261203-012",
+  "source": "rss",
+  "source_url": "https://codeberg.org/ziglang/zig/pulls/37793",
+  "title": "Zig gets improved float parser/formatter",
+  "summary": "该 Zig 语言 pull request 改进了浮点数的解析与格式化实现，目标是提升数值转换的正确性、可靠性或易用性。由于提供的材料仅包含标题、链接及讨论数据，未披露具体实现细节、性能变化和新增测试。",
+  "tech_stack": [
+    "Zig",
+    "Zig Standard Library",
+    "Floating-point Arithmetic"
+  ],
+  "problem_solved": "改进 Zig 中浮点数文本与二进制数值之间相互转换的解析和格式化能力，减少边界情况或实现缺陷带来的问题。",
+  "why_valuable": "更可靠的浮点解析与格式化对科学计算、配置处理、数据序列化和跨语言接口中的数值准确性具有直接价值。",
+  "tags": [
+    "Zig",
+    "Float Parsing",
+    "Float Formatting",
+    "Standard Library",
+    "Numerics"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-03T10:02:11.788664+00:00",
+  "updated_at": "2026-12-03T10:03:06.993852+00:00",
+  "published_to": []
+}
