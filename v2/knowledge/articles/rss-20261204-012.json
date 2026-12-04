@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261204-012",
+  "source": "rss",
+  "source_url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "title": "How I almost found the eMudhra d=4 Private Key",
+  "summary": "文章讲述作者在分析 eMudhra 的 d=4 私钥相关问题时，如何通过密码学调查接近关键私钥的发现过程。内容重点在于密钥安全研究、漏洞分析及实际攻击可行性，并呈现了研究过程中未完全成功的发现与经验教训。",
+  "tech_stack": [
+    "Cryptography",
+    "Public-Key Cryptography",
+    "RSA",
+    "Python"
+  ],
+  "problem_solved": "文章探讨如何发现和验证 eMudhra 签发的 d=4 密钥所存在的潜在安全风险及私钥暴露可能性。",
+  "why_valuable": "它展示了真实数字证书生态中的密钥弱点及其影响，提醒证书机构、开发者和安全研究人员加强密钥生成与保护机制。",
+  "tags": [
+    "Cryptography",
+    "Private-Key",
+    "Security",
+    "RSA",
+    "Vulnerability-Research"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-04T16:46:40.865328+00:00",
+  "updated_at": "2026-12-04T16:47:29.237231+00:00",
+  "published_to": []
+}

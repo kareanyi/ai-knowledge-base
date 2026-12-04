@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261204-010",
+  "source": "rss",
+  "source_url": "https://www.gotpqc.com",
+  "title": "Got PQC?",
+  "summary": "“Got PQC?”聚焦后量子密码学（PQC）这一面向量子计算时代的安全议题，主要探讨标准制定、现有密码系统迁移以及组织在量子威胁下更新加密方案的紧迫性。内容还关联了 Hacker News 社区讨论，体现出开发者与安全从业者对后量子密码迁移的广泛关注。",
+  "tech_stack": [
+    "Post-Quantum Cryptography",
+    "Quantum Computing",
+    "Cryptography",
+    "Public-Key Infrastructure"
+  ],
+  "problem_solved": "帮助安全团队识别量子计算可能破解现有公钥密码算法的风险，并理解迁移到抗量子密码体系的必要性。",
+  "why_valuable": "量子威胁会逐步影响长期敏感数据与关键基础设施，而及早部署标准化后量子算法可以降低未来大规模升级和系统失密的风险。",
+  "tags": [
+    "PQC",
+    "Cryptography",
+    "Quantum Security",
+    "Migration",
+    "Cybersecurity"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-04T16:46:23.053824+00:00",
+  "updated_at": "2026-12-04T16:47:29.236870+00:00",
+  "published_to": []
+}

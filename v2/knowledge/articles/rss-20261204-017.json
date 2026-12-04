@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261204-017",
+  "source": "rss",
+  "source_url": "https://plaintextaccounting.org/",
+  "title": "Plain Text Accounting",
+  "summary": "Plain Text Accounting 介绍了以纯文本文件记录和管理财务数据的方法，强调账本的可读性、可审计性以及版本控制能力。该项目面向希望摆脱专有财务软件、采用开放工具链管理个人或小型业务账目的用户。",
+  "tech_stack": [
+    "Plain Text",
+    "Python",
+    "Beancount",
+    "Fava",
+    "Git"
+  ],
+  "problem_solved": "解决传统专有财务软件数据封闭、难以审计且协作与版本追踪不便的问题。",
+  "why_valuable": "纯文本账本具有开放、便携、可差异比较和易于自动化的优势，能提高财务数据的透明度与长期可访问性。",
+  "tags": [
+    "Accounting",
+    "Plain Text",
+    "Double-Entry",
+    "Open Source",
+    "Automation"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-04T16:47:12.592386+00:00",
+  "updated_at": "2026-12-04T16:47:29.238086+00:00",
+  "published_to": []
+}

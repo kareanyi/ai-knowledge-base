@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261204-006",
+  "source": "rss",
+  "source_url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+  "summary": "文章报道了 OpenAI 营收未达预期所引发的担忧，以及这些担忧对科技股造成的抛售压力。文章还提供了 Hacker News 讨论链接，反映市场对人工智能商业化前景和科技公司估值的关注。",
+  "tech_stack": [
+    "OpenAI",
+    "Artificial Intelligence",
+    "Technology Stocks"
+  ],
+  "problem_solved": "分析 OpenAI 营收目标未达成对投资者信心、科技企业估值及整体股市情绪的影响。",
+  "why_valuable": "有助于读者理解人工智能企业的商业化压力如何传导至资本市场，并评估科技行业面临的主要风险。",
+  "tags": [
+    "OpenAI",
+    "AI",
+    "Revenue",
+    "Tech Stocks",
+    "Market Sell-off"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-04T16:45:54.014626+00:00",
+  "updated_at": "2026-12-04T16:47:29.236134+00:00",
+  "published_to": []
+}

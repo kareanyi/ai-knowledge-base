@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261204-019",
+  "source": "rss",
+  "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "title": "Qwen4-35B-A3B",
+  "summary": "Qwen4-35B-A3B 是通义千问系列的大语言模型，采用稀疏混合专家（MoE）架构，总参数量约 350 亿、推理时每个 Token 仅激活约 30 亿参数。项目通过 Hugging Face 托管模型权重，并结合 Artificial Analysis 的基准测试与 Hacker News 社区反馈，展示其性能、效率及实际应用潜力。",
+  "tech_stack": [
+    "PyTorch",
+    "Transformers",
+    "Hugging Face",
+    "Safetensors",
+    "vLLM"
+  ],
+  "problem_solved": "在控制推理计算量的同时，提供具备较强语言理解与生成能力的开源大模型。",
+  "why_valuable": "较低的激活参数量可显著提升部署效率，使高质量 MoE 模型更适合本地或资源受限环境使用。",
+  "tags": [
+    "LLM",
+    "MoE",
+    "Qwen",
+    "Open Source",
+    "Model Evaluation"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-04T16:47:22.707338+00:00",
+  "updated_at": "2026-12-04T16:47:29.238432+00:00",
+  "published_to": []
+}

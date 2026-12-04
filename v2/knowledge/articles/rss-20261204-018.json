@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261204-018",
+  "source": "rss",
+  "source_url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+  "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+  "summary": "Memtest86+ v9.10 新增了对 NUMA 架构的支持，主要面向配备多个 CPU 插槽的服务器。该更新能够按非统一内存访问拓扑更准确地定位内存故障，并增强多路服务器环境下的内存测试能力。",
+  "tech_stack": [
+    "C",
+    "x86 Assembly",
+    "UEFI",
+    "NUMA"
+  ],
+  "problem_solved": "解决 Memtest86+ 在多插槽 NUMA 服务器上无法充分识别和定位各节点内存问题的限制。",
+  "why_valuable": "更完整的 NUMA 支持可提升复杂企业服务器的内存诊断覆盖率，帮助减少硬件故障排查时间。",
+  "tags": [
+    "Memory Testing",
+    "NUMA",
+    "Multi-Socket",
+    "Diagnostics",
+    "Server"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-04T16:47:17.124489+00:00",
+  "updated_at": "2026-12-04T16:47:29.238271+00:00",
+  "published_to": []
+}

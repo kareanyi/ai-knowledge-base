@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261204-009",
+  "source": "rss",
+  "source_url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+  "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+  "summary": "该内容聚焦个人信息隐私风险：一方面，美国银行被指与 Reddit、X 等广告平台共享 Social Security 号码；另一方面，研究指出某些在线表单即使未点击提交，也可能收集用户数据。文章揭示了数据采集、追踪与跨平台流转中的潜在隐私泄露问题。",
+  "tech_stack": [
+    "Web Forms",
+    "Data Tracking",
+    "Online Advertising",
+    "Data Privacy"
+  ],
+  "problem_solved": "揭示银行、广告平台和在线表单处理个人敏感信息时可能存在的过度收集、隐蔽追踪及隐私泄露风险。",
+  "why_valuable": "帮助用户识别数据收集机制并了解敏感信息如何在数字广告生态中被追踪和共享，从而更好地保护个人隐私。",
+  "tags": [
+    "Privacy",
+    "Data Security",
+    "Personal Data",
+    "Online Tracking",
+    "Advertising"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-04T16:46:17.404563+00:00",
+  "updated_at": "2026-12-04T16:47:29.236700+00:00",
+  "published_to": []
+}

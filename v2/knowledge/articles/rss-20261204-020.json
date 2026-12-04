@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261204-020",
+  "source": "rss",
+  "source_url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+  "title": "Am I a developer or just a good Googler? (2013)",
+  "summary": "文章讨论开发者是否必须记住所有技术细节，还是可以通过 Google、Stack Overflow 和技术文档快速找到答案这一核心问题。作者强调，真正的开发能力不仅在于记忆语法，更在于具备检索信息、筛选解决方案、理解问题并独立实践的能力。",
+  "tech_stack": [
+    "Google Search",
+    "Stack Overflow",
+    "Software Development",
+    "Technical Documentation"
+  ],
+  "problem_solved": "它帮助开发者重新认识依赖搜索引擎与技术资料的合理性，并明确软件开发中更重要的能力是解决问题和持续学习。",
+  "why_valuable": "它能缓解开发者因依赖搜索而产生的自我怀疑，同时强调信息检索、独立思考与实践能力的重要性。",
+  "tags": [
+    "Software Development",
+    "Learning",
+    "Search",
+    "Developer Skills",
+    "Continuous Learning"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-04T16:47:27.825968+00:00",
+  "updated_at": "2026-12-04T16:47:29.238601+00:00",
+  "published_to": []
+}

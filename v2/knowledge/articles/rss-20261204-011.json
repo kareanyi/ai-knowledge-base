@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261204-011",
+  "source": "rss",
+  "source_url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+  "title": "An OS with no threads: The Actor Model",
+  "summary": "文章介绍了 dbOS 如何采用 Actor Model 构建一个不依赖线程的操作系统，以独立 Actor、消息传递和私有状态实现并发控制。其核心目标是简化并发编程，避免传统多线程系统中共享内存、锁竞争和竞态条件带来的复杂性。",
+  "tech_stack": [
+    "Rust",
+    "Actor Model",
+    "Message Passing",
+    "Async I/O",
+    "io_uring"
+  ],
+  "problem_solved": "通过使用 Actor 和消息传递替代线程与共享内存，解决操作系统级并发编程中的锁、竞态条件和线程管理复杂度问题。",
+  "why_valuable": "该模型为构建可扩展、易推理且具有确定性并发语义的操作系统和数据库运行时提供了一条不同于传统线程模型的实用路径。",
+  "tags": [
+    "Actor Model",
+    "Operating Systems",
+    "Concurrency",
+    "Message Passing",
+    "Rust"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-04T16:46:32.097649+00:00",
+  "updated_at": "2026-12-04T16:47:29.237045+00:00",
+  "published_to": []
+}

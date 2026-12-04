@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261204-002",
+  "source": "rss",
+  "source_url": "https://hnjobs.mathieularose.com/",
+  "title": "HN Jobs Trends",
+  "summary": "HN Jobs Trends 是一个用于分析 Hacker News 招聘讨论趋势的网站，可用于观察热门岗位、技能需求和招聘市场变化。当前内容仅提供了网站及对应的 Hacker News 讨论链接，未包含具体功能实现、数据来源或技术细节。",
+  "tech_stack": [],
+  "problem_solved": "帮助技术从业者和招聘者了解 Hacker News 社区中职位需求与热门技能的发展趋势。",
+  "why_valuable": "将社区中的招聘讨论转化为趋势信息，为求职、招聘和职业规划提供参考。",
+  "tags": [
+    "Hacker News",
+    "Job Trends",
+    "Tech Jobs",
+    "Market Analysis"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-04T16:45:31.160231+00:00",
+  "updated_at": "2026-12-04T16:47:29.228251+00:00",
+  "published_to": []
+}

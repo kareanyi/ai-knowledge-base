@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261204-004",
+  "source": "rss",
+  "source_url": "https://tarides.com/blog/2026-11-26-wax/",
+  "title": "Wax: A User-Friendly Syntax for WebAssembly",
+  "summary": "Wax 是一种面向 WebAssembly 的用户友好语法，旨在降低开发者在 WebAssembly 中编写和阅读代码的门槛。现有内容仅包含文章标题、链接及讨论区元数据，未提供具体语法特性或实现细节。",
+  "tech_stack": [
+    "WebAssembly",
+    "Wax",
+    "Low-Level Programming"
+  ],
+  "problem_solved": "通过为 WebAssembly 提供更易读、更易用的语法，降低其编程复杂度并改善开发体验。",
+  "why_valuable": "更友好的语法可能让更多开发者使用 WebAssembly，同时减少编写底层代码时的认知负担。",
+  "tags": [
+    "WebAssembly",
+    "Syntax",
+    "Developer Experience",
+    "Programming Language"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-04T16:45:43.889200+00:00",
+  "updated_at": "2026-12-04T16:47:29.235760+00:00",
+  "published_to": []
+}

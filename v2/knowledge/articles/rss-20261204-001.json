@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261204-001",
+  "source": "rss",
+  "source_url": "https://an.dywa.ng/ecc.html",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "summary": "文章考察一个由人工智能系统发现的椭圆曲线密码学攻击，是否与 NSA 自 2015 年起掌握但未公开的经典攻击存在联系。讨论重点可能涉及 AI 在密码分析、复杂优化与数学问题求解中的实际能力，以及公开算法进展与政府机密技术之间的可比性。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Elliptic Curve Cryptography",
+    "Cryptanalysis",
+    "Mathematical Optimization"
+  ],
+  "problem_solved": "评估 AI 是否能够自主发现或重新推导出长期存在且曾被 NSA 掌握的高级椭圆曲线密码攻击。",
+  "why_valuable": "这一案例有助于判断 AI 在研究级密码分析中的真实能力，并揭示 AI 驱动的数学发现可能对公共与国家安全产生的影响。",
+  "tags": [
+    "AI",
+    "Cryptography",
+    "Cryptanalysis",
+    "Elliptic Curves",
+    "NSA"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-04T16:45:27.274764+00:00",
+  "updated_at": "2026-12-04T16:47:29.227947+00:00",
+  "published_to": []
+}
