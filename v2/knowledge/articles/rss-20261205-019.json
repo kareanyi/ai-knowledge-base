@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261205-019",
+  "source": "rss",
+  "source_url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+  "title": "California to require businesses to provide customers with human support",
+  "summary": "加州法案要求企业在为客户提供数字服务时保留可用的真人支持渠道，重点回应 AI 客服普及可能带来的服务降级问题。现有材料仅包含标题、来源链接及社区讨论数据，未提供法案条文、执行范围和具体实施细节。",
+  "tech_stack": [],
+  "problem_solved": "防止企业通过自动化数字客服完全取代真人服务，确保消费者能够获得人工协助并维护求助权。",
+  "why_valuable": "该规定有助于在企业效率与消费者权益之间建立明确边界，但实施效果取决于合规成本、适用范围和违规处罚机制。",
+  "tags": [
+    "AI",
+    "Customer Support",
+    "Regulation",
+    "California",
+    "Consumer Rights"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-05T16:58:33.295804+00:00",
+  "updated_at": "2026-12-05T16:58:38.663633+00:00",
+  "published_to": []
+}

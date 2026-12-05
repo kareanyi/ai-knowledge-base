@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261205-010",
+  "source": "rss",
+  "source_url": "https://kidger.site/thoughts/just-know-stuff/",
+  "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+  "summary": "这篇文章讨论如何在机器学习博士阶段取得成功，核心观点是做研究不能只关注一个狭窄的技术方向，而应广泛掌握相关知识、工具与实际问题。作者强调持续学习并积累对机器学习领域的整体认识，有助于发现研究机会并提升科研能力。",
+  "tech_stack": [
+    "Machine Learning",
+    "Deep Learning",
+    "Python"
+  ],
+  "problem_solved": "帮助机器学习博士生避免过度专注狭窄课题，通过积累更广泛的知识和实践能力来提高科研表现并取得成功。",
+  "why_valuable": "机器学习研究高度交叉，广博且实用的知识体系能够促进问题发现、跨领域创新和研究成果落地。",
+  "tags": [
+    "Machine Learning",
+    "PhD",
+    "Research",
+    "Learning",
+    "Career"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-05T16:57:41.457252+00:00",
+  "updated_at": "2026-12-05T16:58:38.662743+00:00",
+  "published_to": []
+}

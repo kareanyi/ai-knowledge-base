@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261205-004",
+  "source": "rss",
+  "source_url": "https://www.butterfly.so/pond",
+  "title": "Pond – A Linux Operating System",
+  "summary": "Pond 是 Butterfly 推出的 Linux 操作系统项目，目标是提供一个以 Linux 为基础的现代化操作系统方案。当前输入仅包含项目标题、链接及社区讨论元数据，缺少具体架构、功能和使用方式等详细信息。",
+  "tech_stack": [
+    "Linux"
+  ],
+  "problem_solved": "为需要可扩展、易定制操作系统解决方案的用户提供基于 Linux 的替代方案，但具体解决的问题尚无法从现有内容中确认。",
+  "why_valuable": "Pond 为开发者探索新的 Linux 发行版或操作系统实现提供了潜在选择，其实际价值取决于系统功能、兼容性和维护情况。",
+  "tags": [
+    "Linux",
+    "Operating System",
+    "Open Source",
+    "System Development"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-05T16:57:10.537242+00:00",
+  "updated_at": "2026-12-05T16:58:38.662000+00:00",
+  "published_to": []
+}

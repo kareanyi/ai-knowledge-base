@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261205-016",
+  "source": "rss",
+  "source_url": "https://www.vulncheck.com/blog/openemr-under-siege",
+  "title": "OpenEMR Electronic Health Record Platform Under Siege",
+  "summary": "VulnCheck 分析了开源电子健康记录（EHR）平台 OpenEMR 面临的大规模攻击事件，指出攻击者正在积极利用其已知漏洞对部署实例发起持续性入侵。文中结合漏洞情报与威胁数据，揭示了这一医疗健康软件供应链中的现实利用风险。",
+  "tech_stack": [
+    "OpenEMR",
+    "PHP",
+    "MySQL",
+    "Apache",
+    "Linux"
+  ],
+  "problem_solved": "揭示并预警开源医疗记录软件 OpenEMR 中被在野利用的漏洞，帮助医疗机构和运维人员识别正在发生的入侵活动并及时修补加固。",
+  "why_valuable": "OpenEMR 在全球众多中小诊所和医疗机构中广泛部署，其漏洞的规模化在野利用直接关系到敏感医疗数据泄露与患者安全，因此对防守方具有很高的情报价值。",
+  "tags": [
+    "OpenEMR",
+    "Vulnerability",
+    "Healthcare Security",
+    "CVE",
+    "Threat Intelligence"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-05T16:58:13.420254+00:00",
+  "updated_at": "2026-12-05T16:58:38.663289+00:00",
+  "published_to": []
+}

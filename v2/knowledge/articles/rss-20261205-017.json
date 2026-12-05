@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261205-017",
+  "source": "rss",
+  "source_url": "https://github.com/jiaminres/drop-the-ffn",
+  "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+  "summary": "该项目探索在 TinyStories 小规模语言模型中移除传统 Transformer 的前馈神经网络（FFN），并以列注意力机制替代，以构建更轻量的模型架构。其目标是在保持语言建模能力的同时，降低参数量与计算开销，并提供相关实现供实验和复现。",
+  "tech_stack": [
+    "Python",
+    "PyTorch",
+    "Transformer",
+    "Column Attention",
+    "TinyStories"
+  ],
+  "problem_solved": "通过替换或移除 FFN，降低小语言模型的参数规模和推理成本，同时研究注意力架构优化对语言建模效果的影响。",
+  "why_valuable": "为资源受限环境下的轻量级语言模型设计提供了一种可实验、可复现的注意力架构替代方案。",
+  "tags": [
+    "Transformer",
+    "Attention",
+    "TinyStories",
+    "Language Modeling",
+    "Efficient AI"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-05T16:58:20.477876+00:00",
+  "updated_at": "2026-12-05T16:58:38.663377+00:00",
+  "published_to": []
+}

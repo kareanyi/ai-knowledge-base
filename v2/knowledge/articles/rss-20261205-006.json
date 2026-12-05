@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261205-006",
+  "source": "rss",
+  "source_url": "https://rlvrbook.com/",
+  "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+  "summary": "这是一本关于“从可验证奖励中进行强化学习”（Reinforcement Learning from Verifiable Rewards, RLVR）的电子书，主要探讨如何利用可自动验证的奖励信号改进模型训练。当前输入仅包含项目链接、HN 条目及少量互动信息，未提供书籍章节、具体方法或实现细节。",
+  "tech_stack": [
+    "Reinforcement Learning",
+    "Verifiable Rewards",
+    "LLM"
+  ],
+  "problem_solved": "解决强化学习中奖励信号难以可靠验证和规模化构造的问题，从而提升模型训练反馈的客观性与效率。",
+  "why_valuable": "可验证奖励能够减少人工评判和主观打分的需求，为语言模型的自动化强化学习提供更稳定、可扩展的优化信号。",
+  "tags": [
+    "Reinforcement Learning",
+    "RLVR",
+    "LLM",
+    "Machine Learning",
+    "EBook"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-05T16:57:20.333753+00:00",
+  "updated_at": "2026-12-05T16:58:38.662325+00:00",
+  "published_to": []
+}

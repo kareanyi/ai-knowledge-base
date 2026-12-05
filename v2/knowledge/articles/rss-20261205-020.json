@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261205-020",
+  "source": "rss",
+  "source_url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+  "title": "Google Play Integrity locks out alternative operating systems",
+  "summary": "文章讨论 Google Play Integrity 如何限制替代操作系统访问受保护应用或 Google Play 服务，可能削弱 Android 生态的开放性与设备兼容性。该机制也可能影响第三方 ROM、定制系统及其他非 Google 认证平台的安装、使用和服务可用性。",
+  "tech_stack": [
+    "Google Play Integrity API",
+    "Android",
+    "Linux",
+    "App Attestation",
+    "Device Attestation"
+  ],
+  "problem_solved": "通过设备与应用完整性验证，帮助应用开发者识别被篡改、盗版或缺乏认证的运行环境并保护敏感服务。",
+  "why_valuable": "该机制能够降低恶意软件、篡改和欺诈对移动应用生态造成的风险，但也会对替代操作系统形成平台锁定。",
+  "tags": [
+    "Android",
+    "App Integrity",
+    "Attestation",
+    "Alternative OS",
+    "Platform Lock-in"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-05T16:58:37.395627+00:00",
+  "updated_at": "2026-12-05T16:58:38.663722+00:00",
+  "published_to": []
+}

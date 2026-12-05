@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261205-015",
+  "source": "rss",
+  "source_url": "https://github.com/microtun/microtun-boot",
+  "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+  "summary": "microtun-boot 是一个面向 ESP32 与 Raspberry Pi Pico 2 的后量子安全启动项目，旨在为嵌入式设备提供可验证固件启动与固件完整性保护。项目通过将后量子密码机制引入安全启动流程，应对量子计算带来的传统签名算法风险。目前给定内容仅包含仓库与 Hacker News 讨论链接，具体实现细节需进一步查看源码和文档。",
+  "tech_stack": [
+    "ESP32",
+    "Raspberry Pi Pico 2",
+    "Post-Quantum Cryptography",
+    "Secure Boot",
+    "Embedded Systems"
+  ],
+  "problem_solved": "解决 ESP32 和 Pico 2 嵌入式设备在固件启动阶段面临的篡改风险及传统数字签名可能受到量子攻击的问题。",
+  "why_valuable": "它为资源受限物联网设备提供面向后量子时代的安全启动基础，降低固件供应链攻击和恶意固件植入的风险。",
+  "tags": [
+    "Embedded Security",
+    "Secure Boot",
+    "Post-Quantum",
+    "Firmware",
+    "IoT"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-05T16:58:05.084895+00:00",
+  "updated_at": "2026-12-05T16:58:38.663204+00:00",
+  "published_to": []
+}

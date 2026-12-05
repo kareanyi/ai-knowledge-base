@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261205-001",
+  "source": "rss",
+  "source_url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+  "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+  "summary": "文章介绍了 OpenBSD -current 分支中 OpenSSH 最近的密码学相关变更，聚焦安全协议、算法实现或默认配置的调整。文章原始链接指向 Undeadly 报道，附带 Hacker News 讨论入口，但当前提供的正文信息较少。",
+  "tech_stack": [
+    "OpenSSH",
+    "OpenBSD",
+    "Cryptography",
+    "C"
+  ],
+  "problem_solved": "通过更新 OpenSSH 的密码学实现、算法支持或默认配置，降低协议实现过时与安全漏洞带来的风险。",
+  "why_valuable": "OpenSSH 是广泛使用的远程登录工具，其密码学变更会直接影响服务器管理员、开发者和系统用户的连接安全与兼容性。",
+  "tags": [
+    "OpenSSH",
+    "Cryptography",
+    "Security",
+    "OpenBSD"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-05T16:55:48.474493+00:00",
+  "updated_at": "2026-12-05T16:58:38.654192+00:00",
+  "published_to": []
+}

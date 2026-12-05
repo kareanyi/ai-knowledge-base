@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261205-002",
+  "source": "rss",
+  "source_url": "https://mistral.ai/products/vibe/",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "summary": "Mistral Vibe 是 Mistral AI 推出的面向大型代码库的 AI 编码代理，目标是理解复杂项目上下文并协助完成软件开发任务。当前提供的信息仅包含产品页面与 Hacker News 链接，未展示具体功能、工作流程或技术实现。",
+  "tech_stack": [
+    "Mistral AI",
+    "AI coding agent",
+    "LLM"
+  ],
+  "problem_solved": "帮助开发者理解、修改和维护规模庞大、上下文复杂的代码库。",
+  "why_valuable": "它有望降低处理大型遗留或复杂代码库的开发门槛，并提升跨文件代码分析与工程任务执行效率。",
+  "tags": [
+    "AI",
+    "Coding Agent",
+    "Codebase",
+    "Developer Tools",
+    "LLM"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-05T16:55:53.137756+00:00",
+  "updated_at": "2026-12-05T16:58:38.654488+00:00",
+  "published_to": []
+}

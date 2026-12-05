@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261205-007",
+  "source": "rss",
+  "source_url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+  "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+  "summary": "文章围绕 NSA 引发的安全恐慌，审视硬件安全密钥在相关威胁背景下是否仍然可靠，并尝试以更客观、完整的视角评估其安全性。现有内容仅包含标题、链接和讨论区元数据，未提供具体论点、攻击方式或技术细节。",
+  "tech_stack": [
+    "Hardware Security Keys",
+    "FIDO2",
+    "WebAuthn",
+    "Public-key Cryptography",
+    "NSA"
+  ],
+  "problem_solved": "分析针对硬件安全密钥的安全担忧，区分真实风险与因 NSA 恐慌而产生的过度解读。",
+  "why_valuable": "它能帮助安全从业者和普通用户判断硬件密钥当前是否仍值得信任，并理解相关事件对其认证安全的影响。",
+  "tags": [
+    "Hardware Security",
+    "FIDO2",
+    "Cryptography",
+    "NSA",
+    "Security"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-05T16:57:25.900729+00:00",
+  "updated_at": "2026-12-05T16:58:38.662423+00:00",
+  "published_to": []
+}

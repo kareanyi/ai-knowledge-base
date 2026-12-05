@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261205-005",
+  "source": "rss",
+  "source_url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+  "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+  "summary": "这项研究提出，运动促进肌肉增长的主要机制可能并非传统观点所强调的增强蛋白质合成，而是优先降低肌肉蛋白的分解速率。文章通过比较运动前后或不同训练条件下的肌肉蛋白周转，挑战了以“肌肉蛋白合成增强”解释运动性肌肥大的常见叙事。",
+  "tech_stack": [
+    "Cell Biology",
+    "Proteomics",
+    "Protein Turnover",
+    "Exercise Physiology"
+  ],
+  "problem_solved": "研究旨在解释运动如何推动肌肉肥大，并重新评估蛋白质合成与分解在肌肥大过程中的相对作用。",
+  "why_valuable": "该发现可能改进针对肌肉增长的训练、营养和恢复策略，并纠正运动科学领域对肌肥大机制的既有理解。",
+  "tags": [
+    "Muscle Hypertrophy",
+    "Protein Breakdown",
+    "Exercise",
+    "Muscle Biology"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-05T16:57:15.842326+00:00",
+  "updated_at": "2026-12-05T16:58:38.662216+00:00",
+  "published_to": []
+}

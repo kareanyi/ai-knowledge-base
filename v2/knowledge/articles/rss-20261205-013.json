@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261205-013",
+  "source": "rss",
+  "source_url": "https://github.com/openai/mcpfs",
+  "title": "OpenAI mcpfs: MCP Filesystem Tools",
+  "summary": "OpenAI 的 mcpfs 是一个通过 Model Context Protocol（MCP）暴露文件系统操作的工具项目，使 AI 客户端能够以标准化方式浏览、读取和管理本地文件。该项目将文件系统能力封装为 MCP 工具，方便开发者为 OpenAI 及其他兼容 MCP 的智能体接入文件访问功能。",
+  "tech_stack": [
+    "Model Context Protocol",
+    "OpenAI API",
+    "Filesystem API",
+    "MCP SDK"
+  ],
+  "problem_solved": "解决 AI 应用缺少标准化本地文件浏览与操作能力的问题。",
+  "why_valuable": "它以标准化、低成本的方式为智能体补充可靠的上下文读取和文件管理工具。",
+  "tags": [
+    "MCP",
+    "OpenAI",
+    "Filesystem",
+    "AI Tools",
+    "Agents"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-05T16:57:56.361653+00:00",
+  "updated_at": "2026-12-05T16:58:38.663020+00:00",
+  "published_to": []
+}

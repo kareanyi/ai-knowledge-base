@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261205-008",
+  "source": "rss",
+  "source_url": "https://emi-h.com/articles/binary-lifting.html",
+  "title": "Binary Lifting",
+  "summary": "文章主题为二进制提升（Binary Lifting）算法，这是一种通过预计算和倍增处理树上祖先查询、路径距离及动态更新等问题的常用方法。提供的摘录仅包含文章链接和 Hacker News 讨论元数据，未包含正文细节，因此具体实现与应用范围无法确认。",
+  "tech_stack": [
+    "Binary Lifting",
+    "Tree Data Structures",
+    "Dynamic Programming",
+    "Algorithms"
+  ],
+  "problem_solved": "高效回答树结构中的祖先查询、路径距离计算以及支持节点更新的问题。",
+  "why_valuable": "它能将部分树上查询从线性时间优化到对数时间，并提供易于扩展的动态查询方案。",
+  "tags": [
+    "Algorithms",
+    "Binary Lifting",
+    "Data Structures",
+    "Trees",
+    "Dynamic Programming"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-05T16:57:29.975069+00:00",
+  "updated_at": "2026-12-05T16:58:38.662523+00:00",
+  "published_to": []
+}

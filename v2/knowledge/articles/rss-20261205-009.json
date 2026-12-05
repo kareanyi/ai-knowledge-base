@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261205-009",
+  "source": "rss",
+  "source_url": "https://www.catpassword.com",
+  "title": "Website where an animated cat generates your password",
+  "summary": "Cat Password 是一个通过动画猫生成密码的趣味网站，将密码生成过程以可视化、拟人化的方式呈现。该项目强调创意交互与实用性结合，但现有内容未提供其具体密码算法、安全性或技术实现细节。",
+  "tech_stack": [],
+  "problem_solved": "为用户提供一种更直观、有趣且可能更易记的随机密码生成方式。",
+  "why_valuable": "它把常规密码工具改造成具有娱乐性的互动体验，有助于提升用户创建和使用强密码的参与感。",
+  "tags": [
+    "Password Generator",
+    "Web Security",
+    "Animated UI",
+    "Interactive Tool"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-05T16:57:34.361533+00:00",
+  "updated_at": "2026-12-05T16:58:38.662640+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261205-011",
+  "source": "rss",
+  "source_url": "https://github.com/eslint/eslint/discussions/21626",
+  "title": "Why not rewrite ESLint in Rust?",
+  "summary": "该内容来自 ESLint 官方 GitHub 社区中关于“为何不使用 Rust 重写 ESLint”的讨论，核心议题可能涉及 ESLint 的性能瓶颈、架构演进与重写成本之间的权衡。现有材料仅提供讨论链接及社区互动数据，未包含具体正文，因此无法确认作者最终结论。",
+  "tech_stack": [
+    "ESLint",
+    "Rust",
+    "JavaScript",
+    "Node.js"
+  ],
+  "problem_solved": "探讨是否应通过使用 Rust 重写 ESLint 来提升静态分析性能，同时评估迁移带来的维护成本和生态兼容性。",
+  "why_valuable": "这一讨论有助于开发者理解 ESLint 架构演进的取舍，并权衡性能收益、开发效率与生态稳定性。",
+  "tags": [
+    "ESLint",
+    "Rust",
+    "Static Analysis",
+    "Performance",
+    "Developer Tools"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-05T16:57:45.329846+00:00",
+  "updated_at": "2026-12-05T16:58:38.662836+00:00",
+  "published_to": []
+}
