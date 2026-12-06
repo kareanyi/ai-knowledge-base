@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261206-014",
+  "source": "rss",
+  "source_url": "https://viva.pressbooks.pub/openmusictheory/",
+  "title": "Open Music Theory",
+  "summary": "Open Music Theory 是一个开放获取的音乐理论教材网站，系统介绍调式、和声、节奏、曲式与听觉训练等核心知识。内容以协作式、免费开放的在线教材形式发布，适合作为大学课程、个人学习或补充教学资源。",
+  "tech_stack": [
+    "Pressbooks",
+    "HTML",
+    "CSS"
+  ],
+  "problem_solved": "为学生、自学者和教师提供免费、系统且可在线访问的音乐理论学习材料，降低相关课程与教材的使用门槛。",
+  "why_valuable": "开放教材兼具内容广度、可浏览性和复用性，既能支持系统学习，也能方便教师整合或改编课程资源。",
+  "tags": [
+    "Open Textbook",
+    "Music Theory",
+    "Online Learning",
+    "Open Education",
+    "Music Education"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-06T16:57:10.125839+00:00",
+  "updated_at": "2026-12-06T16:57:44.461278+00:00",
+  "published_to": []
+}

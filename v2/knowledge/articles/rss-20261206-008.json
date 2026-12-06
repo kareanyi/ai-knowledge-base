@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261206-008",
+  "source": "rss",
+  "source_url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "title": "Local models are good enough now",
+  "summary": "文章讨论本地运行的大语言模型如今已具备足够实用性，能够在部分场景中替代或减少对云端模型服务的依赖。现有元数据显示该文章在 Hacker News 获得了较高关注度，但正文未提供具体模型、基准测试或部署细节。",
+  "tech_stack": [
+    "Local LLMs",
+    "On-device Inference",
+    "Model Quantization"
+  ],
+  "problem_solved": "本地模型通过降低对云端服务的依赖，帮助开发者和个人在隐私、成本、离线可用性及延迟方面获得更可控的 AI 能力。",
+  "why_valuable": "本地模型能力的提升可能让高质量 AI 更易部署，并降低数据外传、API 费用和网络依赖带来的风险。",
+  "tags": [
+    "Local LLM",
+    "AI",
+    "On-device AI",
+    "Privacy",
+    "Inference"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-06T16:56:31.952806+00:00",
+  "updated_at": "2026-12-06T16:57:44.460208+00:00",
+  "published_to": []
+}

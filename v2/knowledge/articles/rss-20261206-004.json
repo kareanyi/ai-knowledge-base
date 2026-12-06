@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261206-004",
+  "source": "rss",
+  "source_url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+  "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+  "summary": "本文回顾了 Mt. Gox 交易所倒闭后向债权人偿付资金的历程，重点关注这一长期过程为何在十二年后仍未结束。内容通过梳理时间线，呈现破产程序、资产处置与资金分配中的持续延迟。",
+  "tech_stack": [
+    "Blockchain Analysis",
+    "Cryptocurrency",
+    "Data Visualization"
+  ],
+  "problem_solved": "梳理 Mt. Gox 债权人在长达十二年的等待中所经历的偿付延迟及其关键时间节点。",
+  "why_valuable": "该时间线帮助读者理解 Mt. Gox 善后工作的复杂性，并揭示早期加密货币交易所倒闭对投资者和债权人的长期影响。",
+  "tags": [
+    "MtGox",
+    "Cryptocurrency",
+    "Bankruptcy",
+    "Creditors",
+    "Blockchain"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-06T16:56:08.616484+00:00",
+  "updated_at": "2026-12-06T16:57:44.459366+00:00",
+  "published_to": []
+}

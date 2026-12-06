@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261206-005",
+  "source": "rss",
+  "source_url": "https://rootbar.app/",
+  "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+  "summary": "Rootbar 是一款 macOS 窗口管理工具，在 Dock 上方显示一个项目栏，用于按照项目对打开的窗口进行分组和排序。它帮助用户快速识别并切换不同项目相关的应用程序窗口。",
+  "tech_stack": [
+    "macOS",
+    "Swift",
+    "AppKit",
+    "macOS Dock API"
+  ],
+  "problem_solved": "解决 macOS 上窗口按应用混杂、难以定位特定项目窗口的问题。",
+  "why_valuable": "通过项目化组织窗口，降低多任务开发过程中的上下文切换成本，并提高窗口查找效率。",
+  "tags": [
+    "macOS",
+    "Window Management",
+    "Productivity",
+    "Developer Tools"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-06T16:56:13.358396+00:00",
+  "updated_at": "2026-12-06T16:57:44.459595+00:00",
+  "published_to": []
+}

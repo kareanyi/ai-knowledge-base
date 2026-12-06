@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261206-003",
+  "source": "rss",
+  "source_url": "https://twitter.com/ns123abc/status/2128911006709457268",
+  "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+  "summary": "文章讨论 OpenAI CFO 对“30 亿美元广告业务年化运行率”这一说法的解释：该数字可能是基于单日表现简单年化推算，而非基于长期、持续的广告收入数据。讨论重点在于识别一次性短期数据与稳定业务规模之间的差异，并对该预测的可靠性保持谨慎。",
+  "tech_stack": [
+    "OpenAI",
+    "X (Twitter)",
+    "Hacker News"
+  ],
+  "problem_solved": "澄清 OpenAI 所称“30 亿美元广告运行率”的估算口径，避免读者将基于单日数据的外推误解为已验证的长期收入水平。",
+  "why_valuable": "揭示了高增长科技公司披露中常见的年化推算方法，帮助投资者、从业者和用户更准确地评估商业数据。",
+  "tags": [
+    "OpenAI",
+    "Advertising",
+    "Revenue",
+    "Business Analysis",
+    "Social Media"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-06T16:55:48.921991+00:00",
+  "updated_at": "2026-12-06T16:57:44.452000+00:00",
+  "published_to": []
+}

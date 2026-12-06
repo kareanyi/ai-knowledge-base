@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261206-017",
+  "source": "rss",
+  "source_url": "https://oleksgorpynich.com/blog/claude-drone",
+  "title": "I gave Claude a $100 drone and some instructions",
+  "summary": "文章记录了作者将一架价值 100 美元的实体无人机交给 Claude，并通过指令让模型控制其完成任务的实验。文章重点可能在于探索大语言模型与现实设备结合后的自主行动能力、可靠性及潜在风险。",
+  "tech_stack": [
+    "Claude",
+    "LLM",
+    "Drones",
+    "Robotics"
+  ],
+  "problem_solved": "探索大语言模型如何理解自然语言指令并将其转化为对实体无人机的实际操作，从而实现智能体的物理世界交互。",
+  "why_valuable": "该实验展示了低成本 AI 智能体从数字环境延伸至现实世界的能力边界，并为机器人控制、边缘智能和安全应用提供实践参考。",
+  "tags": [
+    "AI Agent",
+    "LLM",
+    "Drone",
+    "Robotics",
+    "Automation"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-06T16:57:25.338920+00:00",
+  "updated_at": "2026-12-06T16:57:44.461800+00:00",
+  "published_to": []
+}
