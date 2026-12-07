@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261207-013",
+  "source": "rss",
+  "source_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+  "title": "Lawmakers Probe Data Security at ID Verification Firms",
+  "summary": "美国立法者正在调查身份验证公司的数据安全状况，重点关注其处理敏感身份信息的方式及潜在的安全风险。此次调查反映了监管机构对身份认证服务商的隐私保护、漏洞防范和合规责任的日益关注。",
+  "tech_stack": [],
+  "problem_solved": "针对身份验证企业可能发生的数据泄露、隐私违规和身份欺诈风险，立法者正试图加强监督与问责。",
+  "why_valuable": "身份验证企业持有大量敏感个人数据，其安全水平直接影响数字身份可信度、用户隐私和身份欺诈风险。",
+  "tags": [
+    "Cybersecurity",
+    "Data Privacy",
+    "Identity Verification",
+    "Regulation",
+    "Data Breach"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-07T21:35:44.801256+00:00",
+  "updated_at": "2026-12-07T21:37:32.059057+00:00",
+  "published_to": []
+}

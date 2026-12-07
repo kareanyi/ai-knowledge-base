@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261207-019",
+  "source": "rss",
+  "source_url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+  "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+  "summary": "文章介绍如何利用 LoRa 为无互联网接入的高山小屋构建离网通信方案，使偏远地区设备或人员能够在缺乏传统网络基础设施的情况下进行远距离数据传输。通过结合低功耗无线技术与自主供电，该方案重点展示了实际部署中的可行性及物联网应用价值。",
+  "tech_stack": [
+    "LoRa",
+    "LoRaWAN",
+    "IoT",
+    "Solar Power",
+    "Embedded Systems"
+  ],
+  "problem_solved": "为没有互联网或蜂窝网络覆盖的高山小屋提供低成本、低功耗的远距离通信与数据回传能力。",
+  "why_valuable": "它为偏远地区环境监测、设备联网和应急通信提供了一种易于部署且不依赖基础设施的自给自足方案。",
+  "tags": [
+    "LoRa",
+    "Off-Grid",
+    "IoT",
+    "Wireless Communication",
+    "Alpine Technology"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-07T21:37:31.419645+00:00",
+  "updated_at": "2026-12-07T21:37:32.059618+00:00",
+  "published_to": []
+}

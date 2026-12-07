@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261207-008",
+  "source": "rss",
+  "source_url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+  "title": "GitHub needs collective moderation primitives",
+  "summary": "文章认为 GitHub 需要引入更强大的集体审核机制，以应对平台内容治理、社区协作和规则执行中的复杂问题。其核心观点是，审核能力不应完全依赖平台单方面或少数管理员，而应通过社区参与建立更透明、可协作的治理方式。",
+  "tech_stack": [
+    "GitHub",
+    "Markdown"
+  ],
+  "problem_solved": "解决 GitHub 在内容审核和社区治理方面缺乏集体协作机制、难以兼顾规模化与透明度的 问题。",
+  "why_valuable": "集体审核机制能够提升平台规则执行的一致性、透明度和社区问责能力，并减轻单一管理者的治理压力。",
+  "tags": [
+    "GitHub",
+    "Moderation",
+    "Community Governance",
+    "Open Source",
+    "Platform Policy"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-07T21:35:19.906304+00:00",
+  "updated_at": "2026-12-07T21:37:32.058561+00:00",
+  "published_to": []
+}

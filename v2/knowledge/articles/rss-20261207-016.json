@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261207-016",
+  "source": "rss",
+  "source_url": "https://www.int08h.com/post/p-256-obituary/",
+  "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+  "summary": "文章以讣告形式回顾 NIST P-256（secp256r1）这一长期主导 TLS、数字证书、硬件密钥和安全芯片领域的椭圆曲线，并分析其被淘汰或退役的技术与标准化原因。其核心在于说明 P-256 从主流安全基线走向退场将对现有密码基础设施、协议实现及迁移路线产生的影响。",
+  "tech_stack": [
+    "Cryptography",
+    "Elliptic Curve Cryptography",
+    "NIST P-256",
+    "ECDSA",
+    "TLS"
+  ],
+  "problem_solved": "解释广泛使用的 NIST P-256 曲线为何走向退役，并帮助安全团队评估现有部署风险与替代迁移方案。",
+  "why_valuable": "P-256 曾是全球互联网和硬件安全体系中的核心算法，对其失效原因的梳理能够直接影响证书、密钥、协议及密码学产品的长期安全规划。",
+  "tags": [
+    "Cryptography",
+    "Elliptic Curve",
+    "P-256",
+    "Security",
+    "Deprecation"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-07T21:37:15.207610+00:00",
+  "updated_at": "2026-12-07T21:37:32.059353+00:00",
+  "published_to": []
+}

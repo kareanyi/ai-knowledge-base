@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261207-014",
+  "source": "rss",
+  "source_url": "https://www.materia-ui.com/",
+  "title": "Materia-UI: A Final Fantasy VII UI component library",
+  "summary": "Materia-UI 是一套受《最终幻想 VII》经典界面美学启发的 UI 组件库，专注于复刻游戏中的标志性视觉风格与交互体验。它面向希望打造复古 RPG 风格、像素化或游戏化 Web 界面的开发者。",
+  "tech_stack": [
+    "React",
+    "JavaScript",
+    "CSS",
+    "HTML"
+  ],
+  "problem_solved": "为开发者快速构建具有《最终幻想 VII》独特视觉风格和交互体验的 Web 界面提供现成组件。",
+  "why_valuable": "它省去了从零实现复古游戏 UI 的设计与开发成本，并能让 Web 应用更容易形成鲜明、统一的游戏化风格。",
+  "tags": [
+    "React",
+    "UI Library",
+    "Game UI",
+    "Final Fantasy",
+    "Retro Design"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-07T21:35:49.421927+00:00",
+  "updated_at": "2026-12-07T21:37:32.059167+00:00",
+  "published_to": []
+}

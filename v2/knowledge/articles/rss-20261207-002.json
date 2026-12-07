@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261207-002",
+  "source": "rss",
+  "source_url": "https://cohere.com/blog/transcribe-2",
+  "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "summary": "文章介绍了 Cohere Transcribe 2，一款开放权重的语音识别模型，目标是提供可自行部署和微调的现代 ASR 方案。其核心价值在于降低语音识别技术的使用门槛，并增强企业对数据、模型定制和私有化部署的控制能力。",
+  "tech_stack": [
+    "PyTorch",
+    "Transformer",
+    "Speech Recognition",
+    "Open-Weight Models"
+  ],
+  "problem_solved": "解决企业和开发者对高性能、可定制且可私有化部署的语音识别模型的需求。",
+  "why_valuable": "开放权重不仅便于研究、微调和本地推理，还能减少对封闭商业语音识别 API 的依赖，并提升数据隐私与部署灵活性。",
+  "tags": [
+    "ASR",
+    "Speech Recognition",
+    "Open Weights",
+    "Multimodal AI",
+    "On-Premise"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-07T21:34:42.198906+00:00",
+  "updated_at": "2026-12-07T21:37:32.051008+00:00",
+  "published_to": []
+}

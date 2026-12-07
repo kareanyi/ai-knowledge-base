@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261207-015",
+  "source": "rss",
+  "source_url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+  "title": "The Flattening of Culture Enters the A.I. Era",
+  "summary": "文章探讨文化扁平化趋势如何进入人工智能时代，分析生成式 AI、社交媒体与信息消费方式对文化层级、创作生态和审美标准的潜在影响。内容侧重文化评论，并结合 Hacker News 社区讨论呈现不同视角。",
+  "tech_stack": [
+    "Generative AI",
+    "Machine Learning",
+    "Social Media",
+    "Algorithmic Curation"
+  ],
+  "problem_solved": "通过文化评论解释人工智能与平台化传播如何重塑大众文化，并引发创作、策展及文化评价方面的思考。",
+  "why_valuable": "它有助于读者理解 AI 普及之外更广泛的社会文化后果，并为技术冲击下的创作与审美讨论提供框架。",
+  "tags": [
+    "AI",
+    "Culture",
+    "Media",
+    "Generative AI",
+    "Essay"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-07T21:35:54.185230+00:00",
+  "updated_at": "2026-12-07T21:37:32.059264+00:00",
+  "published_to": []
+}

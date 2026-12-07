@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261207-006",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50797973",
+  "title": "Ask HN: Is Learning a Waste of Time?",
+  "summary": "作者分享了自己投入约三年、累计 3,100 多小时开发时间追踪器的经历，并向社区征求产品设计反馈。讨论重点是开发者能否借助 AI 在极短时间内快速复刻复杂应用，以及这种效率提升是否会削弱学习、实践和长期积累的价值。",
+  "tech_stack": [
+    "AI-assisted Development",
+    "Time Tracking",
+    "Mobile App"
+  ],
+  "problem_solved": "该项目旨在解决个人时间记录、计时与活动追踪工具不足的问题，同时引出了 AI 时代深度学习是否仍有必要以及如何应对快速复刻的讨论。",
+  "why_valuable": "它通过真实开发案例揭示了 AI 工具对软件开发效率和产品迭代周期的巨大影响，为开发者重新思考学习成本、实践价值与产品差异化提供了参考。",
+  "tags": [
+    "AI",
+    "Software Development",
+    "Time Tracking",
+    "Learning",
+    "Hacker News"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-07T21:35:03.019353+00:00",
+  "updated_at": "2026-12-07T21:37:32.058356+00:00",
+  "published_to": []
+}

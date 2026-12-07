@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261207-011",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/2612.07426",
+  "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+  "summary": "文章深入研究住宅代理网络中的回传基础设施，分析代理节点如何通过出口节点、服务器及上游网络连接用户与目标网站。现有材料仅包含论文链接和 Hacker News 讨论数据，未提供正文或具体技术结论。",
+  "tech_stack": [
+    "Residential Proxies",
+    "Backhaul Infrastructure",
+    "Exit Nodes",
+    "Networking"
+  ],
+  "problem_solved": "解释住宅代理池背后的回传链路与节点调度机制，以揭示其网络架构和运行方式。",
+  "why_valuable": "深入理解住宅代理基础设施有助于安全研究人员评估代理网络的透明度、滥用风险与防御策略。",
+  "tags": [
+    "Networking",
+    "Residential Proxy",
+    "Infrastructure",
+    "Security",
+    "Backhaul"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-07T21:35:33.293284+00:00",
+  "updated_at": "2026-12-07T21:37:32.058878+00:00",
+  "published_to": []
+}

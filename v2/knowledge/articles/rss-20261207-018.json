@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261207-018",
+  "source": "rss",
+  "source_url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+  "title": "Critical Vulnerability Chain in TeamViewer Clients",
+  "summary": "TeamViewer 官方披露了客户端中的一条关键漏洞链（安全公告编号 TV-2026-1017），表明攻击者可能通过多个漏洞组合影响客户端安全。文章聚焦该漏洞链的严重性及其对使用 TeamViewer Remote Desktop 的组织所构成的风险，但当前提供的内容未包含具体漏洞编号、影响版本和修复细节。",
+  "tech_stack": [
+    "TeamViewer Remote Desktop",
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "problem_solved": "披露并推动修复 TeamViewer 客户端中可被组合利用的关键漏洞链，以降低远程访问环境被入侵的风险。",
+  "why_valuable": "及时了解官方漏洞链和补丁信息有助于企业安全团队快速开展资产排查、升级与威胁狩猎。",
+  "tags": [
+    "Vulnerability",
+    "Security",
+    "Remote Desktop",
+    "Patch Management",
+    "Cyber Security"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-07T21:37:26.574529+00:00",
+  "updated_at": "2026-12-07T21:37:32.059530+00:00",
+  "published_to": []
+}

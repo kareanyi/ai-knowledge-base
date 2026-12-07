@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261207-007",
+  "source": "rss",
+  "source_url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+  "title": "They are vibecoding in the field",
+  "summary": "文章探讨了开发者或研究者在实际业务与专业场景中采用“vibe coding”，即借助 AI 快速生成、修改和调试代码的实践。重点不只是展示效率提升，也涉及这种方法在真实环境中的适用边界、可靠性与协作方式。该主题从 Hacker News 的较高讨论热度来看引发了开发者社区的广泛关注。",
+  "tech_stack": [
+    "AI-assisted coding",
+    "Large Language Models",
+    "Code generation",
+    "Software development"
+  ],
+  "problem_solved": "通过让 AI 参与编码和迭代，帮助实践者降低开发门槛、缩短从需求到可用工具或软件的交付时间。",
+  "why_valuable": "它把生成式 AI 从代码演示带入真实应用场景，为判断 AI 辅助开发能否在专业实践中可靠落地提供参考。",
+  "tags": [
+    "AI",
+    "Vibe Coding",
+    "Developer Tools",
+    "LLM",
+    "Software Engineering"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-07T21:35:14.795347+00:00",
+  "updated_at": "2026-12-07T21:37:32.058458+00:00",
+  "published_to": []
+}
