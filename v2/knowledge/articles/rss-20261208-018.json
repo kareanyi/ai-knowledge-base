@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261208-018",
+  "source": "rss",
+  "source_url": "https://superspl.at/scene/5a0f9818",
+  "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+  "summary": "该项目展示了一只蓝色大闪蝶（Blue Morpho Didius）的 Gaussian Splat 三维场景，并附有其他 Morpho 蝴蝶的在线 splat 场景链接。内容侧重于以高保真三维形式呈现昆虫外观与形态。",
+  "tech_stack": [
+    "3D Gaussian Splatting"
+  ],
+  "problem_solved": "它解决了如何在网页上逼真呈现蓝色大闪蝶及 Morpho 属蝴蝶三维外观的问题。",
+  "why_valuable": "高保真的 Gaussian Splat 场景可广泛应用于数字标本记录、自然教育、虚拟展览和视觉研究。",
+  "tags": [
+    "Gaussian Splatting",
+    "3D",
+    "Butterfly",
+    "Digital Specimen",
+    "Web Showcase"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-08T20:10:35.492634+00:00",
+  "updated_at": "2026-12-08T20:10:42.071832+00:00",
+  "published_to": []
+}

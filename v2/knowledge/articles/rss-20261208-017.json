@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261208-017",
+  "source": "rss",
+  "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+  "title": "Security Update Regarding HashiCorp CI Systems",
+  "summary": "该内容发布了一项关于 HashiCorp CI 系统的安全更新，对应安全公告 HCSEC-2026-64，旨在向使用相关持续集成基础设施的用户传达风险与处置信息。讨论获得较高社区关注，但现有摘要未包含受影响产品、漏洞细节或具体修复步骤。",
+  "tech_stack": [
+    "HashiCorp",
+    "CI/CD",
+    "Security"
+  ],
+  "problem_solved": "通报并推动修复 HashiCorp CI 系统中的潜在安全问题，降低相关软件供应链和自动化流程遭受攻击的风险。",
+  "why_valuable": "及时披露并提供修复建议，有助于依赖 HashiCorp CI 系统的开发与运维团队快速评估影响、升级版本并加强防护。",
+  "tags": [
+    "Security",
+    "CI/CD",
+    "DevSecOps",
+    "Patch"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-08T20:10:30.178837+00:00",
+  "updated_at": "2026-12-08T20:10:42.071770+00:00",
+  "published_to": []
+}

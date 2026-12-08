@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261208-010",
+  "source": "rss",
+  "source_url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+  "title": "Plasma physics progress towards fusion energy",
+  "summary": "文章聚焦聚变能源研究中的等离子体物理进展，并讨论实现聚变所需的等离子体密度、温度和能量约束等条件。其核心重点是 Lawson 准则，即评估等离子体能否实现能量增益并维持自持聚变的重要物理判据。",
+  "tech_stack": [
+    "Plasma Physics",
+    "Fusion Energy",
+    "Lawson Criteria",
+    "Magnetic Confinement"
+  ],
+  "problem_solved": "解释如何利用等离子体物理与 Lawson 准则判断核聚变装置是否具备实现自持聚变和净能量输出的可行性。",
+  "why_valuable": "梳理 Lawson 准则有助于连接基础等离子体理论与聚变实验、工程设计，为评估聚变路线和推进商业化聚变能源提供依据。",
+  "tags": [
+    "Fusion",
+    "Plasma Physics",
+    "Lawson Criteria",
+    "Clean Energy",
+    "Energy Gain"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-08T20:09:55.778510+00:00",
+  "updated_at": "2026-12-08T20:10:42.071167+00:00",
+  "published_to": []
+}

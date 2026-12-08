@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261208-014",
+  "source": "rss",
+  "source_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+  "summary": "文章围绕 Donald Knuth 的演讲《Claude and The Art of Computer Programming》展开，探讨大语言模型 Claude 与经典计算机程序设计著作《The Art of Computer Programming》的结合。内容获得较高的社区关注度，并引发大量讨论，显示 AI 辅助编程及顶尖程序员如何看待这一趋势已成为热点议题。",
+  "tech_stack": [
+    "Claude",
+    "Anthropic",
+    "LLM",
+    "AI-assisted programming"
+  ],
+  "problem_solved": "探索如何利用 Claude 等 AI 工具辅助计算机程序设计、算法分析及相关知识学习。",
+  "why_valuable": "它将权威程序设计思想与生成式 AI 实践联系起来，为理解 AI 如何影响软件开发及计算机科学教育提供重要参考。",
+  "tags": [
+    "AI",
+    "Claude",
+    "Programming",
+    "Algorithms",
+    "Donald Knuth"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-08T20:10:15.227066+00:00",
+  "updated_at": "2026-12-08T20:10:42.071573+00:00",
+  "published_to": []
+}

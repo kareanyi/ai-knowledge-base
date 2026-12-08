@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261208-006",
+  "source": "rss",
+  "source_url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+  "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+  "summary": "文章批评欧盟正在以 Chat Control 立法框架为由，通过客户端扫描等后门机制引入大规模监控，可能绕过加密通信并削弱用户隐私。内容结合政策讨论与 Hacker News 社区反馈，聚焦数字自由、网络安全及民主社会中的监控风险。",
+  "tech_stack": [
+    "Client-side scanning",
+    "End-to-end encryption",
+    "EU regulation"
+  ],
+  "problem_solved": "揭示 Chat Control 提案可能通过技术后门与自动化内容扫描实施大规模通信监控的问题。",
+  "why_valuable": "它提醒开发者和公众关注隐私保护立法中的技术细节，因为相关措施可能影响加密安全、网络自由和基本权利。",
+  "tags": [
+    "Privacy",
+    "Mass Surveillance",
+    "Encryption",
+    "EU Regulation",
+    "Digital Rights"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-08T20:09:36.724174+00:00",
+  "updated_at": "2026-12-08T20:10:42.070798+00:00",
+  "published_to": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261208-013",
+  "source": "rss",
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+  "title": "Updates to R2 Pricing in 2027",
+  "summary": "Cloudflare 宣布将于 2027 年调整 R2 对象存储服务的定价。现有内容仅提供变更文章链接及 Hacker News 讨论信息，未包含具体价格、计费规则或迁移细节。",
+  "tech_stack": [
+    "Cloudflare R2",
+    "Object Storage",
+    "Cloudflare"
+  ],
+  "problem_solved": "为使用 R2 对象存储的开发者提供有关未来定价变化的必要通知，以便重新评估存储与流量成本。",
+  "why_valuable": "明确的定价更新可帮助开发者和云架构师优化预算，并提前应对使用成本变化。",
+  "tags": [
+    "Cloudflare",
+    "R2",
+    "Pricing",
+    "Object Storage",
+    "Cloud Cost"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-08T20:10:10.453471+00:00",
+  "updated_at": "2026-12-08T20:10:42.071484+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261208-001",
+  "source": "rss",
+  "source_url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+  "title": "Why I worry about superhuman AI persuasion",
+  "summary": "文章探讨了超人类 AI 在说服人类方面可能带来的风险，尤其是当其能够以极高效率和精准度影响舆论、决策或行为时。作者的核心担忧是，这类能力可能放大 misinformation、操纵和社会极化等问题的规模与影响。由于提供的材料仅包含标题、链接及讨论数据，具体论点和应对方案仍需阅读全文后确认。",
+  "tech_stack": [
+    "超人类 AI",
+    "自然语言生成",
+    "说服与影响力技术",
+    "AGI"
+  ],
+  "problem_solved": "针对超人类 AI 可能被用于大规模操纵人类信念和行为这一潜在风险进行预警与讨论。",
+  "why_valuable": "提前审视 AI 说服能力的治理与安全影响，有助于社会在相关技术成熟前建立必要的防护机制和决策框架。",
+  "tags": [
+    "AI Safety",
+    "AGI",
+    "Persuasion",
+    "Manipulation",
+    "Governance"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-08T20:09:12.825096+00:00",
+  "updated_at": "2026-12-08T20:10:42.063847+00:00",
+  "published_to": []
+}

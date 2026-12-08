@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261208-012",
+  "source": "rss",
+  "source_url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+  "title": "Australia Post hacked, data of 5M customers accessed",
+  "summary": "澳大利亚邮政遭遇黑客攻击，约500万名客户的数据被访问，事件凸显了大型公共服务机构面临的网络安全风险。报道内容聚焦客户信息泄露及其潜在影响，但未提供具体攻击技术或受影响数据类型的详细信息。",
+  "tech_stack": [],
+  "problem_solved": "报道并警示澳大利亚邮政客户数据遭大规模未授权访问的网络安全事件。",
+  "why_valuable": "该事件提醒企业与公共机构加强身份验证、访问控制和客户数据保护，并帮助用户评估个人信息和账户安全风险。",
+  "tags": [
+    "Cybersecurity",
+    "Data Breach",
+    "Australia Post",
+    "Customer Data",
+    "Incident Response"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-08T20:10:05.524781+00:00",
+  "updated_at": "2026-12-08T20:10:42.071376+00:00",
+  "published_to": []
+}

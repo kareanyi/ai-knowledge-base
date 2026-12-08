@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261208-008",
+  "source": "rss",
+  "source_url": "https://www.oceanergy.com/kite-gas-fuel-ship/",
+  "title": "Kite Gas/Fuel Ship",
+  "summary": "Oceanergy 介绍了“风筝燃气／燃料船”概念，利用大型牵引风筝为运输液化气体或燃料的船舶提供辅助动力。其目标是在传统船舶推进系统之外降低燃油消耗与运营排放，并为海运脱碳提供一种替代技术路径。",
+  "tech_stack": [
+    "Kite Power Systems",
+    "Tethered Kite Propulsion",
+    "LNG Shipping",
+    "Marine Engineering",
+    "Wind Energy"
+  ],
+  "problem_solved": "通过风筝捕获风能并辅助推进燃料运输船，减少传统船舶推进所需的化石能源及相应碳排放。",
+  "why_valuable": "该技术有望在不彻底更换现有船舶和燃料基础设施的情况下，提高能源效率并加速海运行业脱碳。",
+  "tags": [
+    "Marine Engineering",
+    "Kite Power",
+    "Decarbonization",
+    "LNG Shipping",
+    "Renewable Energy"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-08T20:09:45.891601+00:00",
+  "updated_at": "2026-12-08T20:10:42.070996+00:00",
+  "published_to": []
+}

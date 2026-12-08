@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261208-005",
+  "source": "rss",
+  "source_url": "https://openrouter.ai/state-of-ai/2026",
+  "title": "State of AI 2026 by OpenRouter",
+  "summary": "这是 OpenRouter 发布的《State of AI 2026》专题报告页面，旨在展示和讨论 2026 年 AI 行业发展状况。当前输入仅包含文章链接、讨论链接及社区互动数据，未提供报告正文，因此无法进一步确认其具体结论、模型趋势或分析指标。",
+  "tech_stack": [
+    "OpenRouter",
+    "Large Language Models",
+    "AI APIs"
+  ],
+  "problem_solved": "通过汇总 AI 行业趋势与相关数据，帮助读者了解 2026 年生成式 AI 生态的发展现状。",
+  "why_valuable": "该报告可为目标开发者和企业决策者提供行业趋势参考，用于辅助模型选型、技术规划与 AI 战略制定。",
+  "tags": [
+    "AI",
+    "Industry Report",
+    "LLM",
+    "OpenRouter",
+    "AI Trends"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-08T20:09:32.089921+00:00",
+  "updated_at": "2026-12-08T20:10:42.070625+00:00",
+  "published_to": []
+}

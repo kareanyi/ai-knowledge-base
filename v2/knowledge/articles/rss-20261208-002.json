@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261208-002",
+  "source": "rss",
+  "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+  "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+  "summary": "GitHub 介绍其 Copilot Fusion 编码智能体在同类产品中的评测表现，称其位居第一，同时使用成本仅约为其他主流编码智能体的三分之一。文章重点突出了 Copilot Fusion 在代码任务能力、性价比和开发者生产力方面的优势。",
+  "tech_stack": [
+    "GitHub Copilot",
+    "AI Coding Agents",
+    "Large Language Models",
+    "Software Development Tools"
+  ],
+  "problem_solved": "帮助开发者在代码生成与自动化编程任务中获得兼顾执行效果和使用成本的 AI 编码智能体。",
+  "why_valuable": "更低的使用成本配合领先的编码表现，可减少团队部署 AI 编程工具时的投入并提升开发效率。",
+  "tags": [
+    "AI",
+    "Coding Agent",
+    "GitHub Copilot",
+    "Developer Productivity",
+    "Cost Optimization"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-08T20:09:17.352404+00:00",
+  "updated_at": "2026-12-08T20:10:42.064132+00:00",
+  "published_to": []
+}
