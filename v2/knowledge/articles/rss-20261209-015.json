@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261209-015",
+  "source": "rss",
+  "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+  "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+  "summary": "该文章介绍英国 AI 安全研究所（AINSI）使用新的网络安全靶场，对 Kimi K3.1 Pro 与 Claude Mythos 5 进行对比评估。结果显示，两款模型在相关网络安全测试中的表现大致相当，但摘要未披露具体任务、指标或评分细节。",
+  "tech_stack": [
+    "Kimi K3.1 Pro",
+    "Claude Mythos 5",
+    "Cyber Range",
+    "LLM Benchmarking",
+    "Cybersecurity"
+  ],
+  "problem_solved": "通过标准化网络安全靶场评估大语言模型在现实攻防场景中的能力与安全表现。",
+  "why_valuable": "该测试为比较先进模型的网络安全能力提供了更贴近实际任务、而非仅依赖静态基准的评估依据。",
+  "tags": [
+    "LLM",
+    "Cybersecurity",
+    "Benchmarking",
+    "AI Safety",
+    "Evaluation"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-09T23:16:17.062438+00:00",
+  "updated_at": "2026-12-09T23:17:09.964034+00:00",
+  "published_to": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261209-005",
+  "source": "rss",
+  "source_url": "https://olo-desktop.com/",
+  "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+  "summary": "Olo 是一个面向 Linux 的完整桌面环境，目标是提供类似 BeOS 的一体化桌面体验。文章介绍了其核心理念与项目主页，重点强调统一、整体的操作系统式桌面设计，而不仅是传统 Linux 上若干独立桌面组件的组合。",
+  "tech_stack": [
+    "Linux",
+    "BeOS-inspired Desktop",
+    "Graphical User Interface"
+  ],
+  "problem_solved": "Olo 试图解决传统 Linux 桌面组件分散、整体体验不一致的问题，提供一个统一且具有 BeOS 风格的完整桌面环境。",
+  "why_valuable": "它为追求简洁、一体化交互体验的 Linux 用户提供了一种区别于传统 GNOME、KDE 等桌面环境的替代选择。",
+  "tags": [
+    "Linux",
+    "Desktop Environment",
+    "BeOS",
+    "GUI",
+    "Unix"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-09T23:15:24.107105+00:00",
+  "updated_at": "2026-12-09T23:17:09.962590+00:00",
+  "published_to": []
+}

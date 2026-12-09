@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261209-006",
+  "source": "rss",
+  "source_url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+  "title": "After Oakland installed classroom air purifiers, kids missed less school",
+  "summary": "奥克兰学校安装教室空气净化器后，学生缺课情况有所减少。文章探讨了改善教室空气质量与提升学生到校率、出勤率之间的潜在关联。",
+  "tech_stack": [
+    "HEPA filtration",
+    "Classroom air purifiers",
+    "Indoor air quality monitoring"
+  ],
+  "problem_solved": "通过过滤教室空气中的污染物和病原体颗粒，减少空气污染对学生健康及出勤率的影响。",
+  "why_valuable": "为学校改善室内环境、减少疾病传播并提升学生出勤率提供了实际案例和政策依据。",
+  "tags": [
+    "Air Purification",
+    "Public Health",
+    "Education",
+    "School Attendance",
+    "HEPA"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-09T23:15:29.031443+00:00",
+  "updated_at": "2026-12-09T23:17:09.962745+00:00",
+  "published_to": []
+}

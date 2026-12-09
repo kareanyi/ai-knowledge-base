@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261209-014",
+  "source": "rss",
+  "source_url": "https://twitter.com/i/trending/2130681329087906197",
+  "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+  "summary": "该内容讨论 Anthropic CEO 对使用盗版书籍进行 AI 训练数据获取的立场，以及相关报道在 Hacker News 和社交平台引发的争议。核心议题包括训练数据版权、模型开发的数据需求，以及企业在知识产权与合规风险之间的权衡。",
+  "tech_stack": [
+    "Anthropic Claude",
+    "Large Language Models",
+    "Natural Language Processing",
+    "BitTorrent",
+    "Data Curation"
+  ],
+  "problem_solved": "它探讨了 AI 开发商在训练数据规模、获取成本与版权合规之间面临的实际矛盾。",
+  "why_valuable": "这一事件揭示了大语言模型训练的数据来源和版权治理难题，对理解 AI 行业的法律与伦理风险具有重要参考价值。",
+  "tags": [
+    "AI",
+    "Copyright",
+    "Training Data",
+    "Anthropic",
+    "Ethics"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-09T23:16:12.625037+00:00",
+  "updated_at": "2026-12-09T23:17:09.963893+00:00",
+  "published_to": []
+}

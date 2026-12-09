@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261209-011",
+  "source": "rss",
+  "source_url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+  "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+  "summary": "随着欧洲对美国科技企业的依赖与疑虑上升，LibreOffice 的下载量和捐赠额出现显著增长，反映出用户对开源办公软件和数字自主性的兴趣正在上升。文章讨论了欧洲技术主权诉求对主流办公套件采用趋势产生的影响。",
+  "tech_stack": [
+    "LibreOffice",
+    "Open-source software"
+  ],
+  "problem_solved": "为希望减少对美国专有软件依赖、重视数据控制与技术自主性的用户提供可替代的办公软件方案。",
+  "why_valuable": "它推动办公软件生态多元化，并赋予用户在成本、隐私、可维护性和长期技术自主性方面更多选择。",
+  "tags": [
+    "LibreOffice",
+    "OpenSource",
+    "DigitalSovereignty",
+    "Software",
+    "Europe"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-09T23:15:59.314213+00:00",
+  "updated_at": "2026-12-09T23:17:09.963466+00:00",
+  "published_to": []
+}

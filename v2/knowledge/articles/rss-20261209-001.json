@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261209-001",
+  "source": "rss",
+  "source_url": "https://crates.io/crates/zerostack-client-sdk",
+  "title": "Zerostack Client SDK – the Unix-like library for building agents",
+  "summary": "Zerostack Client SDK 是一个发布于 crates.io 的 Rust 客户端 SDK，定位为构建智能体时使用的类 Unix 库。当前提供的信息较少，主要展示项目包页面及其社区讨论链接，尚未包含详细功能、架构或使用示例。",
+  "tech_stack": [
+    "Rust",
+    "Crates.io"
+  ],
+  "problem_solved": "为开发者提供一套遵循类 Unix 设计理念的工具，以简化智能体客户端应用的构建。",
+  "why_valuable": "标准化智能体客户端开发接口，并借助 Rust 的包管理与分发生态降低集成和发布成本。",
+  "tags": [
+    "Rust",
+    "SDK",
+    "AI Agents",
+    "Client Library",
+    "Unix"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-09T23:15:01.445612+00:00",
+  "updated_at": "2026-12-09T23:17:09.955134+00:00",
+  "published_to": []
+}

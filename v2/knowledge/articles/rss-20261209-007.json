@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261209-007",
+  "source": "rss",
+  "source_url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+  "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+  "summary": "文章报道称，一名 Backblaze 客户在服务中发现了一个追踪像素，该像素会在加载时将用户的文件名发送给 LinkedIn，从而造成潜在的数据隐私泄露。事件凸显了第三方嵌入资源、追踪脚本与云存储通知机制之间被忽视的数据传输风险。",
+  "tech_stack": [
+    "HTML Tracking Pixel",
+    "HTTP Requests",
+    "Backblaze Cloud Storage",
+    "LinkedIn"
+  ],
+  "problem_solved": "揭示云存储服务通过追踪像素意外向第三方传输用户文件名所带来的隐私与安全风险。",
+  "why_valuable": "该案例提醒开发者和服务商审查外部资源加载及追踪机制，避免在用户不知情的情况下泄露敏感信息。",
+  "tags": [
+    "Privacy",
+    "Tracking Pixel",
+    "Cloud Storage",
+    "Security",
+    "Data Leakage"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-09T23:15:33.892352+00:00",
+  "updated_at": "2026-12-09T23:17:09.962897+00:00",
+  "published_to": []
+}

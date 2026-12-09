@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261209-020",
+  "source": "rss",
+  "source_url": "https://thestickerkitchen.com",
+  "title": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
+  "summary": "The Sticker Kitchen 是一项照片转实体贴纸的微服务：用户上传图片后，平台会制作并邮寄 6 张高品质、可放入洗碗机清洗的乙烯基贴纸。项目由一对夫妻开发，目前正在分享首批样品体验并征求用户反馈。",
+  "tech_stack": [
+    "Web Service",
+    "Image Upload",
+    "E-commerce",
+    "Print-on-demand",
+    "Vinyl Sticker Printing"
+  ],
+  "problem_solved": "它让用户能够轻松地将个人照片转化为可长期使用的个性化实体乙烯基贴纸，并省去自行设计和打印的繁琐过程。",
+  "why_valuable": "该服务将数字化照片与实体纪念品结合，兼具个性化、趣味性和实际使用价值。",
+  "tags": [
+    "Photo-to-Sticker",
+    "Vinyl Stickers",
+    "Print-on-demand",
+    "Personalization",
+    "Microservice"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-09T23:17:09.066723+00:00",
+  "updated_at": "2026-12-09T23:17:09.964718+00:00",
+  "published_to": []
+}

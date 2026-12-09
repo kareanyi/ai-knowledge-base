@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261209-012",
+  "source": "rss",
+  "source_url": "https://zed.dev/blog/gpui-own-repository",
+  "title": "GPUI Has Its Own Repository",
+  "summary": "Zed 宣布将 GPUI 拆分为独立仓库，使其不再仅作为 Zed 编辑器的内部组件存在。这样可以降低 GPUI 的使用门槛，让外部开发者更方便地贡献、复用和独立跟踪该图形用户界面框架。",
+  "tech_stack": [
+    "Rust",
+    "GPUI",
+    "Zed",
+    "Git"
+  ],
+  "problem_solved": "解决 GPUI 与 Zed 主项目耦合、难以被外部独立采用和贡献的问题。",
+  "why_valuable": "独立仓库能够促进 GPUI 的社区发展、版本迭代和跨项目复用，并提升其作为通用 GUI 框架的可见度。",
+  "tags": [
+    "Rust",
+    "GUI",
+    "Open Source",
+    "Developer Tools"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-09T23:16:03.309546+00:00",
+  "updated_at": "2026-12-09T23:17:09.963601+00:00",
+  "published_to": []
+}

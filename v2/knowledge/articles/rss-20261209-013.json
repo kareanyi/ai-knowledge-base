@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261209-013",
+  "source": "rss",
+  "source_url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+  "title": "France bill would jail Monero and crypto-mixer users for five years",
+  "summary": "法国一项拟议法案将使用隐私币 Monero 及加密货币混币服务的行为列为可判处五年监禁的违法活动。该提案反映了法国对加密金融隐私、匿名交易和反洗钱监管的显著收紧，也引发了关于个人财务自由与数字货币可追溯性的争论。",
+  "tech_stack": [
+    "Monero",
+    "Blockchain",
+    "Cryptocurrency",
+    "Crypto Mixers",
+    "Privacy Coins"
+  ],
+  "problem_solved": "通过针对隐私币和混币服务实施刑事处罚，限制匿名加密交易并强化反洗钱与金融监管。",
+  "why_valuable": "该法案揭示了匿名金融工具、监管政策与个人隐私权之间日益突出的冲突，对加密用户、开发者及政策制定者具有重要参考价值。",
+  "tags": [
+    "Monero",
+    "Regulation",
+    "Privacy",
+    "Cryptocurrency",
+    "Anti-Money-Laundering"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-09T23:16:08.223373+00:00",
+  "updated_at": "2026-12-09T23:17:09.963730+00:00",
+  "published_to": []
+}

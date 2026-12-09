@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261209-019",
+  "source": "rss",
+  "source_url": "https://weightspacelabs.ai/theta/",
+  "title": "Theta – A foundation model trained on neural network weights directly",
+  "summary": "Theta 是 Weightspace Labs 提出的一个基础模型，其核心创新在于直接以神经网络的权重（参数）作为训练语料，而非传统的文本或图像数据。该模型试图学习网络权重所隐含的结构与行为，从而在跨架构、跨任务的层面上进行泛化与预测，代表了「权重即数据」这一元学习范式的探索。",
+  "tech_stack": [
+    "PyTorch",
+    "Transformer",
+    "Foundation Models",
+    "Meta-Learning",
+    "Neural Network Weights"
+  ],
+  "problem_solved": "让模型直接从神经网络的参数中学习通用规律，从而摆脱对大规模标注文本数据的依赖，并实现跨模型、跨架构的通用推理与预测能力。",
+  "why_valuable": "如果权重能成为一等公民的训练数据，将大幅降低构建基础模型对昂贵数据的依赖，并为模型分析、压缩、迁移与安全研究提供新的通用工具。",
+  "tags": [
+    "Foundation Models",
+    "Meta-Learning",
+    "Model Weights",
+    "Representation Learning",
+    "Weightspace Labs"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-09T23:17:03.789849+00:00",
+  "updated_at": "2026-12-09T23:17:09.964583+00:00",
+  "published_to": []
+}

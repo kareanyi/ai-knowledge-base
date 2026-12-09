@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261209-002",
+  "source": "rss",
+  "source_url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+  "title": "Nvidia 10Q",
+  "summary": "该内容指向 NVIDIA 在美国证券交易委员会（SEC）EDGAR 系统中的 10-Q 季度监管文件页面。10-Q 通常用于披露公司的季度财务状况、经营业绩、风险因素及管理层讨论与分析，但当前输入未包含具体财务数据或文件正文。",
+  "tech_stack": [
+    "SEC EDGAR",
+    "XBRL",
+    "HTML"
+  ],
+  "problem_solved": "为投资者和分析师提供 NVIDIA 季度经营与财务状况的标准化监管披露信息。",
+  "why_valuable": "权威的季度披露有助于评估 NVIDIA 的盈利能力、业务变化、风险暴露和发展趋势。",
+  "tags": [
+    "NVIDIA",
+    "SEC",
+    "10-Q",
+    "Financial Disclosure",
+    "Quarterly Report"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-09T23:15:05.611187+00:00",
+  "updated_at": "2026-12-09T23:17:09.955454+00:00",
+  "published_to": []
+}

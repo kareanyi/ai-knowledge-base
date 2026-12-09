@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261209-018",
+  "source": "rss",
+  "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+  "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+  "summary": "HashiCorp 披露其 HCP Terraform 及其他 CI 系统遭遇了未经授权的访问，并发布安全事件更新通报。该事件表明云端基础设施管理平台和 DevOps 流水线可能成为攻击目标，需要关注访问控制、凭据安全与事件响应机制。",
+  "tech_stack": [
+    "HCP Terraform",
+    "Terraform",
+    "CI/CD",
+    "HashiCorp",
+    "Cloud Infrastructure"
+  ],
+  "problem_solved": "通报并说明针对 HCP Terraform 与 HashiCorp CI 系统的未授权访问事件，以帮助相关组织评估风险并采取缓解措施。",
+  "why_valuable": "该事件为云平台和 CI/CD 供应链安全防护实践提供了重要参考，有助于企业强化身份权限管理、监控告警和凭据保护。",
+  "tags": [
+    "Security",
+    "Incident",
+    "HCP Terraform",
+    "CI/CD",
+    "Access Control"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-09T23:16:55.058066+00:00",
+  "updated_at": "2026-12-09T23:17:09.964444+00:00",
+  "published_to": []
+}

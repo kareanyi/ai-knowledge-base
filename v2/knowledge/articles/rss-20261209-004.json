@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261209-004",
+  "source": "rss",
+  "source_url": "https://nearauth.ai/continuous-authentication",
+  "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+  "summary": "NearAuth 提出一种连续身份认证方案：当用户的手机靠近笔记本电脑时，手机可作为第二因素完成身份验证。该项目试图将传统的一次性二次验证转化为基于设备空间关系的持续认证体验。",
+  "tech_stack": [
+    "Mobile proximity sensing",
+    "Multi-factor authentication",
+    "Continuous authentication"
+  ],
+  "problem_solved": "通过利用手机与电脑的空间邻近关系，减少频繁输入验证码或使用独立认证器时的高频二次验证操作。",
+  "why_valuable": "它可能在保持多因素安全性的同时提升认证便利性，并降低用户因频繁验证而放弃使用安全机制的可能性。",
+  "tags": [
+    "Authentication",
+    "MFA",
+    "Continuous Authentication",
+    "Proximity",
+    "Security"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-09T23:15:18.068566+00:00",
+  "updated_at": "2026-12-09T23:17:09.962384+00:00",
+  "published_to": []
+}

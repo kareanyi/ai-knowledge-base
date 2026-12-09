@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261209-008",
+  "source": "rss",
+  "source_url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+  "title": ".NET Framework flaw lets unauthenticated attackers run code",
+  "summary": "文章报道了 .NET Framework 与 ASP.NET/IIS 组件中的一个远程代码执行漏洞，未认证攻击者可能利用该漏洞在服务器上执行任意代码。该问题凸显了运行传统 .NET 栈的 Web 应用在补丁、配置和边界防护方面的安全风险。",
+  "tech_stack": [
+    ".NET Framework",
+    "ASP.NET",
+    "IIS",
+    "C#"
+  ],
+  "problem_solved": "揭示并分析了 .NET Framework Web 栈中可导致未认证远程代码执行的高危漏洞及其安全影响。",
+  "why_valuable": "它能帮助使用 IIS 和 ASP.NET 的组织识别暴露面、评估攻击风险并优先部署相应的缓解与补丁措施。",
+  "tags": [
+    "Security",
+    "RCE",
+    "ASP.NET",
+    "IIS",
+    "Vulnerability"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-09T23:15:38.713039+00:00",
+  "updated_at": "2026-12-09T23:17:09.963042+00:00",
+  "published_to": []
+}
