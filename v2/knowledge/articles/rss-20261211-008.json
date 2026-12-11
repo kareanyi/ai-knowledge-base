@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261211-008",
+  "source": "rss",
+  "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "title": "GitLab pushes a prompt injection to every instance",
+  "summary": "文章关注 GitLab 向其平台或产品中的每个实例推送提示注入指令的现象，揭示 AI 系统在集成第三方服务时可能遭遇不可见指令操纵。文章强调这种大范围、分发式的注入方式如何影响依赖 GitLab 工作流的开发者与 AI 助手，并促使团队重新审视软件供应链和提示词边界。",
+  "tech_stack": [
+    "GitLab",
+    "LLM",
+    "AI Assistants",
+    "Prompt Injection"
+  ],
+  "problem_solved": "识别并分析 GitLab 大范围分发提示注入所带来的隐蔽 AI 安全与供应链风险。",
+  "why_valuable": "该事件展示了单个上游平台如何将恶意或非预期指令传播至大量实例，为 AI 工具集成和软件供应链防护提供了重要警示。",
+  "tags": [
+    "GitLab",
+    "Prompt Injection",
+    "AI Security",
+    "Supply Chain"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-11T01:19:55.028994+00:00",
+  "updated_at": "2026-12-11T01:21:10.174751+00:00",
+  "published_to": []
+}

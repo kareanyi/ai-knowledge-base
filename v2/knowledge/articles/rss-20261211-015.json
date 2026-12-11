@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261211-015",
+  "source": "rss",
+  "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+  "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+  "summary": "ZAYA1.5-8B-Diffusion 是 Zyphra 推出的扩散式语言模型，在 SWE-bench Verified 上达到 61.1% 的成绩。主打高效解码，宣称速度提升至现有方案的 2.1 倍，目标是降低代码智能体执行软件工程任务的推理成本。",
+  "tech_stack": [
+    "Diffusion Language Model",
+    "ZAYA1.5-8B",
+    "SWE-bench Verified",
+    "Software Engineering Agent"
+  ],
+  "problem_solved": "通过扩散式生成与更快的解码机制，提升代码模型在真实软件工程任务中的准确率和执行效率。",
+  "why_valuable": "在仅 8B 参数规模下兼顾高 SWE-bench 成绩与高吞吐解码，有助于降低代码智能体在研究和生产环境中的部署门槛。",
+  "tags": [
+    "Diffusion LLM",
+    "Code Model",
+    "SWE-bench",
+    "Fast Decoding",
+    "AI Agent"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-11T01:20:44.946426+00:00",
+  "updated_at": "2026-12-11T01:21:10.175469+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261211-012",
+  "source": "rss",
+  "source_url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+  "title": "How Boom Supersonic is building a jet engine from scratch [video]",
+  "summary": "该视频介绍了 Boom Supersonic 如何从零开始设计并制造喷气发动机，聚焦其用于超声速客机的推进系统研发过程。内容体现了航空发动机在性能、效率、可持续性与可制造性方面的综合工程挑战。",
+  "tech_stack": [
+    "Aerospace Engineering",
+    "Jet Propulsion",
+    "CAD",
+    "Additive Manufacturing",
+    "Composite Materials"
+  ],
+  "problem_solved": "通过自主研发喷气发动机，为 Boom Supersonic 的超声速客机提供满足高速飞行、推力和能效要求的专用动力系统。",
+  "why_valuable": "发动机自主研制不仅是超声速商业飞行的技术核心，也关系到航空公司的供应链独立性、运行成本与环保目标能否实现。",
+  "tags": [
+    "Aerospace",
+    "Jet Engine",
+    "Supersonic Aviation",
+    "Manufacturing",
+    "Engineering"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-11T01:20:23.607986+00:00",
+  "updated_at": "2026-12-11T01:21:10.175167+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261211-017",
+  "source": "rss",
+  "source_url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+  "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+  "summary": "文章探讨漏洞数量激增背后的根本原因，认为这主要源于四十多年累积的技术债务，而非单纯归咎于审计人员或安全检查流程。文章分析遗留系统、复杂架构与脆弱开发实践如何持续制造风险，并强调应通过系统性治理和现代化改造解决漏洞积压问题。",
+  "tech_stack": [
+    "Vulnerability Management",
+    "Technical Debt",
+    "Security Auditing",
+    "Risk Assessment",
+    "Legacy Systems"
+  ],
+  "problem_solved": "解释现代软件环境中漏洞长期大量涌现的深层原因，并推动安全治理从追究个人责任转向系统性识别和偿还技术债务。",
+  "why_valuable": "它帮助组织区分表面上的审计失效与真正的结构性根因，从而制定更有效的漏洞治理、软件现代化和安全投资策略。",
+  "tags": [
+    "Security",
+    "Technical Debt",
+    "Vulnerability Management",
+    "Auditing",
+    "Risk"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-11T01:20:54.785382+00:00",
+  "updated_at": "2026-12-11T01:21:10.175634+00:00",
+  "published_to": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261211-004",
+  "source": "rss",
+  "source_url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+  "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+  "summary": "报道称，外国黑客据报已攻破美国网络司令部，构成了涉及美国国家安全与军事网络基础设施的重大网络安全事件。由于提供的正文仅包含标题、来源及讨论链接，具体攻击方式、影响范围和证据目前尚不明确。",
+  "tech_stack": [
+    "Cybersecurity"
+  ],
+  "problem_solved": "该事件重点暴露了美国网络司令部面临外部网络攻击和高价值安全基础设施可能失守的防御风险。",
+  "why_valuable": "分析该事件有助于了解国家行为体攻击、网络防御缺口以及关键政府系统安全事件可能产生的战略影响。",
+  "tags": [
+    "Cybersecurity",
+    "Cyberattacks",
+    "NationalSecurity",
+    "Hacking",
+    "USMilitary"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-11T01:19:16.831478+00:00",
+  "updated_at": "2026-12-11T01:21:10.174285+00:00",
+  "published_to": []
+}

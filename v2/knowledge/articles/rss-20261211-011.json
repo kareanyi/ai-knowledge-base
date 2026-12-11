@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261211-011",
+  "source": "rss",
+  "source_url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+  "title": "Attention really is all you need",
+  "summary": "这篇文章围绕深度学习中的注意力机制展开，探讨其相较于传统循环神经网络在序列建模上的优势，以及 Transformer 架构为何能够成为现代 AI 系统的基础。尽管输入仅包含标题与讨论链接，但核心主题显然聚焦于 Attention 如何提升并行计算能力和长距离依赖建模能力。",
+  "tech_stack": [
+    "Attention Mechanism",
+    "Transformer",
+    "Deep Learning",
+    "Sequence Modeling",
+    "Python"
+  ],
+  "problem_solved": "解决传统循环序列模型在训练效率、长距离依赖捕获和特征表示方面的局限。",
+  "why_valuable": "有助于理解注意力机制和 Transformer 的核心原理，这是掌握大语言模型与现代生成式 AI 的基础。",
+  "tags": [
+    "Attention",
+    "Transformer",
+    "Deep Learning",
+    "NLP",
+    "AI"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-11T01:20:15.636500+00:00",
+  "updated_at": "2026-12-11T01:21:10.175061+00:00",
+  "published_to": []
+}

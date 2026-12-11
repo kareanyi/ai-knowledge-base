@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261211-016",
+  "source": "rss",
+  "source_url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+  "title": "Grafana introduces open-weight models for Observability",
+  "summary": "Grafana Labs 宣布推出面向可观测性场景的专用开放权重模型与决策模型，以增强其 AI 与数据分析能力。现有内容仅包含文章标题、链接及社区讨论信息，尚未提供具体模型架构、训练方式或产品集成细节。",
+  "tech_stack": [
+    "Grafana",
+    "Open-weight Models",
+    "Observability",
+    "Decision Models",
+    "AI"
+  ],
+  "problem_solved": "通过将专用开放权重模型和决策模型引入可观测性平台，帮助用户更有效地分析系统状态、定位异常并辅助运维决策。",
+  "why_valuable": "专用模型可提升 Grafana 在告警分析、故障诊断和运营决策方面的智能化能力，同时开放权重也有利于企业定制和审查模型行为。",
+  "tags": [
+    "Grafana",
+    "Observability",
+    "Open-weight Models",
+    "AI",
+    "Decision Models"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-11T01:20:49.351094+00:00",
+  "updated_at": "2026-12-11T01:21:10.175560+00:00",
+  "published_to": []
+}

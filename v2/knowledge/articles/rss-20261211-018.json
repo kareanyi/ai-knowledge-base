@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261211-018",
+  "source": "rss",
+  "source_url": "https://www.ff.bio/ui/evangelion",
+  "title": "Evangelion UI",
+  "summary": "《Evangelion UI》是一个以《新世纪福音战士》为主题的网页界面设计项目，展示了如何将动漫视觉风格融入交互式 UI。文章在 Hacker News 获得了 258 分和 51 条评论，表明该设计具有较高的关注度和讨论度，但现有内容未提供具体实现细节。",
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "problem_solved": "通过独特且高度还原的视觉设计，为网页界面提供更具辨识度和沉浸感的交互体验。",
+  "why_valuable": "它探索了主题化视觉语言在数字产品设计中的应用，可为前端设计与品牌表达提供参考。",
+  "tags": [
+    "UI Design",
+    "Frontend",
+    "Evangelion",
+    "Web Design",
+    "CSS"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-11T01:21:00.983740+00:00",
+  "updated_at": "2026-12-11T01:21:10.175757+00:00",
+  "published_to": []
+}

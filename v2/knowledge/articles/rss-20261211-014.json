@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261211-014",
+  "source": "rss",
+  "source_url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+  "title": "Art is best seen in person",
+  "summary": "文章探讨艺术家建立个人网站的价值，指出艺术作品虽然最适合在实体空间亲自体验，但个人网站仍能作为长期在线画廊，集中展示作品档案、创作经历与相关信息。它补充了传统展览和画廊渠道，为观众、收藏家及潜在合作方提供持续访问的入口。",
+  "tech_stack": [
+    "Web Design",
+    "Online Portfolio",
+    "Content Management System"
+  ],
+  "problem_solved": "解决艺术家作品展示渠道受限、实体展览缺乏持续在线档案以及潜在受众难以便捷浏览作品的问题。",
+  "why_valuable": "它为艺术家提供了一个不受地域和营业时间限制、可持续更新并直接连接观众的数字展示空间。",
+  "tags": [
+    "Artist Website",
+    "Digital Portfolio",
+    "Art Exhibition",
+    "Online Gallery",
+    "Creative Business"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-11T01:20:39.064252+00:00",
+  "updated_at": "2026-12-11T01:21:10.175379+00:00",
+  "published_to": []
+}

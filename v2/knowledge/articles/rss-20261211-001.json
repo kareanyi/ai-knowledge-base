@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261211-001",
+  "source": "rss",
+  "source_url": "https://github.com/Dicklesworthstone/pi_agent_rust",
+  "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
+  "summary": "pi_agent_rust 是一个使用 Rust 编写并在终端运行的原生 AI 编程代理 CLI，可通过命令行界面协助开发者执行代码相关任务。项目强调轻量、原生实现与可组合的代理工作流，但现有内容未提供详细功能、架构或使用文档。",
+  "tech_stack": [
+    "Rust",
+    "CLI",
+    "AI Agent",
+    "LLM"
+  ],
+  "problem_solved": "它为开发者提供一个可在终端中直接使用大语言模型完成编程辅助与自动化代码任务的命令行代理。",
+  "why_valuable": "原生 Rust CLI 通常具备较好的启动速度、资源效率和部署便利性，适合集成到本地开发流程及自动化工具链中。",
+  "tags": [
+    "Rust",
+    "AI Agent",
+    "Coding Assistant",
+    "CLI",
+    "Developer Tools"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-11T01:18:55.709464+00:00",
+  "updated_at": "2026-12-11T01:21:10.167171+00:00",
+  "published_to": []
+}

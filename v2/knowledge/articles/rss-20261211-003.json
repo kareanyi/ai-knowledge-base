@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261211-003",
+  "source": "rss",
+  "source_url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+  "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+  "summary": "这是 Binary Ninja 官方博客的一篇文章（Breaking HDCP 2.x 系列的第一部分），探讨如何通过逆向分析设备固件来提取并还原 HDCP 2.x 数字版权保护协议的密钥。文章聚焦于固件中密钥的存储位置、派生与提取手法，作为该系列后续分析的起点。",
+  "tech_stack": [
+    "Reverse Engineering",
+    "Binary Ninja",
+    "Firmware Analysis",
+    "HDCP 2.x",
+    "Cryptography"
+  ],
+  "problem_solved": "揭示 HDCP 2.x 密钥如何被硬编码或派生在设备固件中，从而实现协议安全性的实际逆向与验证。",
+  "why_valuable": "为硬件安全研究者提供了可复现的固件密钥提取方法，有助于评估显示/内容保护实现的真实安全性并推动防护改进。",
+  "tags": [
+    "Reverse Engineering",
+    "Firmware",
+    "HDCP",
+    "DRM",
+    "Security Research"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-11T01:19:08.044387+00:00",
+  "updated_at": "2026-12-11T01:21:10.167596+00:00",
+  "published_to": []
+}
