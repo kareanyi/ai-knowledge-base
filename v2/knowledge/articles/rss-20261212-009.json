@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261212-009",
+  "source": "rss",
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "title": "GPT-6.3 Astra",
+  "summary": "内容介绍了 OpenAI 的 GPT-6.3 Astra 模型，并引用 Artificial Analysis 的社交媒体评测及 Hacker News 社区讨论。该主题获得了较高关注度，但现有文本仅包含链接与互动数据，未提供模型架构、能力边界或基准测试细节。",
+  "tech_stack": [
+    "OpenAI",
+    "GPT-6.3 Astra",
+    "Large Language Models",
+    "AI Benchmarking"
+  ],
+  "problem_solved": "旨在提供新一代 OpenAI 大语言模型，以满足更复杂的通用人工智能任务需求。",
+  "why_valuable": "该发布受到社区高度关注，可能推动前沿模型的性能评测、应用开发与行业讨论。",
+  "tags": [
+    "LLM",
+    "OpenAI",
+    "GPT",
+    "Benchmarking",
+    "AI"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-12T01:20:04.868607+00:00",
+  "updated_at": "2026-12-12T01:21:20.202235+00:00",
+  "published_to": []
+}

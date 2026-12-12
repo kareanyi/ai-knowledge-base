@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261212-019",
+  "source": "rss",
+  "source_url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+  "title": "Drones that land on live power lines and recharge from the magnetic field",
+  "summary": "文章介绍了一种能够降落在带电输电线上，并利用电磁感应从线路磁场中获取电能、为无人机充电的方案。该技术有望降低无人机在电力基础设施巡检中的续航与换电难题。",
+  "tech_stack": [
+    "Drone",
+    "Wireless Charging",
+    "Electromagnetic Induction",
+    "Power Grid",
+    "Robotics"
+  ],
+  "problem_solved": "解决无人机在长距离电力线路巡检中续航不足、需要频繁返航换电或部署充电基础设施的问题。",
+  "why_valuable": "它可为电网巡检提供更持久、高效且部署成本更低的自主监测方案。",
+  "tags": [
+    "Drone",
+    "Wireless Charging",
+    "Power Grid",
+    "Robotics",
+    "Energy Harvesting"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-12T01:21:12.908033+00:00",
+  "updated_at": "2026-12-12T01:21:20.203581+00:00",
+  "published_to": []
+}

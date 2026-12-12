@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261212-010",
+  "source": "rss",
+  "source_url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+  "title": "Jank is being renamed to ClojureNative",
+  "summary": "Jank 编程语言及其项目现已更名为 ClojureNative，官方通过此公告正式完成品牌与项目命名更新。此次更名强化了该项目作为原生 Clojure 实现、专注于高性能编译与 C/C++ 互操作的定位。",
+  "tech_stack": [
+    "Clojure",
+    "ClojureNative",
+    "LLVM",
+    "C/C++"
+  ],
+  "problem_solved": "ClojureNative 旨在将 Clojure 的动态开发体验与基于 LLVM 的原生代码性能结合起来，并提供与 C/C++ 生态的互操作能力。",
+  "why_valuable": "该原生编译方案可让开发者同时获得 Clojure 的简洁性与高效表达，以及原生部署、低开销和现有 C/C++ 库复用等优势。",
+  "tags": [
+    "Clojure",
+    "Native Compilation",
+    "LLVM",
+    "Programming Languages",
+    "FFI"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-12T01:20:09.849473+00:00",
+  "updated_at": "2026-12-12T01:21:20.202364+00:00",
+  "published_to": []
+}

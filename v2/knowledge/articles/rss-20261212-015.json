@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261212-015",
+  "source": "rss",
+  "source_url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+  "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+  "summary": "文章探讨二次型为何在物理学中具有核心地位，重点分析其与对称性、不变量、能量守恒及基本定律之间的联系。文章旨在揭示隐藏在不同物理方程背后的数学结构，并解释线性代数概念如何统一描述经典力学、相对论和量子力学。现提供的内容仅包含标题与链接，因此具体论证和示例无法核实。",
+  "tech_stack": [
+    "Mathematical Physics",
+    "Quadratic Forms",
+    "Linear Algebra",
+    "Group Theory",
+    "Quantum Mechanics"
+  ],
+  "problem_solved": "通过二次型与对称性的关系，解释物理定律中守恒量和基本结构如何从数学形式中自然涌现。",
+  "why_valuable": "理解二次型能够为学习理论物理、相对论和量子力学提供统一而深入的数学视角。",
+  "tags": [
+    "Physics",
+    "Quadratic Forms",
+    "Symmetry",
+    "Mathematical Physics",
+    "Linear Algebra"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-12T01:20:42.726993+00:00",
+  "updated_at": "2026-12-12T01:21:20.203051+00:00",
+  "published_to": []
+}

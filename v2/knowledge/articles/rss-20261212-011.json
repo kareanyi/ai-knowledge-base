@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261212-011",
+  "source": "rss",
+  "source_url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+  "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+  "summary": "RISC-V 指令集架构手册已被批准为 ISO/IEC 26791 国际标准，标志着 RISC-V ISA 的规范化获得全球标准组织认可。该标准化有助于统一架构定义，促进不同处理器实现、工具链和软件生态之间的兼容性与互操作性。",
+  "tech_stack": [
+    "RISC-V",
+    "ISO/IEC 26791",
+    "ISA",
+    "Open-source Hardware"
+  ],
+  "problem_solved": "通过建立统一的国际标准，减少 RISC-V 实现差异并确保处理器、编译器和软件之间的兼容性。",
+  "why_valuable": "国际标准地位提升了 RISC-V 生态的可信度、可移植性和全球商业采用潜力。",
+  "tags": [
+    "RISC-V",
+    "ISA",
+    "International Standard",
+    "Open Hardware",
+    "Processor"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-12T01:20:14.113814+00:00",
+  "updated_at": "2026-12-12T01:21:20.202501+00:00",
+  "published_to": []
+}

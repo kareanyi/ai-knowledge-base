@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261212-001",
+  "source": "rss",
+  "source_url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+  "title": "Cosmopolitan v5.0",
+  "summary": "Cosmopolitan v5.0 是一次重要的版本发布，延续了该项目将现代 C 标准库与操作系统适配层结合的目标。该版本旨在提供可跨主流操作系统运行的可执行文件方案，并为 C 开发者提供更统一、更易移植的系统编程体验。",
+  "tech_stack": [
+    "C",
+    "Cosmopolitan",
+    "APE",
+    "POSIX"
+  ],
+  "problem_solved": "解决 C 程序跨不同操作系统构建和运行时兼容性复杂、移植成本高的问题。",
+  "why_valuable": "它能显著简化跨平台 C 项目的分发与部署，并减少针对不同操作系统维护兼容层的工作。",
+  "tags": [
+    "C",
+    "Cross-Platform",
+    "Portability",
+    "Systems Programming",
+    "Open Source"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-12T01:19:18.201026+00:00",
+  "updated_at": "2026-12-12T01:21:20.194313+00:00",
+  "published_to": []
+}

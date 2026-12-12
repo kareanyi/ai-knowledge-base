@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261212-018",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50854831",
+  "title": "Ask HN: Technical books for learning AI?",
+  "summary": "这是一则 Hacker News 讨论帖，发帖者询问推荐用于学习人工智能的技术书籍，尤其希望是深入讲解数学细节的书籍或论文。评论区内读者分享了各类 AI/机器学习教材、数学基础读物与论文资源。帖子的价值主要在于汇总了一份面向自学的 AI 学习书目清单与社区推荐。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Mathematics",
+    "Python"
+  ],
+  "problem_solved": "为希望系统学习 AI 理论与数学基础的开发者提供经过社区筛选的技术书籍和论文推荐清单。",
+  "why_valuable": "它把零散的个人学习资源汇总成社区共识，降低了自学者在众多 AI 教材中筛选合适入门材料的成本。",
+  "tags": [
+    "AI",
+    "MachineLearning",
+    "Books",
+    "Mathematics",
+    "LearningResources"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-12T01:21:07.490602+00:00",
+  "updated_at": "2026-12-12T01:21:20.203452+00:00",
+  "published_to": []
+}

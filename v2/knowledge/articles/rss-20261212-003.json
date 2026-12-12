@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261212-003",
+  "source": "rss",
+  "source_url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+  "title": "Detecting unreported random number generation in scientific papers",
+  "summary": "文章探讨如何识别科学论文中未报告使用随机数生成器的情况，从而提升研究方法的可复现性与透明度。相关讨论聚焦于自动检测这一遗漏及其对科学可信度的影响。",
+  "tech_stack": [
+    "Natural Language Processing",
+    "Machine Learning",
+    "Random Number Generation",
+    "Scientific Text Analysis"
+  ],
+  "problem_solved": "自动发现科学论文中使用了随机数生成器却未在方法部分予以报告的问题，减少研究细节遗漏并改善可复现性。",
+  "why_valuable": "未报告的随机过程会妨碍结果复现和同行评审，检测此类问题有助于提高科学研究的透明度与可靠性。",
+  "tags": [
+    "Reproducibility",
+    "Scientific Writing",
+    "NLP",
+    "Research Integrity",
+    "Randomness"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-12T01:19:28.874331+00:00",
+  "updated_at": "2026-12-12T01:21:20.201343+00:00",
+  "published_to": []
+}

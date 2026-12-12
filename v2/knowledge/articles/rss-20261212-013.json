@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261212-013",
+  "source": "rss",
+  "source_url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+  "title": "Crush v1.0",
+  "summary": "Crush v1.0 是 Charm 推出的终端 AI 编程代理，可通过命令行协助理解、修改代码并执行开发任务。该版本标志着项目达到首个稳定发布里程碑，提供多模型提供商、代码工具、会话管理及 MCP 等扩展能力。",
+  "tech_stack": [
+    "Go",
+    "Bubble Tea",
+    "MCP",
+    "LLM API",
+    "YAML"
+  ],
+  "problem_solved": "Crush 将 AI 编程代理直接集成到终端工作流中，帮助开发者完成代码理解、编辑、命令执行和开发自动化。",
+  "why_valuable": "它以开源、可扩展且支持多种模型的方式降低 AI 编程工具的使用门槛，并能融入开发者现有的终端和版本控制流程。",
+  "tags": [
+    "AI",
+    "Coding-Agent",
+    "CLI",
+    "Developer-Tools",
+    "Open-Source"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-12T01:20:32.245793+00:00",
+  "updated_at": "2026-12-12T01:21:20.202760+00:00",
+  "published_to": []
+}

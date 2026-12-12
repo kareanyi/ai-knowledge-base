@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261212-008",
+  "source": "rss",
+  "source_url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+  "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+  "summary": "文章总结了在严苛工业环境中设计容错网络时才能积累的关键经验，重点关注可靠性、冗余与故障隔离等系统性问题。其价值在于帮助资深工程师理解工业网络设计中的隐性风险，并将生产环境中的教训转化为可复用的架构原则。",
+  "tech_stack": [
+    "Industrial Ethernet",
+    "Network Redundancy",
+    "Fault Tolerance",
+    "Real-time Monitoring"
+  ],
+  "problem_solved": "解决工业网络因设备故障、链路中断或单点失效而导致生产停机和系统瘫痪的问题。",
+  "why_valuable": "容错设计能够提高工业系统的可用性和安全性，减少停机损失，并避免关键基础设施中的单点故障。",
+  "tags": [
+    "Industrial IoT",
+    "Networking",
+    "Fault Tolerance",
+    "Redundancy",
+    "Reliability"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-12T01:19:57.860194+00:00",
+  "updated_at": "2026-12-12T01:21:20.202096+00:00",
+  "published_to": []
+}

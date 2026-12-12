@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261212-002",
+  "source": "rss",
+  "source_url": "https://posthog.com/blog/posthog-attack-dec-2026",
+  "title": "PostHog got attacked and what we're doing about it",
+  "summary": "PostHog 披露其遭遇攻击事件，并介绍针对此次安全事件的应对措施。现有材料仅包含文章链接和讨论数据，未提供攻击方式、技术细节或具体修复方案。",
+  "tech_stack": [],
+  "problem_solved": "通过公开攻击事件及响应措施，帮助用户理解风险、改进安全防护并提升对 PostHog 服务可靠性的信任。",
+  "why_valuable": "透明披露安全事件并分享处置经验，有助于团队复盘漏洞、强化防御，也能让客户及时评估潜在影响。",
+  "tags": [
+    "Security",
+    "Incident Response",
+    "PostHog",
+    "Transparency"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-12T01:19:23.865722+00:00",
+  "updated_at": "2026-12-12T01:21:20.194457+00:00",
+  "published_to": []
+}

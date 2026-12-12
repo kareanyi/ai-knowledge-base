@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261212-012",
+  "source": "rss",
+  "source_url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+  "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+  "summary": "文章报道安全研究员 Abdelhamid “Nightmare” Eclipse 疑似去世；他是披露过 14 个 Windows 零日漏洞的研究人员之一。该事件引发了业界和 Hacker News 社区对 Windows 安全研究生态及漏洞披露工作风险的关注。",
+  "tech_stack": [
+    "Windows",
+    "Zero-day Vulnerabilities",
+    "Vulnerability Research",
+    "Cybersecurity"
+  ],
+  "problem_solved": "报道一名重要漏洞研究人员的疑似离世，并借此引发对 Windows 零日漏洞披露与安全研究人才状况的关注。",
+  "why_valuable": "该事件凸显了独立安全研究在发现和公开关键漏洞方面的重要贡献，以及维护研究社区稳定性的必要性。",
+  "tags": [
+    "Cybersecurity",
+    "Windows",
+    "Zero-day",
+    "Security Research",
+    "News"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-12T01:20:19.884026+00:00",
+  "updated_at": "2026-12-12T01:21:20.202631+00:00",
+  "published_to": []
+}

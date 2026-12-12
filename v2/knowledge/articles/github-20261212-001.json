@@ -1,0 +1,27 @@
+{
+  "id": "github-20261212-001",
+  "source": "github",
+  "source_url": "https://github.com/Contrastive-LM/CLM",
+  "title": "Contrastive-LM/CLM",
+  "summary": "Contrastive-LM（CLM）提出了一类新的 System One 模型，通过将状态与动作相连接来训练。模型采用对比学习目标，以学习状态—动作关系，并可通过 Python 项目进行实现与使用。",
+  "tech_stack": [
+    "Python",
+    "Contrastive Learning",
+    "Language Models",
+    "State-Action Modeling"
+  ],
+  "problem_solved": "它通过状态与动作之间的对比学习信号，改善模型对系统级行为关系和状态转移模式的建模能力。",
+  "why_valuable": "这种训练范式有望提升语言模型在需要系统化推理、状态跟踪和行动规划任务中的表现。",
+  "tags": [
+    "Contrastive Learning",
+    "Language Models",
+    "System One",
+    "State-Action Learning",
+    "Reasoning"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-12T01:19:13.040388+00:00",
+  "updated_at": "2026-12-12T01:21:20.194021+00:00",
+  "published_to": []
+}
