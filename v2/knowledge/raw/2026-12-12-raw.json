@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-12T01:17:32.381493+00:00",
+  "collected_at": "2026-12-12T23:50:42.074764+00:00",
   "total": 40,
   "items": [
     {
@@ -11,8 +11,8 @@
       "author": "fighting41love",
       "created_at": "2018-08-21T11:20:39Z",
       "metadata": {
-        "stars": 85004,
-        "forks": 15287,
+        "stars": 85012,
+        "forks": 15283,
         "language": "Python",
         "topics": []
       }
@@ -26,8 +26,8 @@
       "author": "huggingface",
       "created_at": "2020-03-27T10:54:55Z",
       "metadata": {
-        "stars": 19958,
-        "forks": 3202,
+        "stars": 19981,
+        "forks": 3205,
         "language": "Python",
         "topics": []
       }
@@ -42,7 +42,7 @@
       "created_at": "2017-09-04T09:28:47Z",
       "metadata": {
         "stars": 17655,
-        "forks": 4151,
+        "forks": 4150,
         "language": "C++",
         "topics": [
           "rpc"
@@ -84,7 +84,7 @@
       "created_at": "2014-09-28T14:49:00Z",
       "metadata": {
         "stars": 14525,
-        "forks": 4399,
+        "forks": 4400,
         "language": "Python",
         "topics": [
           "bot",
@@ -126,8 +126,8 @@
       "author": "mengxi-ream",
       "created_at": "2025-04-16T23:32:59Z",
       "metadata": {
-        "stars": 10696,
-        "forks": 838,
+        "stars": 10701,
+        "forks": 837,
         "language": "TypeScript",
         "topics": [
           "anki",
@@ -200,8 +200,8 @@
       "author": "umlx5h",
       "created_at": "2025-01-31T10:19:39Z",
       "metadata": {
-        "stars": 4883,
-        "forks": 315,
+        "stars": 4885,
+        "forks": 316,
         "language": "C#",
         "topics": [
           "asr",
@@ -273,7 +273,7 @@
       "created_at": "2024-05-26T05:26:18Z",
       "metadata": {
         "stars": 4351,
-        "forks": 792,
+        "forks": 793,
         "language": null,
         "topics": [
           "ai",
@@ -301,7 +301,7 @@
       "author": "brightmart",
       "created_at": "2019-09-26T16:45:30Z",
       "metadata": {
-        "stars": 3987,
+        "stars": 3988,
         "forks": 742,
         "language": "Python",
         "topics": [
@@ -352,7 +352,7 @@
       "created_at": "2025-01-16T08:23:23Z",
       "metadata": {
         "stars": 3649,
-        "forks": 184,
+        "forks": 185,
         "language": null,
         "topics": []
       }
@@ -366,7 +366,7 @@
       "author": "salmer",
       "created_at": "2021-05-12T13:16:12Z",
       "metadata": {
-        "stars": 3592,
+        "stars": 3591,
         "forks": 327,
         "language": "Python",
         "topics": [
@@ -393,7 +393,7 @@
       "author": "noahshinn",
       "created_at": "2023-03-22T06:38:53Z",
       "metadata": {
-        "stars": 3468,
+        "stars": 3469,
         "forks": 342,
         "language": "Python",
         "topics": [
@@ -427,210 +427,210 @@
       "author": "Contrastive-LM",
       "created_at": "2026-09-23T19:29:56Z",
       "metadata": {
-        "stars": 3267,
+        "stars": 3268,
         "forks": 280,
         "language": "Python",
         "topics": []
       }
     },
     {
-      "id": "rss-24884",
+      "id": "rss-434788",
       "source": "rss",
-      "source_url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "title": "Cosmopolitan v5.0",
-      "content": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0\nComments URL: https://news.ycombinator.com/item?id=50860580\nPoints: 76\n# Comments: 15",
+      "source_url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+      "title": "Why JRR Tolkien never goes out of date",
+      "content": "Article URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date\nComments URL: https://news.ycombinator.com/item?id=50870982\nPoints: 7\n# Comments: 0",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 23:10:41 +0000",
+      "created_at": "Sat, 12 Dec 2026 23:24:58 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-300427",
+      "id": "rss-354104",
       "source": "rss",
-      "source_url": "https://posthog.com/blog/posthog-attack-dec-2026",
-      "title": "PostHog got attacked and what we're doing about it",
-      "content": "Article URL: https://posthog.com/blog/posthog-attack-dec-2026\nComments URL: https://news.ycombinator.com/item?id=50860362\nPoints: 75\n# Comments: 40",
+      "source_url": "https://math.mit.edu/~drew/erh/",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "content": "Article URL: https://math.mit.edu/~drew/erh/\nComments URL: https://news.ycombinator.com/item?id=50870672\nPoints: 19\n# Comments: 1",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 22:46:00 +0000",
+      "created_at": "Sat, 12 Dec 2026 22:48:46 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-320966",
+      "id": "rss-933023",
       "source": "rss",
-      "source_url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "title": "Detecting unreported random number generation in scientific papers",
-      "content": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator\nComments URL: https://news.ycombinator.com/item?id=50859662\nPoints: 81\n# Comments: 6",
+      "source_url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "content": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50870425\nPoints: 8\n# Comments: 1",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 21:40:53 +0000",
+      "created_at": "Sat, 12 Dec 2026 22:26:36 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-298851",
+      "id": "rss-486767",
       "source": "rss",
-      "source_url": "https://portablemarkdown.com",
-      "title": "Portable Markdown – A PDF Alternative",
-      "content": "Article URL: https://portablemarkdown.com\nComments URL: https://news.ycombinator.com/item?id=50859578\nPoints: 176\n# Comments: 84",
+      "source_url": "https://github.com/jthwho/bmds",
+      "title": "BMDS – Bare Metal Do Stuff",
+      "content": "Article URL: https://github.com/jthwho/bmds\nComments URL: https://news.ycombinator.com/item?id=50870327\nPoints: 10\n# Comments: 2",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 21:32:56 +0000",
+      "created_at": "Sat, 12 Dec 2026 22:17:45 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-963994",
+      "id": "rss-414539",
       "source": "rss",
-      "source_url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "title": "A kind thing more people should do",
-      "content": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/\nComments URL: https://news.ycombinator.com/item?id=50859459\nPoints: 69\n# Comments: 17",
+      "source_url": "https://science.caseyhandmer.com/alzheimers/",
+      "title": "I found re-used images in Alzheimer's papers",
+      "content": "Article URL: https://science.caseyhandmer.com/alzheimers/\nComments URL: https://news.ycombinator.com/item?id=50870018\nPoints: 180\n# Comments: 80",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 21:23:24 +0000",
+      "created_at": "Sat, 12 Dec 2026 21:44:48 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-794131",
+      "id": "rss-814907",
       "source": "rss",
-      "source_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "content": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nComments URL: https://news.ycombinator.com/item?id=50859326\nPoints: 206\n# Comments: 73",
+      "source_url": "https://news.ycombinator.com/item?id=50869932",
+      "title": "Ask HN: How unsafe are old devices?",
+      "content": "I read a news article that was quite sensationalist about \"the hackpocalypse\" urging us to throwaway our old routers and start hoarding toilet paper. But I made me wonder: my kids have hand me down android phones to play games on. I'm order to install things from the play store I had to log in to them under my own account. They don't browse the net, they really only play free games that chuck ads at them every other minute. Is there a security risk here, and how much of one?\n\nComments URL: https",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 21:12:51 +0000",
+      "created_at": "Sat, 12 Dec 2026 21:36:41 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-692724",
+      "id": "rss-407019",
       "source": "rss",
-      "source_url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-      "title": "IBM banning communications about HashiCorp incident",
-      "content": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642\nComments URL: https://news.ycombinator.com/item?id=50858627\nPoints: 289\n# Comments: 77",
+      "source_url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "content": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/\nComments URL: https://news.ycombinator.com/item?id=50869674\nPoints: 57\n# Comments: 0",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 20:17:24 +0000",
+      "created_at": "Sat, 12 Dec 2026 21:13:04 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-661720",
+      "id": "rss-71802",
       "source": "rss",
-      "source_url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
-      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
-      "content": "Article URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn\nComments URL: https://news.ycombinator.com/item?id=50858350\nPoints: 52\n# Comments: 4",
+      "source_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "content": "Article URL: https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98\nComments URL: https://news.ycombinator.com/item?id=50869544\nPoints: 70\n# Comments: 33",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 19:56:12 +0000",
+      "created_at": "Sat, 12 Dec 2026 21:00:02 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-969849",
+      "id": "rss-246391",
       "source": "rss",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "title": "GPT-6.3 Astra",
-      "content": "https://x.com/ArtificialAnlys/status/2131467792155312418\n\nComments URL: https://news.ycombinator.com/item?id=50857431\nPoints: 1070\n# Comments: 599",
+      "source_url": "https://colossus.com/article/thomas-peterffy-market-maker/",
+      "title": "The Making of a Market Maker (2025)",
+      "content": "Article URL: https://colossus.com/article/thomas-peterffy-market-maker/\nComments URL: https://news.ycombinator.com/item?id=50869526\nPoints: 10\n# Comments: 1",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 18:57:48 +0000",
+      "created_at": "Sat, 12 Dec 2026 20:57:52 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-391485",
+      "id": "rss-489660",
       "source": "rss",
-      "source_url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "title": "Jank is being renamed to ClojureNative",
-      "content": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/\nComments URL: https://news.ycombinator.com/item?id=50857365\nPoints: 277\n# Comments: 53",
+      "source_url": "https://github.com/Pauli1Go/a12z-linux",
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "content": "Article URL: https://github.com/Pauli1Go/a12z-linux\nComments URL: https://news.ycombinator.com/item?id=50869295\nPoints: 11\n# Comments: 0",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 18:53:40 +0000",
+      "created_at": "Sat, 12 Dec 2026 20:33:39 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-80741",
+      "id": "rss-969952",
       "source": "rss",
-      "source_url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-      "content": "Article URL: https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/\nComments URL: https://news.ycombinator.com/item?id=50856949\nPoints: 78\n# Comments: 24",
+      "source_url": "https://pet-the-cat.pages.dev/",
+      "title": "Cat Petting Simulator",
+      "content": "Article URL: https://pet-the-cat.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50869171\nPoints: 54\n# Comments: 32",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 18:23:01 +0000",
+      "created_at": "Sat, 12 Dec 2026 20:19:27 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-387902",
+      "id": "rss-955587",
       "source": "rss",
-      "source_url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "content": "https://x.com/0x0SojalSec/status/2131363096803586440https://x.com/frenlick/status/2131201312100688370https://cybernews.com/security/nightmare-eclipse-abdelhamid-...\n\nComments URL: https://news.ycombinator.com/item?id=50856761\nPoints: 468\n# Comments: 248",
+      "source_url": "https://github.com/tuct/alpstuga-esphome",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "content": "Article URL: https://github.com/tuct/alpstuga-esphome\nComments URL: https://news.ycombinator.com/item?id=50868134\nPoints: 47\n# Comments: 16",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 18:09:45 +0000",
+      "created_at": "Sat, 12 Dec 2026 18:35:46 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-111490",
+      "id": "rss-695623",
       "source": "rss",
-      "source_url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "title": "Crush v1.0",
-      "content": "https://github.com/charmbracelet/crush\n\nComments URL: https://news.ycombinator.com/item?id=50856699\nPoints: 169\n# Comments: 114",
+      "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title": "The abc conjecture [pdf]",
+      "content": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50867875\nPoints: 445\n# Comments: 435",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 18:05:42 +0000",
+      "created_at": "Sat, 12 Dec 2026 18:11:14 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-670114",
+      "id": "rss-710308",
       "source": "rss",
-      "source_url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "content": "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny\nComments URL: https://news.ycombinator.com/item?id=50856392\nPoints: 164\n# Comments: 52",
+      "source_url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "title": "QEMU is wasting your time",
+      "content": "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time\nComments URL: https://news.ycombinator.com/item?id=50867684\nPoints: 124\n# Comments: 55",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 17:42:32 +0000",
+      "created_at": "Sat, 12 Dec 2026 17:52:08 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-867528",
+      "id": "rss-815012",
       "source": "rss",
-      "source_url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-      "content": "Article URL: https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/\nComments URL: https://news.ycombinator.com/item?id=50856305\nPoints: 74\n# Comments: 48",
+      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "content": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5\nComments URL: https://news.ycombinator.com/item?id=50867581\nPoints: 250\n# Comments: 64",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 17:36:09 +0000",
+      "created_at": "Sat, 12 Dec 2026 17:42:47 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-991248",
+      "id": "rss-479186",
       "source": "rss",
-      "source_url": "https://arxiv.org/abs/2509.24372",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "content": "Article URL: https://arxiv.org/abs/2509.24372\nComments URL: https://news.ycombinator.com/item?id=50855968\nPoints: 172\n# Comments: 37",
+      "source_url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "content": "https://lwn.net/Articles/1113166/https://blog.trailofbits.com/2026/12/10/unpatched-critical-v...\n\nComments URL: https://news.ycombinator.com/item?id=50867211\nPoints: 130\n# Comments: 117",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 17:12:56 +0000",
+      "created_at": "Sat, 12 Dec 2026 17:04:55 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-53708",
+      "id": "rss-597321",
       "source": "rss",
-      "source_url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "content": "Article URL: https://twitter.com/jcenters/status/2131159012800626885\nComments URL: https://news.ycombinator.com/item?id=50855390\nPoints: 325\n# Comments: 242",
+      "source_url": "https://github.com/McFredward/TableTop-Beamer",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "content": "Article URL: https://github.com/McFredward/TableTop-Beamer\nComments URL: https://news.ycombinator.com/item?id=50867196\nPoints: 245\n# Comments: 52",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 16:36:22 +0000",
+      "created_at": "Sat, 12 Dec 2026 17:02:50 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-371867",
+      "id": "rss-483314",
       "source": "rss",
-      "source_url": "https://news.ycombinator.com/item?id=50854831",
-      "title": "Ask HN: Technical books for learning AI?",
-      "content": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!\n\nComments URL: https://news.ycombinator.com/item?id=50854831\nPoints: 105\n# Comments: 77",
+      "source_url": "https://wherewelive.bogachev.fr/",
+      "title": "Where we live, and where we don't",
+      "content": "Article URL: https://wherewelive.bogachev.fr/\nComments URL: https://news.ycombinator.com/item?id=50866224\nPoints: 146\n# Comments: 57",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 15:57:15 +0000",
+      "created_at": "Sat, 12 Dec 2026 15:10:30 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-696423",
+      "id": "rss-254646",
       "source": "rss",
-      "source_url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-      "title": "Drones that land on live power lines and recharge from the magnetic field",
-      "content": "Article URL: https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/\nComments URL: https://news.ycombinator.com/item?id=50854365\nPoints: 101\n# Comments: 49",
+      "source_url": "https://github.com/dadanobel/ptolemy",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "content": "Article URL: https://github.com/dadanobel/ptolemy\nComments URL: https://news.ycombinator.com/item?id=50866006\nPoints: 92\n# Comments: 27",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 15:26:35 +0000",
+      "created_at": "Sat, 12 Dec 2026 14:46:13 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-47853",
+      "id": "rss-112227",
       "source": "rss",
-      "source_url": "https://earendil.com/posts/radius/",
-      "title": "Radius",
-      "content": "Article URL: https://earendil.com/posts/radius/\nComments URL: https://news.ycombinator.com/item?id=50853931\nPoints: 241\n# Comments: 180",
+      "source_url": "https://news.ycombinator.com/item?id=50865757",
+      "title": "Ask HN: What are your favorite niche books?",
+      "content": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)A few that I like other than the ones above arePan by Knut Hamsun - fiction/philosohy\nEmilia Galotti - Play/fictionMain criteria is overlooked and extremely interesting.\n\nComments URL: https://news.ycombinator.com/item?id=50865757\nPoints: 195\n# Comments: 247",
       "author": "",
-      "created_at": "Fri, 11 Dec 2026 14:57:28 +0000",
+      "created_at": "Sat, 12 Dec 2026 14:19:14 +0000",
       "metadata": {}
     }
   ]

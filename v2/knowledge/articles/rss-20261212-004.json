@@ -1,26 +1,27 @@
 {
   "id": "rss-20261212-004",
   "source": "rss",
-  "source_url": "https://portablemarkdown.com",
-  "title": "Portable Markdown – A PDF Alternative",
-  "summary": "Portable Markdown 是一个旨在替代传统 PDF 工作流的 Markdown 工具，核心方向是使用便携、可编辑且易于版本管理的纯文本文档来传递内容。文章及其 Hacker News 讨论获得了较高关注，说明开发者对更轻量的文档发布与共享方式感兴趣。",
+  "source_url": "https://science.caseyhandmer.com/alzheimers/",
+  "title": "I found re-used images in Alzheimer's papers",
+  "summary": "该文章探讨了阿尔茨海默病研究论文中重复使用图像的问题，涉及论文图片复用可能引发的研究诚信与结论可靠性风险。内容通过具体案例和评论区讨论，引发读者对医学科研图像审查、论文透明度及撤稿机制的关注。",
   "tech_stack": [
-    "Markdown",
-    "PDF",
-    "HTML"
+    "Image Analysis",
+    "Digital Forensics",
+    "Academic Publishing",
+    "Research Integrity"
   ],
-  "problem_solved": "它试图解决 PDF 文档难以编辑、格式受限、文件不便版本管理以及跨设备分享不便的问题。",
-  "why_valuable": "以 Markdown 作为通用、可追踪的文档源格式，可以提高内容创作、协作、归档和长期可访问性。",
+  "problem_solved": "识别并揭示阿尔茨海默病论文中的图像重复使用问题，提示科研成果可能存在数据造假或编辑失误风险。",
+  "why_valuable": "推动医学科研领域加强图像验证、作者责任审查和论文更正机制，从而提升研究结果的可信度。",
   "tags": [
-    "Markdown",
-    "PDF",
-    "Document",
-    "Publishing",
-    "Open Source"
+    "Alzheimer's",
+    "Image Reuse",
+    "Research Integrity",
+    "Scientific Publishing",
+    "Misconduct"
   ],
-  "score": 6,
+  "score": 7,
   "status": "published",
-  "created_at": "2026-12-12T01:19:33.801238+00:00",
-  "updated_at": "2026-12-12T01:21:20.201505+00:00",
+  "created_at": "2026-12-12T23:52:41.543724+00:00",
+  "updated_at": "2026-12-12T23:54:01.532502+00:00",
   "published_to": []
 }

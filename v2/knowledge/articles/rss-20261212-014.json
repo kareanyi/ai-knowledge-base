@@ -1,28 +1,28 @@
 {
   "id": "rss-20261212-014",
   "source": "rss",
-  "source_url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-  "title": "Lean is cool, but have you heard of Dafny?",
-  "summary": "文章讨论 Dafny 与 Lean 在形式化验证领域的定位及差异，指出 Lean 虽然功能强大且生态成熟，但 Dafny 也凭借更易上手的语法、自动化验证能力和微软工具链支持提供了另一种选择。内容旨在帮助开发者了解 Dafny 的价值，并比较两者在规约、证明与工程实践中的适用场景。",
+  "source_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "summary": "该文章披露了 MediaTek 接入点驱动中多项严重安全漏洞，包括 WPA2/WPA3 认证绕过、SAE 密钥恢复以及预认证拒绝服务攻击。其重点在于揭示无线认证流程和驱动实现中的安全缺陷，并推动厂商修补相关固件与内核驱动。",
   "tech_stack": [
-    "Dafny",
-    "Lean",
-    "Formal Verification",
-    "Theorem Proving",
-    "Z3"
+    "C",
+    "Linux Kernel",
+    "MediaTek Wi-Fi Drivers",
+    "IEEE 802.11",
+    "WPA2/WPA3"
   ],
-  "problem_solved": "帮助开发者理解 Dafny 与 Lean 的核心差异，并为软件正确性证明及形式化验证工具的选择提供参考。",
-  "why_valuable": "Dafny 通过将规约与自动化证明检查相结合，降低了部分形式化验证的门槛，使开发者能够更直接地构建和验证可靠软件。",
+  "problem_solved": "这些漏洞可能被远程攻击者用于绕过无线认证、恢复 WPA3-SAE 密钥或耗尽接入点资源，从而使受影响设备面临未授权访问和拒绝服务风险。",
+  "why_valuable": "公开并分析这些底层驱动漏洞有助于安全 researchers 评估暴露面、推动厂商发布补丁，并降低家庭及企业无线网络被入侵的风险。",
   "tags": [
-    "Formal Verification",
-    "Dafny",
-    "Lean",
-    "Theorem Proving",
-    "Software Correctness"
+    "Security",
+    "Wi-Fi",
+    "Authentication Bypass",
+    "Denial of Service",
+    "Vulnerability Research"
   ],
-  "score": 7,
+  "score": 8,
   "status": "published",
-  "created_at": "2026-12-12T01:20:36.930841+00:00",
-  "updated_at": "2026-12-12T01:21:20.202901+00:00",
+  "created_at": "2026-12-12T23:53:35.394598+00:00",
+  "updated_at": "2026-12-12T23:54:01.533505+00:00",
   "published_to": []
 }

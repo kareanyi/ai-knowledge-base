@@ -1,27 +1,26 @@
 {
   "id": "rss-20261212-010",
   "source": "rss",
-  "source_url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-  "title": "Jank is being renamed to ClojureNative",
-  "summary": "Jank 编程语言及其项目现已更名为 ClojureNative，官方通过此公告正式完成品牌与项目命名更新。此次更名强化了该项目作为原生 Clojure 实现、专注于高性能编译与 C/C++ 互操作的定位。",
+  "source_url": "https://pet-the-cat.pages.dev/",
+  "title": "Cat Petting Simulator",
+  "summary": "Cat Petting Simulator 是一个部署在 Cloudflare Pages 上的轻量级网页互动项目，用户可以通过模拟撸猫获得即时反馈和娱乐体验。项目在 Hacker News 获得了 54 分和 32 条评论，显示出一定的传播性与趣味性。",
   "tech_stack": [
-    "Clojure",
-    "ClojureNative",
-    "LLVM",
-    "C/C++"
+    "JavaScript",
+    "HTML/CSS",
+    "Cloudflare Pages"
   ],
-  "problem_solved": "ClojureNative 旨在将 Clojure 的动态开发体验与基于 LLVM 的原生代码性能结合起来，并提供与 C/C++ 生态的互操作能力。",
-  "why_valuable": "该原生编译方案可让开发者同时获得 Clojure 的简洁性与高效表达，以及原生部署、低开销和现有 C/C++ 库复用等优势。",
+  "problem_solved": "为无法随时养猫或想即时互动的用户提供一个轻松、可访问的虚拟撸猫体验。",
+  "why_valuable": "它以低门槛的网页交互形式提供解压和陪伴感，兼具娱乐性与即时反馈。",
   "tags": [
-    "Clojure",
-    "Native Compilation",
-    "LLVM",
-    "Programming Languages",
-    "FFI"
+    "WebGame",
+    "Interactive",
+    "Cat",
+    "Fun",
+    "Frontend"
   ],
-  "score": 7,
+  "score": 6,
   "status": "published",
-  "created_at": "2026-12-12T01:20:09.849473+00:00",
-  "updated_at": "2026-12-12T01:21:20.202364+00:00",
+  "created_at": "2026-12-12T23:53:15.401075+00:00",
+  "updated_at": "2026-12-12T23:54:01.533180+00:00",
   "published_to": []
 }

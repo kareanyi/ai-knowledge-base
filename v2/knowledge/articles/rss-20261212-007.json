@@ -1,25 +1,26 @@
 {
   "id": "rss-20261212-007",
   "source": "rss",
-  "source_url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-  "title": "IBM banning communications about HashiCorp incident",
-  "summary": "该内容讨论 IBM 禁止员工就 HashiCorp 事件进行内部或对外沟通，并附有 Twitter 帖子及 Hacker News 讨论链接。现有材料仅包含标题和讨论热度，未提供事件经过、禁令范围或 HashiCorp 涉及的具体技术问题。",
+  "source_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "summary": "文章报道 OpenAI 正面临显著的收入增长放缓，反映出其商业表现对新一代模型发布的依赖程度。内容重点涉及 OpenAI 的财务状况，以及模型更新对营收增长的重要影响。",
   "tech_stack": [
-    "Twitter",
-    "Hacker News"
+    "OpenAI",
+    "Generative AI",
+    "Large Language Models"
   ],
-  "problem_solved": "它主要涉及企业内部信息安全、事件披露和沟通管控问题，而非提供具体的技术解决方案。",
-  "why_valuable": "这一事件反映了大型科技企业在安全或合规事件中对员工沟通行为的管理和约束。",
+  "problem_solved": "分析 OpenAI 收入增速放缓的问题，以及公司业务对新模型发布周期的高度依赖。",
+  "why_valuable": "该报道揭示了头部 AI 公司从高速扩张走向增长压力时的财务表现与商业模式风险。",
   "tags": [
-    "IBM",
-    "HashiCorp",
-    "Security",
-    "Incident Response",
-    "Corporate Communications"
+    "OpenAI",
+    "Revenue",
+    "AI Business",
+    "Financials",
+    "LLM"
   ],
-  "score": 4,
+  "score": 7,
   "status": "published",
-  "created_at": "2026-12-12T01:19:52.373270+00:00",
-  "updated_at": "2026-12-12T01:21:20.201943+00:00",
+  "created_at": "2026-12-12T23:52:57.187508+00:00",
+  "updated_at": "2026-12-12T23:54:01.532915+00:00",
   "published_to": []
 }

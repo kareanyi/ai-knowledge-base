@@ -1,28 +1,28 @@
 {
   "id": "rss-20261212-016",
   "source": "rss",
-  "source_url": "https://arxiv.org/abs/2509.24372",
-  "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-  "summary": "该论文研究如何将进化策略扩展到大规模语言模型微调中，探索超越传统强化学习训练范式的优化方法。其核心方向是利用群体式候选生成、评估与迭代来改进模型，同时降低对复杂奖励建模和强化学习基础设施的依赖。",
+  "source_url": "https://github.com/McFredward/TableTop-Beamer",
+  "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+  "summary": "TableTop-Beamer 是一个面向桌面棋盘游戏的气氛投影映射项目，通过将动态视觉效果映射到游戏桌面及周边空间来增强沉浸感。项目利用投影设备与视觉识别技术识别游戏场景或物体，并同步呈现相应的光影效果。",
   "tech_stack": [
-    "LLM Fine-tuning",
-    "Evolution Strategies",
-    "Reinforcement Learning",
-    "Distributed Optimization",
-    "Population-based Training"
+    "Python",
+    "OpenCV",
+    "Computer Vision",
+    "Projection Mapping",
+    "GitHub"
   ],
-  "problem_solved": "解决传统强化学习微调大语言模型时奖励设计困难、训练流程复杂且计算成本高昂的问题。",
-  "why_valuable": "如果其规模化进化方法有效，可在更轻量和通用的训练流程中持续优化语言模型，并拓展无需人工偏好奖励的微调能力。",
+  "problem_solved": "解决传统桌面棋盘游戏视觉表现力有限、难以提供动态沉浸式互动体验的问题。",
+  "why_valuable": "它将游戏状态与实体桌面环境实时结合，无需改造棋盘即可显著提升空间氛围、反馈效果和整体参与感。",
   "tags": [
-    "LLM",
-    "Evolution Strategies",
-    "Fine-tuning",
-    "Reinforcement Learning",
-    "Optimization"
+    "Projection Mapping",
+    "Computer Vision",
+    "Board Games",
+    "Immersive Experience",
+    "Interactive Systems"
   ],
-  "score": 8,
+  "score": 7,
   "status": "published",
-  "created_at": "2026-12-12T01:20:54.359351+00:00",
-  "updated_at": "2026-12-12T01:21:20.203183+00:00",
+  "created_at": "2026-12-12T23:53:46.007966+00:00",
+  "updated_at": "2026-12-12T23:54:01.533664+00:00",
   "published_to": []
 }

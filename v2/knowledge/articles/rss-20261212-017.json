@@ -1,27 +1,28 @@
 {
   "id": "rss-20261212-017",
   "source": "rss",
-  "source_url": "https://twitter.com/jcenters/status/2131159012800626885",
-  "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-  "summary": "文章讨论 Claude 在用户处理自己拥有的 Kindle 电子书时，疑似将其移除 DRM 的行为误判为不当操作并主动关闭。该案例凸显了 AI 助手在版权保护、用户合法所有权和内容处理边界上的误判风险。",
+  "source_url": "https://github.com/dadanobel/ptolemy",
+  "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+  "summary": "Ptolemy 是一款面向 Apple Silicon 的经典 Mac OS 模拟器，可运行 Mac OS 9 和 Mac OS X，并为图形输出提供 3D 硬件加速。项目面向希望在现代 Mac 设备上体验或测试经典 Macintosh 软件与 PowerPC 架构应用的用户。",
   "tech_stack": [
-    "Claude",
-    "AI Assistant",
-    "Kindle",
-    "DRM"
+    "C++",
+    "QEMU",
+    "Metal",
+    "ARM64",
+    "macOS"
   ],
-  "problem_solved": "揭示并反思 AI 助手在涉及 DRM 和数字版权操作时可能产生过度拒绝或错误安全判断的问题。",
-  "why_valuable": "这一事件对设计更准确、透明且具备上下文理解能力的 AI 安全策略具有重要参考价值。",
+  "problem_solved": "解决 Apple Silicon 缺乏原生 Mac OS 9 与 Mac OS X 运行支持，以及传统 PowerPC 模拟器图形性能受限的问题。",
+  "why_valuable": "它让用户能够在现代 Mac 硬件上高效运行经典 Macintosh 环境，兼顾旧软件兼容、移植测试与复古计算体验。",
   "tags": [
-    "AI",
-    "AI Safety",
-    "DRM",
-    "Misclassification",
-    "Copyright"
+    "Emulator",
+    "MacOS",
+    "AppleSilicon",
+    "3DAcceleration",
+    "PowerPC"
   ],
-  "score": 6,
+  "score": 8,
   "status": "published",
-  "created_at": "2026-12-12T01:20:59.234363+00:00",
-  "updated_at": "2026-12-12T01:21:20.203327+00:00",
+  "created_at": "2026-12-12T23:53:56.001012+00:00",
+  "updated_at": "2026-12-12T23:54:01.533744+00:00",
   "published_to": []
 }

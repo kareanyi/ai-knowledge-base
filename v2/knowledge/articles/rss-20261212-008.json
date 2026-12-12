@@ -1,27 +1,21 @@
 {
   "id": "rss-20261212-008",
   "source": "rss",
-  "source_url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
-  "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
-  "summary": "文章总结了在严苛工业环境中设计容错网络时才能积累的关键经验，重点关注可靠性、冗余与故障隔离等系统性问题。其价值在于帮助资深工程师理解工业网络设计中的隐性风险，并将生产环境中的教训转化为可复用的架构原则。",
-  "tech_stack": [
-    "Industrial Ethernet",
-    "Network Redundancy",
-    "Fault Tolerance",
-    "Real-time Monitoring"
-  ],
-  "problem_solved": "解决工业网络因设备故障、链路中断或单点失效而导致生产停机和系统瘫痪的问题。",
-  "why_valuable": "容错设计能够提高工业系统的可用性和安全性，减少停机损失，并避免关键基础设施中的单点故障。",
+  "source_url": "https://colossus.com/article/thomas-peterffy-market-maker/",
+  "title": "The Making of a Market Maker (2025)",
+  "summary": "文章围绕做市商 Thomas Peterffy 的经历与商业历程展开，重点关注他如何进入并发展做市业务。由于提供的正文信息有限，具体观点、技术细节和结论无法充分判断。",
+  "tech_stack": [],
+  "problem_solved": "解释 Thomas Peterffy 如何建立和发展其做市业务，并探讨做市商模式的形成过程。",
+  "why_valuable": "该内容可通过创业者视角展示市场流动性提供业务的商业模式与个人职业路径。",
   "tags": [
-    "Industrial IoT",
-    "Networking",
-    "Fault Tolerance",
-    "Redundancy",
-    "Reliability"
+    "Market Making",
+    "Trading",
+    "Fintech",
+    "Entrepreneurship"
   ],
-  "score": 7,
+  "score": 4,
   "status": "published",
-  "created_at": "2026-12-12T01:19:57.860194+00:00",
-  "updated_at": "2026-12-12T01:21:20.202096+00:00",
+  "created_at": "2026-12-12T23:53:03.988923+00:00",
+  "updated_at": "2026-12-12T23:54:01.532999+00:00",
   "published_to": []
 }

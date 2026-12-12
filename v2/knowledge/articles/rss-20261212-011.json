@@ -1,27 +1,28 @@
 {
   "id": "rss-20261212-011",
   "source": "rss",
-  "source_url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-  "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-  "summary": "RISC-V 指令集架构手册已被批准为 ISO/IEC 26791 国际标准，标志着 RISC-V ISA 的规范化获得全球标准组织认可。该标准化有助于统一架构定义，促进不同处理器实现、工具链和软件生态之间的兼容性与互操作性。",
+  "source_url": "https://github.com/tuct/alpstuga-esphome",
+  "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+  "summary": "该项目通过直接操作 IKEA Alpstuga 空气质量监测器传感器的 I²C 总线，绕过设备显示屏的锁定行为，使监测数据能够被更方便地读取或集成。作者使用 ESPHome 实现了相应的 ESP32 集成方案，并公开了相关代码与配置。",
   "tech_stack": [
-    "RISC-V",
-    "ISO/IEC 26791",
-    "ISA",
-    "Open-source Hardware"
+    "ESPHome",
+    "ESP32",
+    "I²C",
+    "Home Assistant",
+    "C++"
   ],
-  "problem_solved": "通过建立统一的国际标准，减少 RISC-V 实现差异并确保处理器、编译器和软件之间的兼容性。",
-  "why_valuable": "国际标准地位提升了 RISC-V 生态的可信度、可移植性和全球商业采用潜力。",
+  "problem_solved": "绕过 IKEA 空气质量监测器的显示锁定限制，并将其传感器数据接入 ESPHome 或 Home Assistant。",
+  "why_valuable": "它让原本封闭、难以集成的 IKEA 空气质量监测器能够接入本地智能家居系统，同时为其他 I²C 设备定制集成提供了可复用的范例。",
   "tags": [
-    "RISC-V",
-    "ISA",
-    "International Standard",
-    "Open Hardware",
-    "Processor"
+    "ESPHome",
+    "HomeAssistant",
+    "I2C",
+    "ReverseEngineering",
+    "IoT"
   ],
-  "score": 7,
+  "score": 8,
   "status": "published",
-  "created_at": "2026-12-12T01:20:14.113814+00:00",
-  "updated_at": "2026-12-12T01:21:20.202501+00:00",
+  "created_at": "2026-12-12T23:53:20.555100+00:00",
+  "updated_at": "2026-12-12T23:54:01.533260+00:00",
   "published_to": []
 }
