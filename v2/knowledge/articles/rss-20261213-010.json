@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261213-010",
+  "source": "rss",
+  "source_url": "https://jyn.dev/rust-needs-to-decentralize/",
+  "title": "Rust Needs to Decentralize",
+  "summary": "文章主张 Rust 项目的治理结构需要进行去中心化，以避免关键决策过度集中于少数维护者。内容呼吁扩大社区参与和决策权分配，但当前输入仅包含标题、链接及讨论元数据，无法确认作者提出的具体治理方案。",
+  "tech_stack": [
+    "Rust"
+  ],
+  "problem_solved": "探讨 Rust 项目治理集中化可能导致权力过度集中、社区参与受限和关键决策缺乏代表性的问题。",
+  "why_valuable": "Rust 的持续发展依赖健康开放的社区治理，去中心化议题对维护项目透明度和长期可持续性具有重要意义。",
+  "tags": [
+    "Rust",
+    "Open Source",
+    "Governance",
+    "Decentralization",
+    "Community"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-13T23:37:54.156981+00:00",
+  "updated_at": "2026-12-13T23:38:42.005566+00:00",
+  "published_to": []
+}

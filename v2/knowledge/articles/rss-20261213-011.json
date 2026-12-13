@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261213-011",
+  "source": "rss",
+  "source_url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+  "title": "First steps on a new server",
+  "summary": "文章分享在新服务器上完成初始配置的标准流程，涵盖服务器初始化、安全加固与基础环境设置。现有内容仅提供标题、原文链接及讨论数据，未展示具体操作细节。",
+  "tech_stack": [
+    "Linux",
+    "SSH",
+    "Bash"
+  ],
+  "problem_solved": "帮助用户系统化地完成新服务器的初始配置，降低遗漏安全措施或基础设置的问题。",
+  "why_valuable": "提供可复用的服务器初始化步骤，帮助开发者更快搭建安全、可靠且便于维护的运行环境。",
+  "tags": [
+    "DevOps",
+    "Server",
+    "Linux",
+    "Security",
+    "Automation"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-13T23:38:04.350272+00:00",
+  "updated_at": "2026-12-13T23:38:42.005732+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261213-007",
+  "source": "rss",
+  "source_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "summary": "该文章研究了大型语言模型生成文本的增长速度，并与人类互联网文本总量进行对比。文章的核心结论是，AI 正在以极高速度持续生产内容，其规模大约每 15 天就能增加相当于现有公共互联网的文本量。",
+  "tech_stack": [
+    "Large Language Models",
+    "Generative AI",
+    "Natural Language Processing",
+    "Web Text Analysis",
+    "Data Analysis"
+  ],
+  "problem_solved": "评估生成式 AI 输出文本的增长速度，并衡量其对公共互联网内容规模的影响。",
+  "why_valuable": "这一研究揭示了 AI 内容生产正在快速扩张，为理解信息环境、互联网内容膨胀及 AI 数据来源问题提供重要参考。",
+  "tags": [
+    "AI",
+    "LLM",
+    "Generated Content",
+    "Internet Scale",
+    "Data Analysis"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-13T23:37:34.143206+00:00",
+  "updated_at": "2026-12-13T23:38:42.005010+00:00",
+  "published_to": []
+}

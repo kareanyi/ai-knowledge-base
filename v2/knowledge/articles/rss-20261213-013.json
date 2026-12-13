@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261213-013",
+  "source": "rss",
+  "source_url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+  "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+  "summary": "该项目将一座真实小镇及其周边约 144 平方公里的区域构建成可通过对话探索的 3D 开放世界游戏。开发者通过与一台老款 Amazon Echo Dot 进行自然语言交互，把现实地点、语音助手和游戏化体验连接起来，形成一种由 AI 驱动的沉浸式探索方式。",
+  "tech_stack": [
+    "Amazon Echo Dot",
+    "AI",
+    "自然语言处理",
+    "3D 游戏引擎",
+    "地理空间数据"
+  ],
+  "problem_solved": "它探索了如何利用语音助手和生成式 AI，将真实地理空间快速转化为可交互的 3D 开放世界体验。",
+  "why_valuable": "该项目展示了低成本 AI 硬件、空间建模与游戏交互结合后的新型叙事和体验设计，为教育、城市导览及互动娱乐提供了可借鉴的方案。",
+  "tags": [
+    "AI",
+    "Voice Interface",
+    "Open World",
+    "3D",
+    "Game Development"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-13T23:38:13.815901+00:00",
+  "updated_at": "2026-12-13T23:38:42.006064+00:00",
+  "published_to": []
+}

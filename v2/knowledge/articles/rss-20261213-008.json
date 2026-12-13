@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261213-008",
+  "source": "rss",
+  "source_url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+  "title": "Google Fi adds Verizon as a second 5G network",
+  "summary": "Google Fi 新增 Verizon 作为第二个 5G 网络，使用户能够利用 Verizon 的 5G 覆盖来补充或增强原有网络连接。此举旨在扩大服务的网络覆盖范围，并提升不同地区的连接速度、容量和可靠性。",
+  "tech_stack": [
+    "5G",
+    "Verizon",
+    "Google Fi",
+    "移动网络聚合"
+  ],
+  "problem_solved": "解决单一移动网络覆盖有限、某些地区 5G 信号不足或连接质量不稳定的问题。",
+  "why_valuable": "借助第二个 5G 网络，Google Fi 用户可在更多地区获得更快、更稳定的移动数据连接，无需更换运营商即可改善体验。",
+  "tags": [
+    "5G",
+    "GoogleFi",
+    "Verizon",
+    "Wireless",
+    "Network"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-13T23:37:40.265233+00:00",
+  "updated_at": "2026-12-13T23:38:42.005190+00:00",
+  "published_to": []
+}

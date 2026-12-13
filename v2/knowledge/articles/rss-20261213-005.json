@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261213-005",
+  "source": "rss",
+  "source_url": "https://azure.status.microsoft/en-us/status",
+  "title": "Global Azure Outage",
+  "summary": "该内容指向 Azure 全球服务状态页面，并关联了一段关于 Azure 大规模故障的 Hacker News 讨论。文章主要用于确认影响范围、服务状态及故障恢复进展，但提供的正文信息有限。",
+  "tech_stack": [
+    "Microsoft Azure",
+    "Azure Status Portal",
+    "Cloud Monitoring"
+  ],
+  "problem_solved": "集中查询 Azure 各云服务在故障期间的状态、影响范围与恢复进度。",
+  "why_valuable": "官方状态页面可帮助企业用户和开发者快速判断服务中断原因，并采取故障转移或应急响应措施。",
+  "tags": [
+    "Azure",
+    "Outage",
+    "Cloud Status",
+    "Service Reliability",
+    "Incident Response"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-13T23:37:25.235780+00:00",
+  "updated_at": "2026-12-13T23:38:42.004650+00:00",
+  "published_to": []
+}

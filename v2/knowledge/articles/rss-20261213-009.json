@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261213-009",
+  "source": "rss",
+  "source_url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+  "title": "Consider the Lobster (2004) [pdf]",
+  "summary": "《Consider the Lobster》介绍了 Lobster 编程语言及其面向智能体（agent）程序设计的设计理念。Lobster 通过面向智能体的语言机制，支持行为规则、并发执行、事件处理以及智能体之间的通信，使开发者能够以较高抽象级别构建自主交互系统。",
+  "tech_stack": [
+    "Lobster",
+    "Agent Programming",
+    "Functional Programming",
+    "Concurrent Programming",
+    "Rule-based Systems"
+  ],
+  "problem_solved": "Lobster 解决了传统编程语言缺少智能体原语、导致代理行为、并发协调和通信难以清晰表达的问题。",
+  "why_valuable": "它把智能体建模所需的规则、感知、决策、并发与通信机制直接纳入语言，有助于提高复杂自主系统开发的清晰性和可维护性。",
+  "tags": [
+    "Agent",
+    "Programming Languages",
+    "AI",
+    "Concurrency",
+    "Lobster"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-13T23:37:45.914271+00:00",
+  "updated_at": "2026-12-13T23:38:42.005371+00:00",
+  "published_to": []
+}

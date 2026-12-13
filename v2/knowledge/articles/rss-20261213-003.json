@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261213-003",
+  "source": "rss",
+  "source_url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+  "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+  "summary": "文章比较了 Btrfs、Bcachefs、OpenZFS、XFS、NTFS 与 ReFS 在 2026 年末的数据校验和与完整性保护能力，讨论各文件系统如何检测和修复数据损坏。标题“Checksums Won”表明作者可能认为具备端到端校验和机制的现代文件系统在数据安全方面更具优势。",
+  "tech_stack": [
+    "Btrfs",
+    "Bcachefs",
+    "OpenZFS",
+    "XFS",
+    "NTFS"
+  ],
+  "problem_solved": "比较主流文件系统对静默数据损坏、位翻转和校验和不匹配的检测及修复能力，帮助用户评估存储完整性方案。",
+  "why_valuable": "校验和机制直接影响长期存储中的数据可靠性，尤其适用于服务器、备份系统和高价值数据环境。",
+  "tags": [
+    "Filesystem",
+    "Checksums",
+    "Data Integrity",
+    "Storage",
+    "ZFS"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-13T23:37:17.510130+00:00",
+  "updated_at": "2026-12-13T23:38:41.997672+00:00",
+  "published_to": []
+}

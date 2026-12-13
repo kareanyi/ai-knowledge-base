@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261213-006",
+  "source": "rss",
+  "source_url": "https://gravitylinux.org/blog/m4-release/",
+  "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+  "summary": "Gravity Linux 发布支持搭载 Apple M4 芯片 Mac 的系统版本，并引入 Vulkan 1.4 支持。开发者同时预告 M5 Mac 即将发布，暗示相关兼容性与适配工作已在持续推进。",
+  "tech_stack": [
+    "Linux",
+    "Vulkan 1.4",
+    "Apple Silicon",
+    "macOS",
+    "Gravity Linux"
+  ],
+  "problem_solved": "为 Apple Silicon Mac 提供可运行、支持现代图形 API 的 Linux 桌面环境，并降低新芯片平台上的兼容门槛。",
+  "why_valuable": "M4/M5 Mac 的 Linux 支持有助于开发者、设计师及技术用户摆脱对封闭平台的依赖，并扩展 Apple Silicon 的软件生态。",
+  "tags": [
+    "Linux",
+    "AppleSilicon",
+    "Vulkan",
+    "Mac",
+    "GPU"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-13T23:37:30.014862+00:00",
+  "updated_at": "2026-12-13T23:38:42.004836+00:00",
+  "published_to": []
+}

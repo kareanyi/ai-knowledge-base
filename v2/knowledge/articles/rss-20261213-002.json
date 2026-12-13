@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261213-002",
+  "source": "rss",
+  "source_url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+  "title": "OpenDNS Service Unavailable to Users in Belgium",
+  "summary": "该内容是一则 Cisco 社区安全知识库公告，说明 OpenDNS 服务在比利时暂时无法使用。文章主要提供事件入口、社区讨论链接及少量互动数据，但未包含故障原因、影响范围或具体解决措施。",
+  "tech_stack": [
+    "OpenDNS",
+    "Cisco",
+    "DNS"
+  ],
+  "problem_solved": "通知比利时用户 OpenDNS 服务不可用，并提供事件信息来源。",
+  "why_valuable": "帮助受影响的用户确认服务异常，并及时调整 DNS 配置或采取临时替代方案。",
+  "tags": [
+    "OpenDNS",
+    "DNS",
+    "Outage",
+    "Network",
+    "Belgium"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-13T23:37:08.054447+00:00",
+  "updated_at": "2026-12-13T23:38:41.997473+00:00",
+  "published_to": []
+}

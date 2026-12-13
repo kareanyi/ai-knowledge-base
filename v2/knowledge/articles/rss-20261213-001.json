@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261213-001",
+  "source": "rss",
+  "source_url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+  "title": "Native macOS on OnePlus Pad 2 Pro",
+  "summary": "该项目探索在一台非苹果硬件的一加 Pad 2 Pro 上运行原生 macOS，重点涉及系统适配、启动流程与底层兼容性。内容以 GitHub README 形式提供，并为该项目带来了一定社区关注。",
+  "tech_stack": [
+    "macOS",
+    "Android",
+    "Linux Kernel",
+    "Virtualization",
+    "GitHub"
+  ],
+  "problem_solved": "它解决了在一加 Pad 2 Pro 等 Android 平板上安装并运行 macOS、突破苹果硬件生态限制的问题。",
+  "why_valuable": "该项目为 macOS 的跨平台移植和 Android 设备再利用提供了可复现的技术路径与实践参考。",
+  "tags": [
+    "macOS",
+    "Android",
+    "OnePlus",
+    "Porting",
+    "Reverse Engineering"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-13T23:37:03.610439+00:00",
+  "updated_at": "2026-12-13T23:38:41.997136+00:00",
+  "published_to": []
+}

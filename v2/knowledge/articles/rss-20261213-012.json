@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261213-012",
+  "source": "rss",
+  "source_url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+  "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+  "summary": "该规范提出为开放权重模型设计确定性的 BitTorrent infohash，使同一模型在打包、版本发布和跨节点传输时能够生成一致且可复现的哈希标识。其目标是将模型文件的标准结构化打包与内容寻址分发结合起来，从而支持开放权重模型在去中心化网络中的高效共享、验证和版本管理。",
+  "tech_stack": [
+    "Python",
+    "BitTorrent",
+    "Infohash",
+    "Content Addressing",
+    "Open-Weight Models"
+  ],
+  "problem_solved": "解决开放权重模型在打包和分发给多个参与方时可能产生不同 infohash、难以进行一致性验证和去中心化协作的问题。",
+  "why_valuable": "确定性的 infohash 能提升模型分发的可复现性、内容可验证性与网络去中心化程度，并降低版本识别和种子管理成本。",
+  "tags": [
+    "BitTorrent",
+    "Open-Weight Models",
+    "Infohash",
+    "Content Addressing",
+    "Data Distribution"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-13T23:38:08.978186+00:00",
+  "updated_at": "2026-12-13T23:38:42.005900+00:00",
+  "published_to": []
+}

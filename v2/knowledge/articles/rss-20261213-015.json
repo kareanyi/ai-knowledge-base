@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261213-015",
+  "source": "rss",
+  "source_url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+  "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+  "summary": "KAUST 报道了一种经过工程化设计的智能面料，可在极端高温环境下使皮肤温度降低最多 12°C。该成果展示了新型纺织材料在被动降温、热舒适性和极端环境防护中的应用潜力。",
+  "tech_stack": [
+    "工程纺织材料",
+    "被动辐射制冷",
+    "纳米材料",
+    "热管理技术",
+    "柔性电子材料"
+  ],
+  "problem_solved": "通过材料结构与热传递机制设计，实现无需高耗能制冷设备的服装级被动降温。",
+  "why_valuable": "这项技术有望提升户外 worker、运动员和高温地区居民的热舒适性与安全性，并降低传统主动制冷系统的能源需求。",
+  "tags": [
+    "Cooling",
+    "Smart Textiles",
+    "Thermal Management",
+    "Materials Science",
+    "Radiative Cooling"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-13T23:38:23.089737+00:00",
+  "updated_at": "2026-12-13T23:38:42.006429+00:00",
+  "published_to": []
+}

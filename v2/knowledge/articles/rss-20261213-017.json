@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261213-017",
+  "source": "rss",
+  "source_url": "https://safe-c-project.github.io/",
+  "title": "Memory safe C and C++, checked at compile time",
+  "summary": "Safe-C 项目探索通过编译期检查为现有的 C 和 C++ 代码提供内存安全保障，目标是在不依赖垃圾回收或显著运行时开销的情况下减少越界访问、悬空指针等错误。其核心理念是将内存安全验证前移到构建阶段，使开发者能够在部署前发现潜在问题。",
+  "tech_stack": [
+    "C",
+    "C++",
+    "Clang",
+    "LLVM",
+    "Static Analysis"
+  ],
+  "problem_solved": "解决 C 和 C++ 原生代码缺乏内存安全保证、容易出现缓冲区越界和非法内存访问的问题。",
+  "why_valuable": "编译期内存安全检查可帮助现有高性能 C/C++ 项目提升可靠性，同时避免引入垃圾回收等运行时成本。",
+  "tags": [
+    "Memory Safety",
+    "C",
+    "C++",
+    "Static Analysis",
+    "Compilers"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-13T23:38:36.123504+00:00",
+  "updated_at": "2026-12-13T23:38:42.006792+00:00",
+  "published_to": []
+}
