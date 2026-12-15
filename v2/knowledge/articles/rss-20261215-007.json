@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261215-007",
+  "source": "rss",
+  "source_url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+  "title": "Unauthorized access to the information system of France's Ministry of Finance",
+  "summary": "法国经济财政部通报了法国国库总署信息系统遭到未经授权访问的安全事件，重点涉及政府核心信息系统的入侵风险与事件响应。现有材料仅包含官方公告、报道链接及 Hacker News 讨论数据，未披露具体攻击方式、影响范围或已泄露的信息。",
+  "tech_stack": [
+    "Cybersecurity",
+    "Access Control",
+    "Threat Intelligence",
+    "Incident Response"
+  ],
+  "problem_solved": "该事件揭示并推动应对政府关键信息系统遭未经授权访问所带来的数据泄露与服务中断风险。",
+  "why_valuable": "作为国家财政机构遭受入侵的案例，它对强化政府网络安全、访问监控和关键基础设施防护具有重要参考价值。",
+  "tags": [
+    "Cybersecurity",
+    "Government",
+    "Unauthorized Access",
+    "Data Breach",
+    "Threat Intelligence"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-15T04:44:27.082399+00:00",
+  "updated_at": "2026-12-15T04:45:55.524796+00:00",
+  "published_to": []
+}

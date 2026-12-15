@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261215-002",
+  "source": "rss",
+  "source_url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+  "title": "Haiku Activity and Contract Report, November 2026",
+  "summary": "这是一篇发布于 2026 年 12 月的 Haiku OS 项目动态文章，主要汇总 2026 年 11 月的项目活动与合约报告。当前提供的内容仅包含标题、原文链接和 Hacker News 讨论入口，未包含报告正文，因此无法确认具体功能、实现细节或项目进展。",
+  "tech_stack": [],
+  "problem_solved": "该报告可能用于集中记录 Haiku OS 的社区活动、合约状态及月度项目进展，但具体解决的问题尚无法从现有信息中判断。",
+  "why_valuable": "定期汇总项目活动和合约状态，有助于参与者跟踪 Haiku OS 的透明度、生态健康度与开发进度。",
+  "tags": [
+    "Haiku OS",
+    "Activity Report",
+    "Smart Contracts",
+    "Open Source",
+    "Blockchain"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-15T04:43:59.509667+00:00",
+  "updated_at": "2026-12-15T04:45:55.517452+00:00",
+  "published_to": []
+}

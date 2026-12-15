@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261215-001",
+  "source": "rss",
+  "source_url": "https://taggart-tech.com/edge/",
+  "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+  "summary": "文章主张重新审视现有的网络边缘设计，并提出应摆脱或淘汰当前被广泛依赖的边缘架构。核心重点是网络边界与流量控制方式的调整，但现有内容仅包含标题和讨论链接，缺少具体实施方案。",
+  "tech_stack": [
+    "Networking",
+    "Edge Computing",
+    "Network Infrastructure"
+  ],
+  "problem_solved": "探讨传统网络边缘架构在现代分布式系统中的局限，并推动更适应实际需求的网络边界设计。",
+  "why_valuable": "对网络基础设施进行结构性反思，有助于减少集中式边缘带来的性能、可靠性与扩展性瓶颈。",
+  "tags": [
+    "Networking",
+    "Edge",
+    "Infrastructure",
+    "Architecture",
+    "Decentralization"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-15T04:43:54.568874+00:00",
+  "updated_at": "2026-12-15T04:45:55.517197+00:00",
+  "published_to": []
+}

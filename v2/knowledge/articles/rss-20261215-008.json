@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261215-008",
+  "source": "rss",
+  "source_url": "https://github.com/ds-kimi/keytremor",
+  "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+  "summary": "Keytremor 利用 MacBook 内置运动传感器采集键盘敲击产生的细微振动，并通过信号处理与推断算法重建用户输入的按键信息。该项目展示了无需额外硬件即可通过加速度计感知键盘操作的可行性，同时也引出了隐私与安全风险。",
+  "tech_stack": [
+    "Swift",
+    "macOS",
+    "Core Motion",
+    "加速度计",
+    "信号处理"
+  ],
+  "problem_solved": "将 MacBook 内置运动传感器捕获的敲击振动转换为可推断的按键序列。",
+  "why_valuable": "它证明了普通笔记本的隐藏传感器可能被用于隐蔽输入感知，为隐私防护和传感器安全研究提供重要参考。",
+  "tags": [
+    "macOS",
+    "Sensors",
+    "Keystroke",
+    "Signal Processing",
+    "Privacy"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-15T04:44:32.825530+00:00",
+  "updated_at": "2026-12-15T04:45:55.524965+00:00",
+  "published_to": []
+}

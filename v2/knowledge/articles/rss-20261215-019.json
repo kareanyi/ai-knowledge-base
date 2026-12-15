@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261215-019",
+  "source": "rss",
+  "source_url": "https://gemini.google/overview/agent/",
+  "title": "Gemini Agent",
+  "summary": "Gemini Agent 是 Google 推出的智能代理服务，旨在让 Gemini 自主规划任务、调用工具并执行多步骤工作。相关内容介绍了其核心能力与应用场景，但当前输入仅包含文章链接及社区讨论元数据，缺少具体功能和技术实现细节。",
+  "tech_stack": [
+    "Gemini",
+    "Google AI",
+    "Agent",
+    "Google Search"
+  ],
+  "problem_solved": "通过将复杂目标拆解为多个步骤并自动调用外部工具，减少人工执行研究、信息整理和重复性数字任务的工作量。",
+  "why_valuable": "它将生成式 AI 从单轮问答扩展为可执行任务的代理系统，有望显著提升个人与团队的工作自动化程度。",
+  "tags": [
+    "AI Agent",
+    "Gemini",
+    "Automation",
+    "Google",
+    "LLM"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-15T04:45:48.451197+00:00",
+  "updated_at": "2026-12-15T04:45:55.526860+00:00",
+  "published_to": []
+}

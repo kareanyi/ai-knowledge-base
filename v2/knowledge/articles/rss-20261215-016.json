@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261215-016",
+  "source": "rss",
+  "source_url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+  "title": "I cut GTA Online loading times by 70% (2021)",
+  "summary": "文章分析了 GTA Online 启动时冗长的资源加载过程，并通过性能分析与针对性优化显著缩短了等待时间。作者最终将加载时间削减约 70%，展示了定位系统瓶颈和改造既有软件性能瓶颈的方法。",
+  "tech_stack": [
+    "GTA Online",
+    "RAGE Engine",
+    "Windows",
+    "Performance Profiling",
+    "Disk I/O Optimization"
+  ],
+  "problem_solved": "解决 GTA Online 在游戏启动和进入线上模式时因资源读取、初始化效率低而导致的长时间加载问题。",
+  "why_valuable": "它给出了一个可量化、可复现的性能优化案例，对游戏调试、逆向分析和系统级性能优化都有参考价值。",
+  "tags": [
+    "Game Performance",
+    "Reverse Engineering",
+    "Loading Optimization",
+    "Profiling",
+    "GTA Online"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-15T04:45:29.310275+00:00",
+  "updated_at": "2026-12-15T04:45:55.526360+00:00",
+  "published_to": []
+}

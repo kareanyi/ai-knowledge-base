@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261215-005",
+  "source": "rss",
+  "source_url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+  "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+  "summary": "该项目记录并验证 Alpöge、Anonymous 与 Claude 生成的 Lean 形式化数学证明，重点检查证明代码能否被 Lean 内核严格检验。页面还汇集了相关技术说明及 Hacker News 社区讨论，为评估 AI 辅助数学证明的可靠性提供参考。",
+  "tech_stack": [
+    "Lean",
+    "Claude",
+    "AI-assisted theorem proving",
+    "Formal mathematics"
+  ],
+  "problem_solved": "通过形式化证明的机器可检验性，验证 AI 生成的数学论证是否严谨、正确且可复现。",
+  "why_valuable": "它展示了 Claude 在可验证数学研究中的实际能力与边界，并为评估 AI 生成证明的可靠性和提升形式化数学工作流提供案例。",
+  "tags": [
+    "Lean",
+    "Formal Verification",
+    "AI Mathematics",
+    "Theorem Proving",
+    "Claude"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-15T04:44:17.275932+00:00",
+  "updated_at": "2026-12-15T04:45:55.524454+00:00",
+  "published_to": []
+}

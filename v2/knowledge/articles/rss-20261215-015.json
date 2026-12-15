@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261215-015",
+  "source": "rss",
+  "source_url": "https://ethanmarcotte.com/wrote/no-home/",
+  "title": "No home",
+  "summary": "这是一篇发布在个人博客上的短文《No home》，在 Hacker News 上获得了较高热度（367 分、129 条评论），表明其话题引发了关于「家」与归属感的广泛讨论。文章内容偏向个人化的思考与叙述，而非技术教程或工具介绍。",
+  "tech_stack": [
+    "Static Blog",
+    "Hacker News",
+    "Web Publishing"
+  ],
+  "problem_solved": "通过个人叙事探讨「家」的概念、居住与归属感之间的关系，帮助读者重新审视现代生活中无家可归或漂泊的状态。",
+  "why_valuable": "它以真诚的写作触发了社区大规模讨论，为正在经历漂泊、无家可归或寻找归属感的读者提供了共鸣与思考的入口。",
+  "tags": [
+    "Essay",
+    "Personal Blog",
+    "Housing",
+    "Community",
+    "Hacker News"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-15T04:45:14.854395+00:00",
+  "updated_at": "2026-12-15T04:45:55.526195+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261215-006",
+  "source": "rss",
+  "source_url": "https://deepcybo-physai.github.io/360-JEPA/",
+  "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+  "summary": "360-JEPA 探讨将潜在空间预测作为三维环境理解与建模的核心方法，标题强调无需显式生成未来细节即可学习可用于物理智能的表征。项目可能以 360-JEPA 为核心研究对象，并结合论文、演示及社区讨论展开介绍。",
+  "tech_stack": [
+    "JEPA",
+    "Latent Prediction",
+    "Self-Supervised Learning",
+    "Representation Learning",
+    "Physical AI"
+  ],
+  "problem_solved": "通过在潜在表征空间预测环境状态，提升系统对三维视觉和物理动态的理解与预测能力。",
+  "why_valuable": "潜在预测能够减少对像素级未来重建的依赖，有望构建更高效、稳健且适用于具身智能的视觉世界模型。",
+  "tags": [
+    "JEPA",
+    "Latent Prediction",
+    "World Model",
+    "Physical AI",
+    "3D Vision"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-15T04:44:21.854617+00:00",
+  "updated_at": "2026-12-15T04:45:55.524630+00:00",
+  "published_to": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261215-009",
+  "source": "rss",
+  "source_url": "https://rfd.shared.oxide.computer/rfd/0801",
+  "title": "Technical Review at Oxide",
+  "summary": "该内容是一篇发布在 Oxide 官方 RFD 页面上的技术评审文章，并同步收录于 Hacker News。现有信息仅包含标题、链接及讨论热度，未提供文章正文或具体技术细节，因此无法判断评审所涉及的系统、架构或实现方案。",
+  "tech_stack": [],
+  "problem_solved": "通过技术评审公开 Oxide 的设计决策、工程实践或系统实现，帮助读者评估其技术方案。",
+  "why_valuable": "该资源为希望了解 Oxide 技术体系及工程方法的开发者、架构师和技术管理者提供一手参考。",
+  "tags": [
+    "Oxide",
+    "Technical Review",
+    "Infrastructure",
+    "Engineering"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-15T04:44:38.159764+00:00",
+  "updated_at": "2026-12-15T04:45:55.525164+00:00",
+  "published_to": []
+}

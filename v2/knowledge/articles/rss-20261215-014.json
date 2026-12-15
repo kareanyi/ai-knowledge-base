@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261215-014",
+  "source": "rss",
+  "source_url": "https://twitter.com/paulg/status/2132515722815316160",
+  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+  "summary": "文章讨论了人工智能对人文与社会科学论文的关注与应用前景。随着 AI 推理、检索和分析能力的发展，跨学科研究资料有望得到更高效、更系统的处理。该主题也涉及 AI 工具在学术研究中的扩展与潜在影响。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Large Language Models",
+    "Natural Language Processing",
+    "Information Retrieval"
+  ],
+  "problem_solved": "探索如何利用 AI 提升人文与社会科学论文的发现、阅读、归纳和跨学科研究效率。",
+  "why_valuable": "AI 对社会与人文学科研究资料的关注，能够帮助研究者处理大规模文献并发现传统方法容易遗漏的知识联系。",
+  "tags": [
+    "AI",
+    "Academic Research",
+    "Humanities",
+    "Social Science",
+    "LLM"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-15T04:45:08.217995+00:00",
+  "updated_at": "2026-12-15T04:45:55.526030+00:00",
+  "published_to": []
+}

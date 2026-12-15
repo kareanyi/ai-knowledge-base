@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261215-013",
+  "source": "rss",
+  "source_url": "https://arm.jonpalmisc.com/?date=20261214",
+  "title": "Permission received from Arm to keep running this site",
+  "summary": "该内容宣布已获得 Arm 官方许可，可以继续运行并维护该网站。页面提供了相关文章和 Hacker News 讨论链接，但摘录未包含具体的技术实现或授权细节。",
+  "tech_stack": [
+    "Web"
+  ],
+  "problem_solved": "解决该网站因 Arm 品牌、相关资料或知识产权使用问题而可能无法继续运营的合规与授权问题。",
+  "why_valuable": "官方许可保障了网站的长期可用性，使开发者仍能访问其中与 Arm 架构相关的技术资料和资源。",
+  "tags": [
+    "ARM",
+    "Web",
+    "Open-Source",
+    "Legal"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-15T04:45:04.263716+00:00",
+  "updated_at": "2026-12-15T04:45:55.525850+00:00",
+  "published_to": []
+}

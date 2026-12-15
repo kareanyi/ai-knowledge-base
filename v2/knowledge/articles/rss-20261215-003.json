@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261215-003",
+  "source": "rss",
+  "source_url": "https://hexagonmath.org/2612.01919v1",
+  "title": "Vaught's Conjecture Is False",
+  "summary": "该文章报道了一项数学研究结果，针对由 Polish 群在紧致可度空间中连续作用所产生的轨道等价关系，给出了 Vaught 猜想的反例，从而否定了这一长期存在的猜想。文章具体证明依赖于集合论、拓扑动力学与群作用理论等高级数学工具。",
+  "tech_stack": [
+    "Mathematics",
+    "Descriptive Set Theory",
+    "Topological Dynamics",
+    "Group Actions",
+    "LaTeX"
+  ],
+  "problem_solved": "通过构造反例，解决 Vaught 猜想是否对所有 Polish 群的紧致空间连续作用都成立这一长期未决问题。",
+  "why_valuable": "否定一个经典猜想不仅推进了拓扑动力学和描述集合论的发展，也为研究轨道等价关系及群作用中的复杂反例提供了新视角。",
+  "tags": [
+    "Mathematics",
+    "VaughtConjecture",
+    "TopologicalDynamics",
+    "DescriptiveSetTheory",
+    "Counterexample"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-15T04:44:06.897330+00:00",
+  "updated_at": "2026-12-15T04:45:55.517625+00:00",
+  "published_to": []
+}

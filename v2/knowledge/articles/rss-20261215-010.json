@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261215-010",
+  "source": "rss",
+  "source_url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+  "title": "I got hacked and now treat local security with more care",
+  "summary": "文章分享作者遭遇安全入侵后，如何重新审视并加强本地开发环境的安全防护。文章重点应围绕本地系统、凭据、敏感信息与开发工具链的风险隔离及安全加固，以降低再次被入侵的影响。",
+  "tech_stack": [
+    "Endpoint Security",
+    "Secrets Management",
+    "SSH",
+    "Git"
+  ],
+  "problem_solved": "解决本地开发环境在遭遇入侵后缺少系统化防护、容易暴露凭据和敏感数据的问题。",
+  "why_valuable": "通过真实入侵事件总结安全加固经验，可帮助开发者建立纵深防御意识并减少本地环境被攻破后的损失。",
+  "tags": [
+    "Security",
+    "Hardening",
+    "Incident Response",
+    "Secrets Management",
+    "Developer Tools"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-15T04:44:43.513335+00:00",
+  "updated_at": "2026-12-15T04:45:55.525335+00:00",
+  "published_to": []
+}

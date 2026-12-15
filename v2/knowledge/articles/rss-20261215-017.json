@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261215-017",
+  "source": "rss",
+  "source_url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+  "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+  "summary": "文章调查美国网络安全公司 Kryptos Logic 如何提供代码，并指控这些代码曾被用于支持 Predator  spyware。报道聚焦商业网络安全研究与恶意软件之间的灰色边界，以及供应商在不知情或缺乏监督的情况下被武器化的潜在风险。",
+  "tech_stack": [
+    "Malware Analysis",
+    "Reverse Engineering",
+    "C/C++",
+    "Exploit Development",
+    "Threat Intelligence"
+  ],
+  "problem_solved": "揭示网络安全公司提供的代码可能流入 Predator 间谍软件供应链这一隐蔽风险，并推动对研究人员与恶意软件之间责任边界的审查。",
+  "why_valuable": "该调查对间谍软件供应链、开源或共享研究代码的滥用以及网络安全行业治理具有重要的警示和监督价值。",
+  "tags": [
+    "Cybersecurity",
+    "Spyware",
+    "Supply Chain",
+    "Threat Intelligence",
+    "Investigation"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-15T04:45:35.128097+00:00",
+  "updated_at": "2026-12-15T04:45:55.526528+00:00",
+  "published_to": []
+}

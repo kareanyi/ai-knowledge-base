@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261215-018",
+  "source": "rss",
+  "source_url": "https://github.com/gradiated/grad",
+  "title": "Show HN: Grad – open-source post-training stack for developers",
+  "summary": "Grad 是一个面向开发者的开源模型后训练框架，旨在利用生产环境中匿名化的 LLM 调用轨迹来训练小型开放权重模型。其目标是让模型从真实业务反馈和既有经验中持续学习，简化过去依赖人工整理轨迹与复杂训练流程的模型迭代方式。",
+  "tech_stack": [
+    "Python",
+    "PyTorch",
+    "Hugging Face",
+    "LLM Fine-tuning",
+    "Open-weight Models"
+  ],
+  "problem_solved": "解决团队无法利用生产环境中的匿名化 LLM 轨迹持续改进模型，以及小模型后训练流程复杂、缺乏真实业务反馈的问题。",
+  "why_valuable": "它把生产环境中的高质量模型行为数据转化为可复用的训练素材，帮助开发者以更低成本构建更贴合具体业务任务的小型模型。",
+  "tags": [
+    "LLM",
+    "Post-Training",
+    "Fine-tuning",
+    "Open Source",
+    "Small Models"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-15T04:45:42.072954+00:00",
+  "updated_at": "2026-12-15T04:45:55.526694+00:00",
+  "published_to": []
+}
