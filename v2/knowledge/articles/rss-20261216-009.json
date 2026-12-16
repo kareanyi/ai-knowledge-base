@@ -1,27 +1,25 @@
 {
   "id": "rss-20261216-009",
   "source": "rss",
-  "source_url": "https://news.ycombinator.com/item?id=50910683",
-  "title": "Ask HN: Is Hacker News getting slower?",
-  "summary": "文章讨论 Hacker News 近期页面导航速度明显下降的问题，并尝试判断原因可能来自本地网络、用户配置或网站本身。作者尤其担忧 AI 工具和批量抓取器对 Hacker News 宽松的反爬政策造成滥用，最终可能破坏网站原有的流畅体验。",
+  "source_url": "https://www.allstate.com/serviceupdate",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "summary": "Allstate 的服务更新页面指出，其网站几乎持续遭到 AI 工具攻击。该内容聚焦自动化 AI 系统对在线服务发起高频交互所带来的安全与运营风险。",
   "tech_stack": [
-    "Hacker News",
-    "Web Scraping",
-    "AI",
-    "Browser Automation"
+    "AI Tools",
+    "Web Services"
   ],
-  "problem_solved": "探讨 Hacker News 导航性能下降的可能原因，重点分析 AI 驱动的数据抓取与自动化访问对站点体验造成的影响。",
-  "why_valuable": "该讨论提醒社区关注自动化流量和 AI 抓取对公共网站性能及可访问性的潜在影响，有助于推动更合理的访问与反滥用策略。",
+  "problem_solved": "应对 AI 驱动的自动化攻击对 Allstate 在线服务造成的资源消耗、滥用和安全风险。",
+  "why_valuable": "它揭示了企业在 AI 工具普及后面临的新型网络威胁，并强调加强自动化流量检测和服务防护的重要性。",
   "tags": [
-    "HackerNews",
-    "Performance",
-    "WebScraping",
     "AI",
-    "BotTraffic"
+    "Cybersecurity",
+    "Bot Attacks",
+    "Web Security",
+    "Allstate"
   ],
-  "score": 5,
+  "score": 6,
   "status": "published",
-  "created_at": "2026-12-16T03:37:17.224453+00:00",
-  "updated_at": "2026-12-16T03:38:27.591625+00:00",
+  "created_at": "2026-12-16T18:46:57.786535+00:00",
+  "updated_at": "2026-12-16T18:47:41.100384+00:00",
   "published_to": []
 }

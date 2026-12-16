@@ -1,25 +1,28 @@
 {
   "id": "rss-20261216-015",
   "source": "rss",
-  "source_url": "https://github.com/rfgplk/fibmalloc",
-  "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-  "summary": "Fibmalloc 是一个面向通用场景的高性能内存分配器项目，目标是提升内存分配与释放操作的执行效率。其核心目标是降低常见工作负载中的分配延迟，并改善多线程环境下的可扩展性。",
+  "source_url": "https://arxiv.org/abs/2612.23815",
+  "title": "Decoupling the Unix Dynamic Linker from the C Library",
+  "summary": "该论文探讨如何将 Unix 动态链接器与 C 标准库解耦，使二者在架构和实现上能够独立演化。现有材料仅提供标题与讨论链接，未展示论文的具体设计、实现细节或性能评估。",
   "tech_stack": [
-    "C++",
-    "CMake",
-    "Google Benchmark"
+    "Unix",
+    "C",
+    "ELF",
+    "Dynamic Linking",
+    "C Standard Library"
   ],
-  "problem_solved": "解决通用内存分配器在高频分配、释放及多线程竞争场景下延迟较高和扩展性不足的问题。",
-  "why_valuable": "更高效的内存分配机制可以减少应用开销，并提升数据库、并发服务等对性能敏感系统的吞吐量。",
+  "problem_solved": "减少动态链接器与 C 标准库之间的紧密耦合，从而提升 Unix 系统的模块化程度、可维护性与演进灵活性。",
+  "why_valuable": "解耦两者可以降低系统组件的相互依赖，并为动态链接器、运行时环境及标准库提供更灵活的更新与定制路径。",
   "tags": [
-    "Memory Allocator",
-    "Performance",
-    "Concurrency",
-    "Systems Programming"
+    "Unix",
+    "Dynamic Linker",
+    "C Library",
+    "System Architecture",
+    "Decoupling"
   ],
   "score": 7,
   "status": "published",
-  "created_at": "2026-12-16T03:37:53.309105+00:00",
-  "updated_at": "2026-12-16T03:38:27.592060+00:00",
+  "created_at": "2026-12-16T18:47:26.857081+00:00",
+  "updated_at": "2026-12-16T18:47:41.101946+00:00",
   "published_to": []
 }

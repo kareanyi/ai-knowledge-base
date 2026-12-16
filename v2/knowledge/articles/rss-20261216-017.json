@@ -1,27 +1,28 @@
 {
   "id": "rss-20261216-017",
   "source": "rss",
-  "source_url": "https://jo3-l.dev/posts/chonky-sdk/",
-  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-  "summary": "文章探讨 Anthropic 与 OpenAI 的官方 Go SDK 如何导致编译产物体积异常增加，甚至膨胀约 75 MB。内容重点分析依赖引入、链接与编译机制，并可能提供精简构建体积的方法。",
+  "source_url": "https://blog.ui.com/article/introducing-unifi-remote",
+  "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+  "summary": "Ubiquiti 推出 UniFi Remote 与硬件 KVM，使用户能够通过远程方式访问、控制并管理本地 UniFi 设备及其关联的计算机或外设。该产品将网络基础设施管理与硬件级远程控制能力结合，旨在提升远程运维和集中管理的便利性。",
   "tech_stack": [
-    "Go",
-    "Anthropic SDK",
-    "OpenAI SDK",
-    "Go Linker"
+    "UniFi",
+    "Hardware KVM",
+    "KVM over IP",
+    "Remote Access",
+    "Network Management"
   ],
-  "problem_solved": "揭示并帮助解决 Go 应用集成 AI SDK 后二进制文件体积大幅膨胀的问题。",
-  "why_valuable": "该分析能帮助 Go 开发者识别依赖与链接造成的构建膨胀，从而优化发布包大小、部署成本和启动效率。",
+  "problem_solved": "解决远程或集中运维场景下无法直接访问本地设备、切换计算机信号及管理外设的问题。",
+  "why_valuable": "它通过将远程控制能力整合进 UniFi 生态，减少现场维护需求并提升设备管理的效率与连续性。",
   "tags": [
-    "Go",
-    "Binary Size",
-    "AI SDK",
-    "Build Optimization",
-    "Performance"
+    "Networking",
+    "KVM",
+    "Remote Access",
+    "Infrastructure",
+    "Device Management"
   ],
-  "score": 8,
+  "score": 6,
   "status": "published",
-  "created_at": "2026-12-16T03:38:10.018473+00:00",
-  "updated_at": "2026-12-16T03:38:27.592177+00:00",
+  "created_at": "2026-12-16T18:47:35.682618+00:00",
+  "updated_at": "2026-12-16T18:47:41.102488+00:00",
   "published_to": []
 }

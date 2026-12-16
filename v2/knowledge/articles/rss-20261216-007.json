@@ -1,26 +1,28 @@
 {
   "id": "rss-20261216-007",
   "source": "rss",
-  "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-  "title": "AI was cheap until we couldn't work without it",
-  "summary": "文章探讨 AI 从低成本工具逐渐转变为工作流程中不可或缺依赖后，企业可能面临的成本上升、锁定效应与决策风险。现有材料仅包含标题、来源链接及社区讨论数据，因此无法确认文章提出的具体案例或结论。",
+  "source_url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+  "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+  "summary": "该项目尝试将两张 NVIDIA RTX 4090 显卡产生的热量用于热水器，同时利用硬件运行 AI 工作负载，从而把原本会浪费的废热转化为生活热水。文章还以每月 799 美元的价格作为卖点，重点呈现了高算力硬件、散热技术与日常能源利用相结合的概念。",
   "tech_stack": [
-    "Artificial Intelligence",
-    "Automation",
-    "SaaS"
+    "NVIDIA RTX 4090",
+    "CUDA",
+    "AI/ML",
+    "GPU散热",
+    "热能回收"
   ],
-  "problem_solved": "帮助组织识别并评估在关键业务流程中过度依赖 AI 所带来的长期成本与运营风险。",
-  "why_valuable": "它促使管理者区分 AI 的初始低价与规模化使用、深度集成及形成依赖后产生的隐性代价。",
+  "problem_solved": "利用高功耗 GPU 运行时产生的废热来加热生活用水，并在同一设备中兼顾 AI 计算，从而减少传统热水器对额外能源的需求。",
+  "why_valuable": "它展示了将数据中心级硬件的散热问题转化为家庭供热资源的新思路，但也引入了成本、能效、硬件寿命和实际投资回报等方面的疑问。",
   "tags": [
+    "GPU",
+    "RTX4090",
     "AI",
-    "Automation",
-    "Business",
-    "Risk",
-    "Economics"
+    "热能回收",
+    "能源效率"
   ],
   "score": 6,
   "status": "published",
-  "created_at": "2026-12-16T03:37:04.441208+00:00",
-  "updated_at": "2026-12-16T03:38:27.591474+00:00",
+  "created_at": "2026-12-16T18:46:49.611834+00:00",
+  "updated_at": "2026-12-16T18:47:41.099831+00:00",
   "published_to": []
 }

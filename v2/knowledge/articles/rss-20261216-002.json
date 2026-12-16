@@ -1,27 +1,26 @@
 {
   "id": "rss-20261216-002",
   "source": "rss",
-  "source_url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-  "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-  "summary": "文章探讨科学家如何通过构建虚构的“假宇宙”环境，测试人工智能模型是否能够进行创造性思考，而不仅是复现已知规律。实验重点考察模型在陌生情境中的推理、原创方案生成和适应能力，并为评估 AI 的创造力提供新的实验思路。",
+  "source_url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+  "title": "SDR32 – A Modern RTL-SDR Alternative",
+  "summary": "SDR32 是一个面向现代硬件与软件生态的软件定义无线电（SDR）项目，目标是提供传统 RTL-SDR 之外的新选择。现有内容仅展示项目链接及少量社区互动信息，未包含具体架构、器件选型或性能指标。",
   "tech_stack": [
-    "大语言模型",
-    "生成式人工智能",
-    "人工智能实验",
-    "科学模拟"
+    "SDR32",
+    "RTL-SDR",
+    "Software-Defined Radio"
   ],
-  "problem_solved": "该研究旨在解决如何客观评估 AI 模型在非现实或全新环境中进行创造性推理与解决新问题的能力。",
-  "why_valuable": "使用假宇宙可以隔离训练数据与现实知识的影响，从而更清晰地衡量 AI 是否具备超越既有模式的原创思维。",
+  "problem_solved": "它试图解决传统 RTL-SDR 方案在硬件形态、软件体验和可扩展性方面可能存在的局限。",
+  "why_valuable": "现代化的 SDR 方案可降低无线电接收与信号分析的门槛，并为开源无线电工具提供更多硬件选择。",
   "tags": [
-    "AI",
-    "Creativity",
-    "LLM",
-    "Scientific Discovery",
-    "Evaluation"
+    "SDR",
+    "RTL-SDR",
+    "Radio",
+    "Open Source",
+    "Hardware"
   ],
   "score": 7,
   "status": "published",
-  "created_at": "2026-12-16T03:36:34.011332+00:00",
-  "updated_at": "2026-12-16T03:38:27.585671+00:00",
+  "created_at": "2026-12-16T18:46:22.243933+00:00",
+  "updated_at": "2026-12-16T18:47:41.092031+00:00",
   "published_to": []
 }

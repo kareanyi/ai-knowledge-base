@@ -1,26 +1,27 @@
 {
   "id": "rss-20261216-006",
   "source": "rss",
-  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-  "title": "Gemini Decision 2",
-  "summary": "内容聚焦 Google Gemini 模型在决策能力上的最新进展，并引用 Artificial Analysis 的评测结果进行横向比较。由于提供的正文仅有标题和链接，具体模型版本、基准方法及性能结论无法从现有信息中完整确认。",
+  "source_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+  "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+  "summary": "文章介绍 DeepSeek Flash（标题中称 DeepSeek V4.1 Flash）在编码基准测试中的表现，并声称其超过 Sonnet 5.5 与 GPT-6 Astra。文章同时提供了原文链接及 Hacker News 讨论链接，展示了该模型在代码生成与编程能力评测方面的竞争力。",
   "tech_stack": [
-    "Gemini",
-    "Artificial Analysis",
-    "Large Language Models"
+    "DeepSeek V4.1 Flash",
+    "Sonnet 5.5",
+    "GPT-6 Astra",
+    "Coding Benchmark"
   ],
-  "problem_solved": "评估 Gemini 模型在复杂决策任务中的推理表现与相对竞争力。",
-  "why_valuable": "决策能力是衡量先进模型实际应用价值的重要指标，评测结果可为模型选型和能力比较提供参考。",
+  "problem_solved": "通过统一的编码基准测试，对不同大语言模型的代码生成与编程能力进行横向比较。",
+  "why_valuable": "为开发者选择适合编码任务的模型提供基于基准测试结果的参考依据。",
   "tags": [
-    "Gemini",
-    "Decision Making",
-    "LLM Evaluation",
-    "Benchmarking",
-    "Artificial Intelligence"
+    "DeepSeek",
+    "LLM",
+    "Coding Benchmark",
+    "Model Evaluation",
+    "AI"
   ],
-  "score": 6,
+  "score": 7,
   "status": "published",
-  "created_at": "2026-12-16T03:36:57.150944+00:00",
-  "updated_at": "2026-12-16T03:38:27.591292+00:00",
+  "created_at": "2026-12-16T18:46:43.033988+00:00",
+  "updated_at": "2026-12-16T18:47:41.099568+00:00",
   "published_to": []
 }

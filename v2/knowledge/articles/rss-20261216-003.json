@@ -1,25 +1,27 @@
 {
   "id": "rss-20261216-003",
   "source": "rss",
-  "source_url": "https://openintelligence.foundation/protect-open-models/",
-  "title": "We call upon Congress to protect open source and open-weight A.I.",
-  "summary": "该内容是一份呼吁美国国会的公开倡议，要求立法保护开源与开放权重人工智能模型及相关生态。其核心目标是降低模型开放获取与创新研究面临的政策风险，并支持开放 AI 的持续发展。",
+  "source_url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+  "title": "Toronto approves one-year data centre moratorium",
+  "summary": "多伦多批准实施为期一年的数据中心暂停措施，以限制相关新项目的审批或推进。现有内容仅提供文章标题和讨论链接，未详细说明暂停措施的具体范围、适用条件及后续审查安排。",
   "tech_stack": [
-    "Open Source AI",
-    "Open-Weight Models"
+    "Data Centers",
+    "Urban Planning",
+    "Energy Infrastructure",
+    "Municipal Policy"
   ],
-  "problem_solved": "它试图应对开放权重 AI 可能受到的监管限制，并推动更有利于开源模型创新、透明度与公众访问的政策环境。",
-  "why_valuable": "保护开放模型能够促进独立研究、降低技术门槛，并帮助社会监督 AI 系统的发展与使用。",
+  "problem_solved": "通过暂缓新增数据中心项目审批，降低其对当地电力、供水、土地和社区规划造成的短期压力。",
+  "why_valuable": "这项措施为多伦多评估数据中心增长对城市基础设施和环境的影响提供了缓冲期。",
   "tags": [
-    "Open Source",
-    "Open Weights",
-    "AI Policy",
-    "AI Governance",
-    "Public Interest"
+    "Data Centers",
+    "Moratorium",
+    "Urban Planning",
+    "Infrastructure",
+    "Toronto"
   ],
-  "score": 7,
+  "score": 6,
   "status": "published",
-  "created_at": "2026-12-16T03:36:39.810927+00:00",
-  "updated_at": "2026-12-16T03:38:27.585788+00:00",
+  "created_at": "2026-12-16T18:46:26.568055+00:00",
+  "updated_at": "2026-12-16T18:47:41.092333+00:00",
   "published_to": []
 }

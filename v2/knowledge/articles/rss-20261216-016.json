@@ -1,27 +1,25 @@
 {
   "id": "rss-20261216-016",
   "source": "rss",
-  "source_url": "https://docs.fly.io/sprites/sprites-2/overview",
-  "title": "Sprites 2",
-  "summary": "Sprites 2 是 Fly.io 面向有状态应用和服务推出的第二代轻量级虚拟化运行环境，强调快速启动、系统隔离与持久化能力。它试图在容器式开发体验与完整虚拟机能力之间取得平衡，文档及 Hacker News 社区对这一方案已有较多关注。",
+  "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+  "title": "OpenAI: Dynamic Weird Machine Programming",
+  "summary": "该内容介绍 OpenAI 发布的“Dynamic Weird Machine Programming”相关技术文章，主题聚焦于动态生成和执行非常规程序逻辑。文章的正文内容未完整提供，当前信息主要来自标题、来源链接及 Hacker News 讨论元数据，因此无法对其具体方法、实验结果和实现细节作出更深入判断。",
   "tech_stack": [
-    "Fly.io",
-    "Firecracker",
-    "Linux",
-    "Nix"
+    "OpenAI",
+    "Weird Machine Programming"
   ],
-  "problem_solved": "简化有状态长驻服务及需要完整操作系统能力的应用的部署与运行，减少用户管理底层虚拟机基础设施的复杂度。",
-  "why_valuable": "它让开发者能够以接近容器的方式快速启动和访问隔离环境，同时获得持久状态与接近完整虚拟机的灵活性。",
+  "problem_solved": "探索如何通过动态编程机制构建能够执行非传统、开放式逻辑的机器程序，以突破固定程序行为的限制。",
+  "why_valuable": "它为理解程序行为的动态生成、自动适应与非常规逻辑表达提供了新的研究视角，可能适用于智能代理和自动化系统。",
   "tags": [
-    "Infrastructure",
-    "Stateful Apps",
-    "MicroVMs",
-    "Serverless",
-    "Fly.io"
+    "AI",
+    "Programming",
+    "Dynamic Programming",
+    "Weird Machines",
+    "OpenAI"
   ],
-  "score": 7,
+  "score": 5,
   "status": "published",
-  "created_at": "2026-12-16T03:38:05.333261+00:00",
-  "updated_at": "2026-12-16T03:38:27.592121+00:00",
+  "created_at": "2026-12-16T18:47:31.595536+00:00",
+  "updated_at": "2026-12-16T18:47:41.102236+00:00",
   "published_to": []
 }

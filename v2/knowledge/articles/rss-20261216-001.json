@@ -1,24 +1,26 @@
 {
   "id": "rss-20261216-001",
   "source": "rss",
-  "source_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-  "title": "Way faster lossless compression with LLMs",
-  "summary": "文章探讨如何利用大语言模型实现比传统方法更快的无损压缩方案。当前提供的信息仅包含标题、链接及社区讨论元数据，未包含具体模型、算法、基准测试或实现细节，因此其技术贡献尚无法充分判断。",
+  "source_url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+  "title": "Hebrew Wikipedia's Erasure of Palestinians",
+  "summary": "该文章考察希伯来语维基百科中巴勒斯坦人及其相关历史内容被删除、弱化或边缘化的现象。文章重点分析平台编辑政策、内容治理与政治冲突之间的互动，以及这种内容处理对公共记忆和叙事平衡的影响。现有输入仅包含论文链接与讨论链接，因此对具体研究方法、案例和结论的判断有限。",
   "tech_stack": [
-    "Large Language Models",
-    "Lossless Compression"
+    "Wikipedia",
+    "MediaWiki",
+    "Online publishing"
   ],
-  "problem_solved": "旨在提升无损数据压缩的效率与速度，同时保持压缩后数据能够被完整还原。",
-  "why_valuable": "如果其速度和压缩率能优于现有方案，将有望降低大模型及数据处理系统中的存储与传输成本。",
+  "problem_solved": "分析数字知识平台在争议性历史议题上的内容审查与编辑实践如何造成群体叙事缺失。",
+  "why_valuable": "它揭示了维基百科作为公共知识基础设施所面临的编辑偏见、政治压力与历史代表性问题。",
   "tags": [
-    "LLM",
-    "Compression",
-    "Lossless",
-    "Model-Based Coding"
+    "Wikipedia",
+    "Palestinians",
+    "Content Bias",
+    "Digital Memory",
+    "MediaWiki"
   ],
-  "score": 6,
+  "score": 8,
   "status": "published",
-  "created_at": "2026-12-16T03:36:29.116655+00:00",
-  "updated_at": "2026-12-16T03:38:27.585326+00:00",
+  "created_at": "2026-12-16T18:46:16.857466+00:00",
+  "updated_at": "2026-12-16T18:47:41.091517+00:00",
   "published_to": []
 }

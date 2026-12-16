@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-16T03:34:02.979441+00:00",
+  "collected_at": "2026-12-16T18:44:32.392379+00:00",
   "total": 40,
   "items": [
     {
@@ -11,8 +11,8 @@
       "author": "fighting41love",
       "created_at": "2018-08-21T11:20:39Z",
       "metadata": {
-        "stars": 85065,
-        "forks": 15285,
+        "stars": 85084,
+        "forks": 15287,
         "language": "Python",
         "topics": []
       }
@@ -26,8 +26,8 @@
       "author": "huggingface",
       "created_at": "2020-03-27T10:54:55Z",
       "metadata": {
-        "stars": 20024,
-        "forks": 3208,
+        "stars": 20028,
+        "forks": 3213,
         "language": "Python",
         "topics": []
       }
@@ -41,7 +41,7 @@
       "author": "apache",
       "created_at": "2017-09-04T09:28:47Z",
       "metadata": {
-        "stars": 17659,
+        "stars": 17658,
         "forks": 4157,
         "language": "C++",
         "topics": [
@@ -83,8 +83,8 @@
       "author": "gunthercox",
       "created_at": "2014-09-28T14:49:00Z",
       "metadata": {
-        "stars": 14527,
-        "forks": 4399,
+        "stars": 14528,
+        "forks": 4400,
         "language": "Python",
         "topics": [
           "bot",
@@ -126,8 +126,8 @@
       "author": "mengxi-ream",
       "created_at": "2025-04-16T23:32:59Z",
       "metadata": {
-        "stars": 10718,
-        "forks": 842,
+        "stars": 10726,
+        "forks": 844,
         "language": "TypeScript",
         "topics": [
           "anki",
@@ -200,7 +200,7 @@
       "author": "umlx5h",
       "created_at": "2025-01-31T10:19:39Z",
       "metadata": {
-        "stars": 4893,
+        "stars": 4895,
         "forks": 318,
         "language": "C#",
         "topics": [
@@ -273,7 +273,7 @@
       "created_at": "2024-05-26T05:26:18Z",
       "metadata": {
         "stars": 4356,
-        "forks": 794,
+        "forks": 793,
         "language": null,
         "topics": [
           "ai",
@@ -351,8 +351,8 @@
       "author": "jonyzhang2023",
       "created_at": "2025-01-16T08:23:23Z",
       "metadata": {
-        "stars": 3653,
-        "forks": 184,
+        "stars": 3652,
+        "forks": 185,
         "language": null,
         "topics": []
       }
@@ -393,7 +393,7 @@
       "author": "noahshinn",
       "created_at": "2023-03-22T06:38:53Z",
       "metadata": {
-        "stars": 3471,
+        "stars": 3472,
         "forks": 344,
         "language": "Python",
         "topics": [
@@ -401,6 +401,21 @@
           "artificial-intelligence",
           "llm"
         ]
+      }
+    },
+    {
+      "id": "github-1384094559",
+      "source": "github",
+      "source_url": "https://github.com/Contrastive-LM/CLM",
+      "title": "Contrastive-LM/CLM",
+      "content": "Contrastive Language Models (CLMs) are a new class of System One model trained with a contrastive learning objective that connects states and actions.",
+      "author": "Contrastive-LM",
+      "created_at": "2026-09-23T19:29:56Z",
+      "metadata": {
+        "stars": 3276,
+        "forks": 280,
+        "language": "Python",
+        "topics": []
       }
     },
     {
@@ -419,218 +434,203 @@
       }
     },
     {
-      "id": "github-1384094559",
-      "source": "github",
-      "source_url": "https://github.com/Contrastive-LM/CLM",
-      "title": "Contrastive-LM/CLM",
-      "content": "Contrastive Language Models (CLMs) are a new class of System One model trained with a contrastive learning objective that connects states and actions.",
-      "author": "Contrastive-LM",
-      "created_at": "2026-09-23T19:29:56Z",
-      "metadata": {
-        "stars": 3274,
-        "forks": 280,
-        "language": "Python",
-        "topics": []
-      }
-    },
-    {
-      "id": "rss-187298",
+      "id": "rss-253374",
       "source": "rss",
-      "source_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "title": "Way faster lossless compression with LLMs",
-      "content": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/\nComments URL: https://news.ycombinator.com/item?id=50913660\nPoints: 29\n# Comments: 7",
+      "source_url": "https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore",
+      "title": "You won't find me on LinkedIn anymore",
+      "content": "Article URL: https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore\nComments URL: https://news.ycombinator.com/item?id=50923785\nPoints: 10\n# Comments: 0",
       "author": "",
-      "created_at": "Wed, 16 Dec 2026 01:42:12 +0000",
+      "created_at": "Wed, 16 Dec 2026 18:32:44 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-492945",
+      "id": "rss-324534",
       "source": "rss",
-      "source_url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "content": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\nComments URL: https://news.ycombinator.com/item?id=50913292\nPoints: 37\n# Comments: 33",
+      "source_url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+      "title": "Hebrew Wikipedia's Erasure of Palestinians",
+      "content": "Article URL: https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869\nComments URL: https://news.ycombinator.com/item?id=50923220\nPoints: 130\n# Comments: 5",
       "author": "",
-      "created_at": "Wed, 16 Dec 2026 01:02:34 +0000",
+      "created_at": "Wed, 16 Dec 2026 17:57:20 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-704996",
+      "id": "rss-339514",
       "source": "rss",
-      "source_url": "https://openintelligence.foundation/protect-open-models/",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "content": "https://web.archive.org/web/20261216004833/https://openintel...\n\nComments URL: https://news.ycombinator.com/item?id=50913048\nPoints: 399\n# Comments: 183",
+      "source_url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "title": "SDR32 – A Modern RTL-SDR Alternative",
+      "content": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative\nComments URL: https://news.ycombinator.com/item?id=50923155\nPoints: 12\n# Comments: 8",
       "author": "",
-      "created_at": "Wed, 16 Dec 2026 00:36:57 +0000",
+      "created_at": "Wed, 16 Dec 2026 17:54:12 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-88629",
+      "id": "rss-857934",
       "source": "rss",
-      "source_url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "content": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74\nComments URL: https://news.ycombinator.com/item?id=50912948\nPoints: 260\n# Comments: 50",
+      "source_url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+      "title": "Toronto approves one-year data centre moratorium",
+      "content": "Article URL: https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/\nComments URL: https://news.ycombinator.com/item?id=50923141\nPoints: 14\n# Comments: 7",
       "author": "",
-      "created_at": "Wed, 16 Dec 2026 00:26:59 +0000",
+      "created_at": "Wed, 16 Dec 2026 17:53:23 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-178535",
+      "id": "rss-948432",
       "source": "rss",
-      "source_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "content": "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366\nComments URL: https://news.ycombinator.com/item?id=50912733\nPoints: 54\n# Comments: 46",
+      "source_url": "https://github.com/kaicianflone/LoomNano",
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "content": "Article URL: https://github.com/kaicianflone/LoomNano\nComments URL: https://news.ycombinator.com/item?id=50922922\nPoints: 12\n# Comments: 1",
       "author": "",
-      "created_at": "Wed, 16 Dec 2026 00:03:43 +0000",
+      "created_at": "Wed, 16 Dec 2026 17:40:07 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-836702",
+      "id": "rss-248066",
       "source": "rss",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "title": "Gemini Decision 2",
-      "content": "https://artificialanalysis.ai/evaluations/artificial-analysi...\n\nComments URL: https://news.ycombinator.com/item?id=50911482\nPoints: 244\n# Comments: 84",
+      "source_url": "https://news.ycombinator.com/item?id=50922488",
+      "title": "Why is there such glee for AI subsuming humanity?",
+      "content": "I ask this here, because I see it here so often.  HN seems to be biased in favor of AI, possibly through bots, or possibly authentically.  I don't have enough information to differentiate.  For some topics, it's obviously bots - see Waymo.I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices.But I feel no glee at A",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 22:07:20 +0000",
+      "created_at": "Wed, 16 Dec 2026 17:10:35 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-873379",
+      "id": "rss-566695",
       "source": "rss",
-      "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "title": "AI was cheap until we couldn't work without it",
-      "content": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/\nComments URL: https://news.ycombinator.com/item?id=50911359\nPoints: 107\n# Comments: 156",
+      "source_url": "https://www.workatastartup.com/jobs/130698",
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "content": "Article URL: https://www.workatastartup.com/jobs/130698\nComments URL: https://news.ycombinator.com/item?id=50922351\nPoints: 0\n# Comments: 0",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 21:57:34 +0000",
+      "created_at": "Wed, 16 Dec 2026 17:00:27 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-550540",
+      "id": "rss-231702",
       "source": "rss",
-      "source_url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-      "title": "Statement on Blacklight Findings",
-      "content": "Article URL: https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/\nComments URL: https://news.ycombinator.com/item?id=50910904\nPoints: 77\n# Comments: 21",
+      "source_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "content": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark\nComments URL: https://news.ycombinator.com/item?id=50922254\nPoints: 82\n# Comments: 26",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 21:21:36 +0000",
+      "created_at": "Wed, 16 Dec 2026 16:53:55 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-259083",
+      "id": "rss-675109",
       "source": "rss",
-      "source_url": "https://news.ycombinator.com/item?id=50910683",
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "content": "Hacker News' speedy navigation is one of my favorite things about the site.In fact, for years HN has been my unofficial internet connectivity test.But for the past few days, there's been a noticeable lag during navigation.I'm not sure if it's my network, my user profile, or HN itself.I'm worried that, in this age of AI, we're abusing HN's very permissive allowance of tools and scrapers that grab info from the site.The last thing I want is the saying \"That's why we can't have nice things\" to appl",
+      "source_url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "content": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html\nComments URL: https://news.ycombinator.com/item?id=50921838\nPoints: 96\n# Comments: 95",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 21:02:43 +0000",
+      "created_at": "Wed, 16 Dec 2026 16:24:50 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-680673",
+      "id": "rss-762626",
       "source": "rss",
-      "source_url": "https://www.health100.com/phr_privacy_policy",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "content": "Article URL: https://www.health100.com/phr_privacy_policy\nComments URL: https://news.ycombinator.com/item?id=50910525\nPoints: 342\n# Comments: 100",
+      "source_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "title": "AI undermines decades of research on effective problem solving",
+      "content": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/\nComments URL: https://news.ycombinator.com/item?id=50921804\nPoints: 97\n# Comments: 43",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 20:48:44 +0000",
+      "created_at": "Wed, 16 Dec 2026 16:23:17 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-710240",
+      "id": "rss-136714",
       "source": "rss",
-      "source_url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-      "title": "Cornell-born detector that sees atoms now on the market",
-      "content": "Article URL: https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market\nComments URL: https://news.ycombinator.com/item?id=50910359\nPoints: 52\n# Comments: 13",
+      "source_url": "https://www.allstate.com/serviceupdate",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "content": "Article URL: https://www.allstate.com/serviceupdate\nComments URL: https://news.ycombinator.com/item?id=50921788\nPoints: 215\n# Comments: 146",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 20:34:56 +0000",
+      "created_at": "Wed, 16 Dec 2026 16:22:03 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-119741",
+      "id": "rss-392398",
       "source": "rss",
-      "source_url": "https://blog.comma.ai/openpilot1.0/",
-      "title": "OpenPilot 1.0",
-      "content": "Article URL: https://blog.comma.ai/openpilot1.0/\nComments URL: https://news.ycombinator.com/item?id=50909348\nPoints: 638\n# Comments: 244",
+      "source_url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "title": "Some final thoughts for the students in my grad programming languages class",
+      "content": "Article URL: https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/\nComments URL: https://news.ycombinator.com/item?id=50921576\nPoints: 8\n# Comments: 1",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 19:14:36 +0000",
+      "created_at": "Wed, 16 Dec 2026 16:05:36 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-841522",
+      "id": "rss-627750",
       "source": "rss",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "content": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\nComments URL: https://news.ycombinator.com/item?id=50908817\nPoints: 80\n# Comments: 80",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Gemini Titanium",
+      "content": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\nComments URL: https://news.ycombinator.com/item?id=50921547\nPoints: 405\n# Comments: 191",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 18:36:08 +0000",
+      "created_at": "Wed, 16 Dec 2026 16:03:28 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-962935",
+      "id": "rss-825709",
       "source": "rss",
-      "source_url": "https://news.ycombinator.com/item?id=50908326",
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "content": "I'm probably not alone in sitting through lots of demos of vibecoded internal toolsThings to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\"But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's toolsJust wondering has anyone else noticed this? I'm not exactly sure why that is the case.On my team alone we probably have 10 different little tools but everyone seems to only uses their own ",
+      "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "content": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/\nComments URL: https://news.ycombinator.com/item?id=50921426\nPoints: 324\n# Comments: 110",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 18:02:09 +0000",
+      "created_at": "Wed, 16 Dec 2026 15:54:59 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-49325",
+      "id": "rss-801312",
       "source": "rss",
-      "source_url": "https://github.com/rfgplk/fibmalloc",
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "content": "Article URL: https://github.com/rfgplk/fibmalloc\nComments URL: https://news.ycombinator.com/item?id=50907779\nPoints: 151\n# Comments: 44",
+      "source_url": "https://github.com/saadkamal/opensky",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "content": "Article URL: https://github.com/saadkamal/opensky\nComments URL: https://news.ycombinator.com/item?id=50920909\nPoints: 231\n# Comments: 70",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 17:26:23 +0000",
+      "created_at": "Wed, 16 Dec 2026 15:19:06 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-853223",
+      "id": "rss-736104",
       "source": "rss",
-      "source_url": "https://docs.fly.io/sprites/sprites-2/overview",
-      "title": "Sprites 2",
-      "content": "Article URL: https://docs.fly.io/sprites/sprites-2/overview\nComments URL: https://news.ycombinator.com/item?id=50906969\nPoints: 116\n# Comments: 78",
+      "source_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "content": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/\nComments URL: https://news.ycombinator.com/item?id=50920167\nPoints: 262\n# Comments: 101",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 16:32:53 +0000",
+      "created_at": "Wed, 16 Dec 2026 14:29:14 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-969429",
+      "id": "rss-452145",
       "source": "rss",
-      "source_url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "content": "Article URL: https://jo3-l.dev/posts/chonky-sdk/\nComments URL: https://news.ycombinator.com/item?id=50906767\nPoints: 175\n# Comments: 105",
+      "source_url": "https://arxiv.org/abs/2612.23815",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "content": "Article URL: https://arxiv.org/abs/2612.23815\nComments URL: https://news.ycombinator.com/item?id=50919789\nPoints: 161\n# Comments: 54",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 16:19:24 +0000",
+      "created_at": "Wed, 16 Dec 2026 14:01:47 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-408210",
+      "id": "rss-901328",
       "source": "rss",
-      "source_url": "https://github.com/lostfnm/hotd0g",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "content": "Article URL: https://github.com/lostfnm/hotd0g\nComments URL: https://news.ycombinator.com/item?id=50906571\nPoints: 1863\n# Comments: 955",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "content": "Article URL: https://openai.com/index/dynamic-weird-machine-programming/\nComments URL: https://news.ycombinator.com/item?id=50919046\nPoints: 79\n# Comments: 43",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 16:03:32 +0000",
+      "created_at": "Wed, 16 Dec 2026 13:05:07 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-279415",
+      "id": "rss-32643",
       "source": "rss",
-      "source_url": "https://github.com/tenderlove/zruby",
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "content": "Article URL: https://github.com/tenderlove/zruby\nComments URL: https://news.ycombinator.com/item?id=50906148\nPoints: 213\n# Comments: 40",
+      "source_url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "content": "Article URL: https://blog.ui.com/article/introducing-unifi-remote\nComments URL: https://news.ycombinator.com/item?id=50918356\nPoints: 219\n# Comments: 87",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 15:31:05 +0000",
+      "created_at": "Wed, 16 Dec 2026 12:02:30 +0000",
       "metadata": {}
     },
     {
-      "id": "rss-744026",
+      "id": "rss-630858",
       "source": "rss",
-      "source_url": "https://github.com/cleett/amda",
-      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "content": "Article URL: https://github.com/cleett/amda\nComments URL: https://news.ycombinator.com/item?id=50906026\nPoints: 111\n# Comments: 26",
+      "source_url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "content": "Article URL: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/\nComments URL: https://news.ycombinator.com/item?id=50917420\nPoints: 100\n# Comments: 25",
       "author": "",
-      "created_at": "Tue, 15 Dec 2026 15:21:50 +0000",
+      "created_at": "Wed, 16 Dec 2026 10:19:51 +0000",
       "metadata": {}
     }
   ]

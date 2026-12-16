@@ -1,27 +1,24 @@
 {
   "id": "rss-20261216-012",
   "source": "rss",
-  "source_url": "https://blog.comma.ai/openpilot1.0/",
-  "title": "OpenPilot 1.0",
-  "summary": "OpenPilot 1.0 是 comma.ai 发布的开源自动驾驶软件版本，旨在为支持的车辆提供自动化驾驶能力。文章介绍了该版本的发布，但当前提供的正文信息有限，主要上下文来自标题及 Hacker News 讨论数据。",
+  "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "summary": "路透社报道称，谷歌将支付10亿美元，并与美国联邦贸易委员会达成和解，允许学校选择退出其AI搜索模式。该协议旨在回应学校对未成年人使用生成式AI、隐私保护和教育环境影响的担忧，但现有内容仅包含标题及讨论链接，未提供和解条款的详细说明。",
   "tech_stack": [
-    "openpilot",
-    "Python",
-    "C++",
-    "Linux"
+    "Google AI Mode"
   ],
-  "problem_solved": "通过开源软件将车辆感知、规划和控制能力部署到受支持的汽车上，降低自动驾驶功能的开发与实验门槛。",
-  "why_valuable": "它为汽车开发者和研究者提供了一个可运行、可扩展且具有真实车辆应用场景的自动驾驶平台。",
+  "problem_solved": "通过允许学校关闭谷歌AI搜索模式，回应教育机构在应用生成式AI时面临的隐私、安全与监管问题。",
+  "why_valuable": "该和解可能成为美国监管AI产品进入学校环境的重要先例，并为其他科技平台如何平衡商业利益、未成年人保护和用户选择权提供参考。",
   "tags": [
-    "Autonomous Driving",
-    "Open Source",
-    "Robotics",
-    "Self-Driving",
-    "openpilot"
+    "AI",
+    "Google",
+    "Education",
+    "FTC",
+    "Privacy"
   ],
-  "score": 6,
+  "score": 5,
   "status": "published",
-  "created_at": "2026-12-16T03:37:35.073000+00:00",
-  "updated_at": "2026-12-16T03:38:27.591860+00:00",
+  "created_at": "2026-12-16T18:47:12.995211+00:00",
+  "updated_at": "2026-12-16T18:47:41.101158+00:00",
   "published_to": []
 }

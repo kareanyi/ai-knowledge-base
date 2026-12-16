@@ -1,26 +1,28 @@
 {
   "id": "rss-20261216-011",
   "source": "rss",
-  "source_url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-  "title": "Cornell-born detector that sees atoms now on the market",
-  "summary": "康奈尔大学研发的一项原子级探测器已经实现商业化并正式上市，使研究人员能够直接观测单个原子。该项目从实验室成果向可采购的科研工具转化，兼具基础研究与产业化价值。",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "title": "Gemini Titanium",
+  "summary": "Gemini Titanium 是 Google 面向网络安全领域推出的前沿 AI 模型，专注于协助防御复杂网络攻击并提升网络威胁响应能力。文章重点展示了该模型在网络防御场景中的应用价值，但当前输入未包含具体模型架构、评测指标或技术实现细节。",
   "tech_stack": [
-    "Atom Detection",
-    "Quantum Sensing",
-    "Photon Detection"
+    "Gemini Titanium",
+    "Large Language Models",
+    "Generative AI",
+    "Cybersecurity",
+    "Threat Detection"
   ],
-  "problem_solved": "为科学研究提供能够直接探测和观测单个原子的精密仪器，突破传统成像技术在原子尺度分辨率上的局限。",
-  "why_valuable": "原子级观测能力可以推动量子物理、材料科学和化学等领域的研究，并为相关实验机构提供更先进的商业化工具。",
+  "problem_solved": "它旨在利用高级 AI 能力识别、分析并应对复杂且持续演化的网络威胁，从而提升企业与安全团队的网络防御效率。",
+  "why_valuable": "将前沿生成式 AI 应用于网络防御，可帮助安全人员更快处理海量告警、理解攻击链并制定响应策略。",
   "tags": [
-    "Atom Detection",
-    "Quantum Sensing",
-    "Scientific Instrument",
-    "Commercialization",
-    "Photonics"
+    "AI",
+    "Cybersecurity",
+    "Threat Detection",
+    "Gemini",
+    "LLM"
   ],
   "score": 6,
   "status": "published",
-  "created_at": "2026-12-16T03:37:28.808297+00:00",
-  "updated_at": "2026-12-16T03:38:27.591794+00:00",
+  "created_at": "2026-12-16T18:47:08.311316+00:00",
+  "updated_at": "2026-12-16T18:47:41.100893+00:00",
   "published_to": []
 }
