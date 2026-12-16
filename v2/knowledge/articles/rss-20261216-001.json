@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261216-001",
+  "source": "rss",
+  "source_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+  "title": "Way faster lossless compression with LLMs",
+  "summary": "文章探讨如何利用大语言模型实现比传统方法更快的无损压缩方案。当前提供的信息仅包含标题、链接及社区讨论元数据，未包含具体模型、算法、基准测试或实现细节，因此其技术贡献尚无法充分判断。",
+  "tech_stack": [
+    "Large Language Models",
+    "Lossless Compression"
+  ],
+  "problem_solved": "旨在提升无损数据压缩的效率与速度，同时保持压缩后数据能够被完整还原。",
+  "why_valuable": "如果其速度和压缩率能优于现有方案，将有望降低大模型及数据处理系统中的存储与传输成本。",
+  "tags": [
+    "LLM",
+    "Compression",
+    "Lossless",
+    "Model-Based Coding"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-16T03:36:29.116655+00:00",
+  "updated_at": "2026-12-16T03:38:27.585326+00:00",
+  "published_to": []
+}

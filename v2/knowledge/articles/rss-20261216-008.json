@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261216-008",
+  "source": "rss",
+  "source_url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+  "title": "Statement on Blacklight Findings",
+  "summary": "这是一篇由华盛顿大学相关研究机构发布的声明，旨在回应“本周公布的 Blacklight 研究结果”。现有内容仅包含标题、文章与讨论链接，未提供研究发现、方法或具体结论的正文。",
+  "tech_stack": [
+    "Blacklight",
+    "Data Analysis"
+  ],
+  "problem_solved": "该声明旨在澄清或回应 Blacklight 工具相关研究发现可能引发的问题与公众关切。",
+  "why_valuable": "它为理解 Blacklight 的研究影响、技术意义及机构官方立场提供了参考入口。",
+  "tags": [
+    "Blacklight",
+    "Data Analysis",
+    "Digital Privacy",
+    "Institutional Statement"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-16T03:37:10.361769+00:00",
+  "updated_at": "2026-12-16T03:38:27.591558+00:00",
+  "published_to": []
+}

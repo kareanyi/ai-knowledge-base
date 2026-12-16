@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261216-005",
+  "source": "rss",
+  "source_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+  "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+  "summary": "该文章研究医院关闭是否会减少医疗服务质量，核心发现是：关闭低效率医院后，患者转向更适合、效率更高的医院，整体死亡率反而下降。文章强调医院市场的网络效应与患者重新分配机制，挑战了“医疗服务供给减少必然损害患者”的直觉。",
+  "tech_stack": [
+    "Econometrics",
+    "Causal Inference",
+    "Difference-in-Differences",
+    "Hospital Administrative Data",
+    "Geospatial Analysis"
+  ],
+  "problem_solved": "它解释了医院关闭如何通过患者跨医院转移影响死亡率和医疗资源利用效率。",
+  "why_valuable": "研究为医院重组、撤并决策及医疗服务资源配置提供了重要的实证依据，避免仅依据本地医疗供给减少来判断政策影响。",
+  "tags": [
+    "Healthcare",
+    "Economics",
+    "Hospital Closure",
+    "Patient Outcomes",
+    "Causal Inference"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-16T03:36:51.095057+00:00",
+  "updated_at": "2026-12-16T03:38:27.585924+00:00",
+  "published_to": []
+}

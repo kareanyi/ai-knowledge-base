@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261216-014",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50908326",
+  "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+  "summary": "文章探讨了一个团队内部 AI 辅助编程工具的采用现象：开发者制作了许多用于自动化重复工作流的小型工具，但成员通常只使用自己创建的工具，很少采用同事的工具。作者希望了解这种低跨团队复用率是否普遍存在，并分析其潜在原因。",
+  "tech_stack": [
+    "AI-assisted coding",
+    "Workflow automation"
+  ],
+  "problem_solved": "针对重复性内部工作流的自动化需求，同时反思团队中 AI 生成工具实际采用率和复用率偏低的问题。",
+  "why_valuable": "该讨论揭示了 AI 编程工具从“能够快速生成”走向“真正被团队采用”之间的落地缺口，可为工具共享、标准化和推广策略提供参考。",
+  "tags": [
+    "AI Coding",
+    "Developer Tools",
+    "Automation",
+    "Team Adoption",
+    "Internal Tools"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-16T03:37:45.762198+00:00",
+  "updated_at": "2026-12-16T03:38:27.591997+00:00",
+  "published_to": []
+}

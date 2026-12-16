@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261216-020",
+  "source": "rss",
+  "source_url": "https://github.com/cleett/amda",
+  "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+  "summary": "AMDA 是一个轻量级、纯 Rust 实现的兼容层，用于在无需安装 ROCm 的情况下运行 CUDA 二进制程序并利用 AMD GPU。其目标是在仅约 10 MB 的体积下提供 CUDA-to-AMD 执行桥接，降低跨平台 GPU 计算与现有 CUDA 工具链的迁移成本。",
+  "tech_stack": [
+    "Rust",
+    "CUDA",
+    "ROCm",
+    "HIP",
+    "AMD GPU"
+  ],
+  "problem_solved": "让现有 CUDA 二进制程序能够直接运行于 AMD GPU，减少对 ROCm 完整环境和专用迁移工具链的依赖。",
+  "why_valuable": "它为 CUDA 工作负载提供了轻量且低门槛的 AMD GPU 运行方案，有利于复用现有软件生态并降低异构计算迁移成本。",
+  "tags": [
+    "CUDA",
+    "ROCm",
+    "Rust",
+    "GPU",
+    "Compatibility"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-16T03:38:26.583052+00:00",
+  "updated_at": "2026-12-16T03:38:27.592379+00:00",
+  "published_to": []
+}

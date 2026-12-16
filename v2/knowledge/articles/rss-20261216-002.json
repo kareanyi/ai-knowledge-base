@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261216-002",
+  "source": "rss",
+  "source_url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+  "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+  "summary": "文章探讨科学家如何通过构建虚构的“假宇宙”环境，测试人工智能模型是否能够进行创造性思考，而不仅是复现已知规律。实验重点考察模型在陌生情境中的推理、原创方案生成和适应能力，并为评估 AI 的创造力提供新的实验思路。",
+  "tech_stack": [
+    "大语言模型",
+    "生成式人工智能",
+    "人工智能实验",
+    "科学模拟"
+  ],
+  "problem_solved": "该研究旨在解决如何客观评估 AI 模型在非现实或全新环境中进行创造性推理与解决新问题的能力。",
+  "why_valuable": "使用假宇宙可以隔离训练数据与现实知识的影响，从而更清晰地衡量 AI 是否具备超越既有模式的原创思维。",
+  "tags": [
+    "AI",
+    "Creativity",
+    "LLM",
+    "Scientific Discovery",
+    "Evaluation"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-16T03:36:34.011332+00:00",
+  "updated_at": "2026-12-16T03:38:27.585671+00:00",
+  "published_to": []
+}

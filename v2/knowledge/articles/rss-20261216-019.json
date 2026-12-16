@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261216-019",
+  "source": "rss",
+  "source_url": "https://github.com/tenderlove/zruby",
+  "title": "ZRuby: A Ruby Implementation in Zig",
+  "summary": "ZRuby 是一个使用 Zig 实现的 Ruby 项目，目标是在保留 Ruby 语言与生态兼容性的同时，利用 Zig 的性能、内存安全与可移植性优势构建 Ruby 实现。该项目适合关注替代运行时、语言实现、编译器和虚拟机技术的开发者研究。",
+  "tech_stack": [
+    "Zig",
+    "Ruby"
+  ],
+  "problem_solved": "它探索了如何利用 Zig 构建更高效、内存安全且可移植的 Ruby 实现，同时尽量维持 Ruby 现有语言和工具链的兼容性。",
+  "why_valuable": "该项目为 Ruby 运行时优化、Zig 实际应用以及语言实现技术的研究提供了可评估和实验性的代码基础。",
+  "tags": [
+    "Ruby",
+    "Zig",
+    "Interpreter",
+    "Programming Languages",
+    "Systems Programming"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-16T03:38:21.879146+00:00",
+  "updated_at": "2026-12-16T03:38:27.592298+00:00",
+  "published_to": []
+}

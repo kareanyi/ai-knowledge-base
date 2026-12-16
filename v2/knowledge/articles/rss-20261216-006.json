@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261216-006",
+  "source": "rss",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "title": "Gemini Decision 2",
+  "summary": "内容聚焦 Google Gemini 模型在决策能力上的最新进展，并引用 Artificial Analysis 的评测结果进行横向比较。由于提供的正文仅有标题和链接，具体模型版本、基准方法及性能结论无法从现有信息中完整确认。",
+  "tech_stack": [
+    "Gemini",
+    "Artificial Analysis",
+    "Large Language Models"
+  ],
+  "problem_solved": "评估 Gemini 模型在复杂决策任务中的推理表现与相对竞争力。",
+  "why_valuable": "决策能力是衡量先进模型实际应用价值的重要指标，评测结果可为模型选型和能力比较提供参考。",
+  "tags": [
+    "Gemini",
+    "Decision Making",
+    "LLM Evaluation",
+    "Benchmarking",
+    "Artificial Intelligence"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-16T03:36:57.150944+00:00",
+  "updated_at": "2026-12-16T03:38:27.591292+00:00",
+  "published_to": []
+}

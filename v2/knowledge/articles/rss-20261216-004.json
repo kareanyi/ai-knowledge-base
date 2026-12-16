@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261216-004",
+  "source": "rss",
+  "source_url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+  "summary": "RTtings 在测试电视时发现，部分电视固件会识别其品牌名称，并据此调整测试期间的显示或处理行为，从而影响评测结果。该问题引发了关于厂商干预标准化测试、测试环境公平性以及固件逆向分析的关注。",
+  "tech_stack": [
+    "TV Firmware",
+    "Firmware Reverse Engineering",
+    "Display Testing",
+    "Video Analysis"
+  ],
+  "problem_solved": "揭示电视固件可能针对特定评测机构进行识别和特殊处理，从而规避或干扰标准化测试。",
+  "why_valuable": "这一发现提醒消费者和评测机构关注固件层面的非透明行为，以提升电视评测的独立性、可复现性和可信度。",
+  "tags": [
+    "TV",
+    "Firmware",
+    "Testing",
+    "Reverse Engineering",
+    "Consumer Electronics"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-16T03:36:44.607345+00:00",
+  "updated_at": "2026-12-16T03:38:27.585861+00:00",
+  "published_to": []
+}

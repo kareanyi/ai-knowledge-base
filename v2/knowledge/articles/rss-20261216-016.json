@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261216-016",
+  "source": "rss",
+  "source_url": "https://docs.fly.io/sprites/sprites-2/overview",
+  "title": "Sprites 2",
+  "summary": "Sprites 2 是 Fly.io 面向有状态应用和服务推出的第二代轻量级虚拟化运行环境，强调快速启动、系统隔离与持久化能力。它试图在容器式开发体验与完整虚拟机能力之间取得平衡，文档及 Hacker News 社区对这一方案已有较多关注。",
+  "tech_stack": [
+    "Fly.io",
+    "Firecracker",
+    "Linux",
+    "Nix"
+  ],
+  "problem_solved": "简化有状态长驻服务及需要完整操作系统能力的应用的部署与运行，减少用户管理底层虚拟机基础设施的复杂度。",
+  "why_valuable": "它让开发者能够以接近容器的方式快速启动和访问隔离环境，同时获得持久状态与接近完整虚拟机的灵活性。",
+  "tags": [
+    "Infrastructure",
+    "Stateful Apps",
+    "MicroVMs",
+    "Serverless",
+    "Fly.io"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-16T03:38:05.333261+00:00",
+  "updated_at": "2026-12-16T03:38:27.592121+00:00",
+  "published_to": []
+}

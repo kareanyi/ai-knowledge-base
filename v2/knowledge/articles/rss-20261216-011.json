@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261216-011",
+  "source": "rss",
+  "source_url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+  "title": "Cornell-born detector that sees atoms now on the market",
+  "summary": "康奈尔大学研发的一项原子级探测器已经实现商业化并正式上市，使研究人员能够直接观测单个原子。该项目从实验室成果向可采购的科研工具转化，兼具基础研究与产业化价值。",
+  "tech_stack": [
+    "Atom Detection",
+    "Quantum Sensing",
+    "Photon Detection"
+  ],
+  "problem_solved": "为科学研究提供能够直接探测和观测单个原子的精密仪器，突破传统成像技术在原子尺度分辨率上的局限。",
+  "why_valuable": "原子级观测能力可以推动量子物理、材料科学和化学等领域的研究，并为相关实验机构提供更先进的商业化工具。",
+  "tags": [
+    "Atom Detection",
+    "Quantum Sensing",
+    "Scientific Instrument",
+    "Commercialization",
+    "Photonics"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-16T03:37:28.808297+00:00",
+  "updated_at": "2026-12-16T03:38:27.591794+00:00",
+  "published_to": []
+}

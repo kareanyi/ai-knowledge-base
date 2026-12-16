@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261216-015",
+  "source": "rss",
+  "source_url": "https://github.com/rfgplk/fibmalloc",
+  "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+  "summary": "Fibmalloc 是一个面向通用场景的高性能内存分配器项目，目标是提升内存分配与释放操作的执行效率。其核心目标是降低常见工作负载中的分配延迟，并改善多线程环境下的可扩展性。",
+  "tech_stack": [
+    "C++",
+    "CMake",
+    "Google Benchmark"
+  ],
+  "problem_solved": "解决通用内存分配器在高频分配、释放及多线程竞争场景下延迟较高和扩展性不足的问题。",
+  "why_valuable": "更高效的内存分配机制可以减少应用开销，并提升数据库、并发服务等对性能敏感系统的吞吐量。",
+  "tags": [
+    "Memory Allocator",
+    "Performance",
+    "Concurrency",
+    "Systems Programming"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-16T03:37:53.309105+00:00",
+  "updated_at": "2026-12-16T03:38:27.592060+00:00",
+  "published_to": []
+}

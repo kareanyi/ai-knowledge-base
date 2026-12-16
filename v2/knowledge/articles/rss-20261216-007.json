@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261216-007",
+  "source": "rss",
+  "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "title": "AI was cheap until we couldn't work without it",
+  "summary": "文章探讨 AI 从低成本工具逐渐转变为工作流程中不可或缺依赖后，企业可能面临的成本上升、锁定效应与决策风险。现有材料仅包含标题、来源链接及社区讨论数据，因此无法确认文章提出的具体案例或结论。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Automation",
+    "SaaS"
+  ],
+  "problem_solved": "帮助组织识别并评估在关键业务流程中过度依赖 AI 所带来的长期成本与运营风险。",
+  "why_valuable": "它促使管理者区分 AI 的初始低价与规模化使用、深度集成及形成依赖后产生的隐性代价。",
+  "tags": [
+    "AI",
+    "Automation",
+    "Business",
+    "Risk",
+    "Economics"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-16T03:37:04.441208+00:00",
+  "updated_at": "2026-12-16T03:38:27.591474+00:00",
+  "published_to": []
+}

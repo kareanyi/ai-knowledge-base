@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261216-018",
+  "source": "rss",
+  "source_url": "https://github.com/lostfnm/hotd0g",
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "summary": "该项目公开了一款针对 iOS 的零日漏洞利用代码，相关研究者在未获得 Apple 回应后选择公开发布研究结果。代码托管于 GitHub，并通过 Hacker News 社区获得了较高关注，体现了安全研究中厂商披露流程与及时响应的重要性。",
+  "tech_stack": [
+    "iOS",
+    "C/C++",
+    "Objective-C",
+    "Swift",
+    "Apple Security"
+  ],
+  "problem_solved": "它提供了一种用于验证或利用 iOS 安全缺陷的研究方案，旨在揭示 Apple 未能及时处理的零日漏洞风险。",
+  "why_valuable": "公开漏洞及利用细节能够帮助独立研究者复现问题、评估 iOS 风险，并推动厂商更快修复漏洞或改进安全披露流程。",
+  "tags": [
+    "iOS",
+    "Zero-Day",
+    "Exploit",
+    "Security Research",
+    "Vulnerability Disclosure"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-16T03:38:16.281765+00:00",
+  "updated_at": "2026-12-16T03:38:27.592240+00:00",
+  "published_to": []
+}

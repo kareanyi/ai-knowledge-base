@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261216-003",
+  "source": "rss",
+  "source_url": "https://openintelligence.foundation/protect-open-models/",
+  "title": "We call upon Congress to protect open source and open-weight A.I.",
+  "summary": "该内容是一份呼吁美国国会的公开倡议，要求立法保护开源与开放权重人工智能模型及相关生态。其核心目标是降低模型开放获取与创新研究面临的政策风险，并支持开放 AI 的持续发展。",
+  "tech_stack": [
+    "Open Source AI",
+    "Open-Weight Models"
+  ],
+  "problem_solved": "它试图应对开放权重 AI 可能受到的监管限制，并推动更有利于开源模型创新、透明度与公众访问的政策环境。",
+  "why_valuable": "保护开放模型能够促进独立研究、降低技术门槛，并帮助社会监督 AI 系统的发展与使用。",
+  "tags": [
+    "Open Source",
+    "Open Weights",
+    "AI Policy",
+    "AI Governance",
+    "Public Interest"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-16T03:36:39.810927+00:00",
+  "updated_at": "2026-12-16T03:38:27.585788+00:00",
+  "published_to": []
+}
