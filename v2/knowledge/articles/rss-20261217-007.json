@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261217-007",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50933107",
+  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "summary": "文章讨论了 AI 助手在处理有关华为 Atlas 300i/350 加速卡、Linux 驱动以及本地大模型部署的问题时，因“Frontier AI”安全分类而自动升级到 Opus 5。文章记录了用户原本希望了解双卡 192GB 显存配置、所需硬件、驱动方案和预期性能，但实际获得的回答似乎主要体现了模型路由机制，而非完整的技术研究。",
+  "tech_stack": [
+    "Huawei Atlas 300i",
+    "Huawei Atlas 350",
+    "Huawei Ascend",
+    "Linux",
+    "Local LLM"
+  ],
+  "problem_solved": "它揭示了 AI 平台针对前沿 AI、国产 AI 硬件和本地模型部署类问题自动触发高规格模型路由的安全机制。",
+  "why_valuable": "这一案例为企业级 AI 助手的安全分类、模型升级策略以及技术咨询场景中的回答质量控制提供了真实反馈。",
+  "tags": [
+    "AI Safety",
+    "Model Routing",
+    "Huawei Ascend",
+    "Local LLM",
+    "Enterprise AI"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-17T14:59:19.496104+00:00",
+  "updated_at": "2026-12-17T15:00:38.960190+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261217-012",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50927980",
+  "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+  "summary": "该 Hacker News 帖子转述加拿大民权协会（CCLA）的观点，指称加拿大国会刚通过的 Bill C-22 授权政府无需司法批准、秘密地要求任何数字服务（消息应用、智能家居设备、电脑、手机等）在产品中植入监控能力，并强制企业追踪个人位置、社交对象与使用习惯，最长留存数据 6 个月。该帖还提到企业正因此离开加拿大以规避合规与合规成本风险。",
+  "tech_stack": [
+    "Privacy Law",
+    "Surveillance Technology",
+    "Digital Rights",
+    "Data Retention",
+    "Policy"
+  ],
+  "problem_solved": "揭示并警示立法者在缺乏司法监督情况下赋予政府大规模数字监控与数据留存权限所带来的公民隐私与合规风险。",
+  "why_valuable": "它把抽象的立法条款具体化为「无授权、可秘密、强制数据留存」的可行监控能力，为开发者、创业公司与关注隐私的用户提供了评估法律风险和迁移决策的信号。",
+  "tags": [
+    "Privacy",
+    "Surveillance",
+    "Legislation",
+    "Digital Rights",
+    "Canada"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-17T14:59:50.403124+00:00",
+  "updated_at": "2026-12-17T15:00:38.960547+00:00",
+  "published_to": []
+}

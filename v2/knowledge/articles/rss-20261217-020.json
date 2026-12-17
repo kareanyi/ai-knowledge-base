@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261217-020",
+  "source": "rss",
+  "source_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+  "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+  "summary": "Redis 确认其开发系统发生安全事件，攻击者从 26 个客户数据库中获取了共计 8.4 MB 的备份数据。文章旨在披露事件范围，并可能说明受影响的数据、事件成因及后续响应措施。",
+  "tech_stack": [
+    "Redis",
+    "Database Backup",
+    "Security"
+  ],
+  "problem_solved": "通报 Redis 开发系统遭入侵导致客户数据库备份泄露的安全事件，并明确受影响的数据范围。",
+  "why_valuable": "该事件披露可帮助客户评估备份数据暴露风险、排查潜在入侵指标并加强凭据与访问控制。",
+  "tags": [
+    "Redis",
+    "Security Breach",
+    "Data Leakage",
+    "Database Backup",
+    "Incident Response"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-17T15:00:37.700646+00:00",
+  "updated_at": "2026-12-17T15:00:38.961032+00:00",
+  "published_to": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261217-001",
+  "source": "rss",
+  "source_url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+  "title": "Bill C-22's passage is a generational mistake",
+  "summary": "文章批评加拿大《在线新闻法案》（Bill C-22）的通过，认为该立法将造成长期且深远的不良影响。现有材料仅包含标题、链接及讨论热度，未提供论据或具体条款，但议题显然涉及数字平台与新闻出版生态的政策监管。",
+  "tech_stack": [
+    "Online News Act",
+    "Digital Platforms",
+    "News Publishing"
+  ],
+  "problem_solved": "文章试图回应数字平台监管可能对媒体收入、新闻生产及互联网生态造成的长期影响，并论证Bill C-22不应获得通过。",
+  "why_valuable": "该观点有助于公众和决策者审视新闻立法的长期后果，以及平台、出版商与用户之间利益平衡中的潜在风险。",
+  "tags": [
+    "MediaPolicy",
+    "OnlineNews",
+    "Regulation",
+    "DigitalPlatforms",
+    "Canada"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-17T14:58:49.896173+00:00",
+  "updated_at": "2026-12-17T15:00:38.954064+00:00",
+  "published_to": []
+}

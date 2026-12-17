@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261217-014",
+  "source": "rss",
+  "source_url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+  "title": "Windscribe Is Leaving Canada",
+  "summary": "Windscribe 宣布将退出加拿大市场，原因很可能与当地不断变化的 VPN 监管和执法环境有关。此次调整可能影响加拿大用户的服务可用性、订阅处理及服务器连接方式，相关讨论也引发了关于网络隐私与 VPN 运营风险的关注。",
+  "tech_stack": [
+    "VPN",
+    "Encryption",
+    "WireGuard",
+    "OpenVPN",
+    "IKEv2"
+  ],
+  "problem_solved": "通过安全加密隧道帮助用户保护网络隐私、访问受限制内容并减少公共网络中的连接风险。",
+  "why_valuable": "该事件揭示了 VPN 服务在本地监管压力下所面临的运营风险，可为用户选择服务商和加拿大用户制定备用方案提供参考。",
+  "tags": [
+    "VPN",
+    "Privacy",
+    "Regulation",
+    "Cybersecurity",
+    "Canada"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-17T15:00:02.972557+00:00",
+  "updated_at": "2026-12-17T15:00:38.960662+00:00",
+  "published_to": []
+}

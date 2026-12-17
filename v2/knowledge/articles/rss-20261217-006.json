@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261217-006",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50933620",
+  "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+  "summary": "该 Hacker News 讨论担忧在圣诞节假期网络安全人员配置不足的情况下，攻击者可能发动大规模、可扩展的网络攻击。发帖者预计节日期间可能出现严重安全事件，并质疑节日停工及休假安排能否支撑安全响应。",
+  "tech_stack": [],
+  "problem_solved": "提出节假日安全团队人员不足可能导致攻击响应能力下降、重大事件风险上升的问题。",
+  "why_valuable": "它提醒安全组织提前评估节日期间的人员覆盖、威胁监测和事件响应能力，以降低供应链攻击及勒索活动的潜在影响。",
+  "tags": [
+    "Cybersecurity",
+    "Cyber Attacks",
+    "Incident Response",
+    "Holiday Risk"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-17T14:59:13.606139+00:00",
+  "updated_at": "2026-12-17T15:00:38.960125+00:00",
+  "published_to": []
+}

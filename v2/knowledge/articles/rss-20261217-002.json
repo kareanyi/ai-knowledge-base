@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261217-002",
+  "source": "rss",
+  "source_url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+  "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+  "summary": "该安全公告披露了 PHP 在使用传统字符集进行 shell 字符串转义时可能出现的绕过漏洞，攻击者可能借此构造恶意命令并造成命令注入。公告对应 CVE-2026-128988，修复应重点关注受影响 PHP 版本及命令转义逻辑的升级。",
+  "tech_stack": [
+    "PHP",
+    "Shell",
+    "Character Encoding",
+    "Shell Escaping"
+  ],
+  "problem_solved": "识别并修复 PHP shell 转义机制在处理传统字符集时无法正确阻止恶意命令注入的问题。",
+  "why_valuable": "该漏洞可能被利用在 Web 应用执行系统命令的路径中，从而导致远程代码执行、服务器权限失陷及敏感数据泄露。",
+  "tags": [
+    "Security",
+    "PHP",
+    "Command Injection",
+    "CVE",
+    "Vulnerability"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-17T14:58:54.381718+00:00",
+  "updated_at": "2026-12-17T15:00:38.954395+00:00",
+  "published_to": []
+}

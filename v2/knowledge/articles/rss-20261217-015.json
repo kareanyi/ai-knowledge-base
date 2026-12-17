@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261217-015",
+  "source": "rss",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
+  "summary": "Google 介绍了 Gemini Live 1 与 Gemini Live Duplex 1，重点聚焦 Gemini 模型的实时语音交互能力。Gemini Live Duplex 1 旨在支持更自然的双向、低延迟对话体验，并可通过相关开发者与研究资源进一步了解其实现和应用。",
+  "tech_stack": [
+    "Gemini",
+    "Google AI",
+    "Multimodal AI",
+    "Voice Interaction",
+    "Duplex AI"
+  ],
+  "problem_solved": "解决传统语音助手在实时对话中存在响应延迟高、交互不连贯以及难以自然打断交流等问题。",
+  "why_valuable": "更低延迟、更流畅的双向语音交互可显著提升智能助手、客户服务和实时 AI 应用的自然度与实用性。",
+  "tags": [
+    "Gemini",
+    "Voice AI",
+    "Multimodal",
+    "Duplex",
+    "Real-Time AI"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-17T15:00:08.196082+00:00",
+  "updated_at": "2026-12-17T15:00:38.960752+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261217-005",
+  "source": "rss",
+  "source_url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+  "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+  "summary": "《纽约时报》报道，TikTok 因被欧洲监管机构认定采用具有成瘾性的产品设计，在欧洲面临创纪录的约 20 亿美元罚款。事件突出短视频平台、算法推荐与未成年人保护之间的监管冲突，并可能影响 TikTok 在欧洲的产品设计、商业模式及合规成本。",
+  "tech_stack": [
+    "TikTok",
+    "算法推荐系统",
+    "欧盟数字服务法",
+    "未成年人保护技术",
+    "数据隐私合规"
+  ],
+  "problem_solved": "通过高额罚款和严格监管，约束科技平台利用成瘾性设计持续吸引用户，尤其是保护儿童和青少年免受有害内容影响。",
+  "why_valuable": "该处罚是欧洲强化大型科技平台问责的重要标志，将推动行业重新衡量增长机制与用户福祉、隐私及监管合规之间的平衡。",
+  "tags": [
+    "TikTok",
+    "Regulation",
+    "Addictive Design",
+    "Child Safety",
+    "Europe"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-17T14:59:09.210668+00:00",
+  "updated_at": "2026-12-17T15:00:38.960038+00:00",
+  "published_to": []
+}

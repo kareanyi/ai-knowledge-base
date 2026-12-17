@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261217-009",
+  "source": "rss",
+  "source_url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+  "title": "A woman buried in France 23k years ago carried Siberian DNA",
+  "summary": "一项古 DNA 研究揭示，法国一处距今约 2.3 万年的女性墓葬携带具有西伯利亚特征的 DNA，为冰河时代远距离人口流动和跨区域社会联系提供了证据。研究结合古遗传学与考古学分析，暗示远古人群可能通过贸易、迁徙或社会网络在西伯利亚与西欧之间进行接触。",
+  "tech_stack": [
+    "Ancient DNA analysis",
+    "Paleogenomics",
+    "Population genomics",
+    "Archaeology",
+    "Human migration modeling"
+  ],
+  "problem_solved": "该研究试图解释冰河时代西伯利亚基因特征为何会出现在约 2.3 万年前的法国个体中，以及史前人类跨欧亚交流的路径与机制。",
+  "why_valuable": "它通过直接证据改进了学界对冰河时代人类迁徙、贸易网络和远距离社会联系的认识。",
+  "tags": [
+    "Paleogenomics",
+    "Ancient DNA",
+    "Human Migration",
+    "Ice Age",
+    "Archaeology"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-17T14:59:30.692707+00:00",
+  "updated_at": "2026-12-17T15:00:38.960323+00:00",
+  "published_to": []
+}

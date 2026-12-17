@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261217-011",
+  "source": "rss",
+  "source_url": "https://seclists.org/oss-sec/2026/q4/1214",
+  "title": "Linux privilege escalation on every kernel from v4.20",
+  "summary": "DirtyWrap 是一个针对 Linux 内核 v4.20 及之后版本实现本地权限提升的漏洞利用项目，目标是覆盖范围广泛的现代 Linux 发行版。该内容重点展示了内核漏洞的发现、触发与利用方式，可用于安全研究、补丁评估和防御验证。",
+  "tech_stack": [
+    "Linux Kernel",
+    "C",
+    "Kernel Exploit",
+    "Privilege Escalation"
+  ],
+  "problem_solved": "利用 Linux 内核自 v4.20 起存在的安全缺陷，使普通本地用户获得更高权限。",
+  "why_valuable": "广泛的受影响版本和通用利用思路使其对内核安全审计、漏洞修复验证及权限隔离评估具有重要参考价值。",
+  "tags": [
+    "Linux",
+    "Security",
+    "Privilege Escalation",
+    "Exploit",
+    "Kernel"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-17T14:59:41.981893+00:00",
+  "updated_at": "2026-12-17T15:00:38.960487+00:00",
+  "published_to": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261217-017",
+  "source": "rss",
+  "source_url": "https://www.php.net/archive/2026.php",
+  "title": "Upcoming Critical PHP Security Release",
+  "summary": "该内容来自 PHP 官方发布归档，预告即将发布的关键安全版本，重点关注对已知漏洞的修复。现有摘要未提供具体版本号、漏洞编号或升级说明，但讨论热度表明开发者需要及时评估兼容性并完成升级。",
+  "tech_stack": [
+    "PHP"
+  ],
+  "problem_solved": "通过发布关键安全更新修复 PHP 中可能被攻击者利用的漏洞，降低网站和服务器面临的安全风险。",
+  "why_valuable": "及时应用关键安全补丁可以阻止漏洞被利用，并帮助开发者和运维人员降低系统入侵与数据泄露风险。",
+  "tags": [
+    "PHP",
+    "Security",
+    "Patch",
+    "Vulnerability",
+    "Release"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-17T15:00:22.848575+00:00",
+  "updated_at": "2026-12-17T15:00:38.960861+00:00",
+  "published_to": []
+}

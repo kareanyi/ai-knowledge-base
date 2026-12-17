@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261217-016",
+  "source": "rss",
+  "source_url": "https://www.ownyourphone.org/",
+  "title": "Own Your Phone",
+  "summary": "Own Your Phone 是一项围绕智能手机所有权与用户自主权展开的倡议，强调用户应更好地掌控设备、号码、数据及其数字身份，而非完全依赖封闭平台和运营商。文章获得了 Hacker News 社区的广泛关注，反映出数字隐私、平台可携带性和反锁定等问题具有较高讨论热度。",
+  "tech_stack": [
+    "Smartphone",
+    "Web"
+  ],
+  "problem_solved": "减少用户对封闭手机平台、运营商及相关数字生态的依赖，提升设备与个人数字身份的控制权。",
+  "why_valuable": "它推动更具隐私保护、可移植和用户主导权的移动设备生态，降低厂商与运营商锁定带来的风险。",
+  "tags": [
+    "Mobile",
+    "Digital Ownership",
+    "Privacy",
+    "Open Technology",
+    "Device Independence"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-17T15:00:18.592667+00:00",
+  "updated_at": "2026-12-17T15:00:38.960810+00:00",
+  "published_to": []
+}

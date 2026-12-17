@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261217-003",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50936068",
+  "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+  "summary": "该内容汇总了 PHP 8.6.1、8.5.14、8.4.29、8.3.38 和 8.2.37 的发行说明、变更日志及相关 GitHub Issues，并重点提示这些版本包含关键 CVE 安全修复。PHP 官方通过发布补丁版本，帮助各支持分支修复漏洞并提升 Web 应用运行时的安全性。",
+  "tech_stack": [
+    "PHP",
+    "GitHub",
+    "CVE",
+    "Security Patches"
+  ],
+  "problem_solved": "为多个仍受支持的 PHP 版本提供安全漏洞修复，降低已知关键 CVE 被利用的风险。",
+  "why_valuable": "集中提供各 PHP 分支的修复入口和变更记录，便于开发者快速评估漏洞影响并及时升级。",
+  "tags": [
+    "PHP",
+    "Security",
+    "CVE",
+    "Release",
+    "Patch"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-17T14:58:58.806638+00:00",
+  "updated_at": "2026-12-17T15:00:38.954513+00:00",
+  "published_to": []
+}
