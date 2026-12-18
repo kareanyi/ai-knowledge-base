@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261218-013",
+  "source": "rss",
+  "source_url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+  "title": "My first hardware project in Shenzhen",
+  "summary": "文章记录了作者在深圳完成的首个硬件项目，重点可能涉及原型制作、工程实践及供应链协作过程。当前提供的内容仅包含标题、网址和社区讨论数据，未展示项目细节，因此无法准确判断其具体实现方式。",
+  "tech_stack": [
+    "Hardware Prototyping",
+    "Product Design",
+    "Shenzhen Manufacturing"
+  ],
+  "problem_solved": "通过个人硬件项目实践，探索从概念设计到实体原型制作及深圳硬件制造流程的落地过程。",
+  "why_valuable": "它为独立开发者首次进入硬件领域提供了实战经验，并可能揭示原型开发、成本控制与供应链协作中的关键注意事项。",
+  "tags": [
+    "Hardware",
+    "Prototyping",
+    "Shenzhen",
+    "Manufacturing",
+    "Engineering"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-18T14:51:09.814720+00:00",
+  "updated_at": "2026-12-18T14:51:47.647898+00:00",
+  "published_to": []
+}

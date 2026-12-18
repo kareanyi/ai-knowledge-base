@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261218-011",
+  "source": "rss",
+  "source_url": "https://meet.hn",
+  "title": "The Hacker News community in your city",
+  "summary": "Meet.hn 是一个帮助用户寻找并加入所在城市 Hacker News 社区线下交流的线上平台。相关 Hacker News 讨论获得 598 分和 218 条评论，显示该项目在开发者社区中具有较高关注度与参与度。",
+  "tech_stack": [],
+  "problem_solved": "解决 Hacker News 用户难以发现并连接本地线下技术社区的问题。",
+  "why_valuable": "它将线上技术社区与本地线下社交连接起来，方便开发者建立同城关系、分享经验并参与活动。",
+  "tags": [
+    "Hacker News",
+    "Community",
+    "Networking",
+    "Local Meetups",
+    "Developer Tools"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-18T14:50:59.153681+00:00",
+  "updated_at": "2026-12-18T14:51:47.647744+00:00",
+  "published_to": []
+}

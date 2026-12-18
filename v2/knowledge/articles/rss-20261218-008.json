@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261218-008",
+  "source": "rss",
+  "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "summary": "文章探讨了当前 AI 基准测试在衡量真实模型能力时可能存在的误导性，强调榜单成绩、数据污染、任务设计缺陷及统计波动等问题。随着社区高度关注标准分数，开发者需要区分基准结果与模型在真实场景中的实际表现，并建立更可靠、透明且与目标能力一致的评价方法。",
+  "tech_stack": [
+    "LLM Evaluation",
+    "AI Benchmarks",
+    "Data Contamination",
+    "Statistical Analysis"
+  ],
+  "problem_solved": "解释为何现有 AI 基准测试和排行榜不能可靠代表模型在真实任务中的能力，并指出更合理评估方向。",
+  "why_valuable": "它能帮助研究者和工程师避免盲目依赖单一榜单分数，从而做出更可信的模型选择、能力评估与研发决策。",
+  "tags": [
+    "AI",
+    "LLM Evaluation",
+    "Benchmarks",
+    "Data Contamination",
+    "Model Reliability"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-18T14:50:25.095745+00:00",
+  "updated_at": "2026-12-18T14:51:47.647460+00:00",
+  "published_to": []
+}

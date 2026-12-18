@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261218-001",
+  "source": "rss",
+  "source_url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+  "title": "Using Apple's foundation models in Wolfram Language sessions",
+  "summary": "文章介绍如何在 Wolfram Language 会话中调用和使用 Apple 的基础模型，将苹果设备端的大语言模型能力集成到符号计算与函数式编程环境中。现有输入仅包含标题、链接及社区讨论元数据，未提供具体实现步骤或代码示例。",
+  "tech_stack": [
+    "Wolfram Language",
+    "Apple Foundation Models",
+    "Apple Intelligence",
+    "Swift"
+  ],
+  "problem_solved": "它探索了从 Wolfram Language 会话直接访问 Apple 基础模型的方法，使开发者能够在符号计算工作流中调用设备端生成式 AI 能力。",
+  "why_valuable": "这种集成有望把自然语言处理与 Wolfram 的计算、知识图谱和自动化工作流结合起来，减少模型与应用之间的切换成本。",
+  "tags": [
+    "AI",
+    "Foundation Models",
+    "Wolfram",
+    "Apple",
+    "On-Device AI"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-18T14:49:34.433627+00:00",
+  "updated_at": "2026-12-18T14:51:47.641120+00:00",
+  "published_to": []
+}

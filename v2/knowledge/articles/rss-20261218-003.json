@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261218-003",
+  "source": "rss",
+  "source_url": "https://carette.xyz/posts/money_vs_justice/",
+  "title": "The irony behind Anna's Archive shutdown",
+  "summary": "文章围绕 Anna's Archive 的关闭事件，分析这一免费影子图书馆在版权执法、运营压力与资金依赖之间所面临的矛盾。其核心关注点是：追求知识开放与司法公正的公益项目，最终仍可能受制于现实中的法律、商业与基础设施体系。",
+  "tech_stack": [
+    "Anna's Archive",
+    "Shadow Library",
+    "Open Metadata",
+    "Search Engine",
+    "Web Crawling"
+  ],
+  "problem_solved": "Anna's Archive 为无法付费或受地区限制的用户提供书籍与学术资料的免费检索和访问入口。",
+  "why_valuable": "该事件揭示了知识共享项目与版权制度、支付体系及平台基础设施之间的结构性矛盾，对数字版权、公共利益和可持续运营的讨论具有重要参考价值。",
+  "tags": [
+    "Digital Rights",
+    "Shadow Library",
+    "Open Knowledge",
+    "Copyright",
+    "Internet Censorship"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-18T14:49:50.389729+00:00",
+  "updated_at": "2026-12-18T14:51:47.641579+00:00",
+  "published_to": []
+}

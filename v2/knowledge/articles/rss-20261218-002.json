@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261218-002",
+  "source": "rss",
+  "source_url": "https://murugappan.com/long-live-annas-archive/",
+  "title": "Long Live Anna's Archive",
+  "summary": "文章讨论并支持 Anna's Archive 这一数字知识保存项目，强调其对学术资料获取与长期保存的重要价值。文章还引用了 Hacker News 社区讨论，表明该项目及其版权、数据完整性和可持续运营问题受到广泛关注。",
+  "tech_stack": [],
+  "problem_solved": "Anna's Archive 旨在帮助人们发现和获取可能因付费墙或链接失效而难以访问的学术书籍、论文及其他出版物。",
+  "why_valuable": "它通过保存和汇集难以访问的知识资源，降低了研究障碍，并提升了数字文献的可用性与保存能力。",
+  "tags": [
+    "Anna's Archive",
+    "Digital Libraries",
+    "Knowledge Preservation",
+    "Open Access",
+    "Shadow Library"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-18T14:49:41.735336+00:00",
+  "updated_at": "2026-12-18T14:51:47.641460+00:00",
+  "published_to": []
+}

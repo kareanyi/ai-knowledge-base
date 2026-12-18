@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261218-012",
+  "source": "rss",
+  "source_url": "https://www.gr.inc/releases/relic",
+  "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+  "summary": "Relic-Y2K 是一款知识截止日期设定为 1999 年 12 月 31 日的新模型，旨在模拟仅掌握千禧年前知识的 AI 系统。该项目由 General Research 发布，并提供了产品页面及社区讨论入口。",
+  "tech_stack": [
+    "Machine Learning",
+    "Large Language Model",
+    "AI Model Training"
+  ],
+  "problem_solved": "通过限制训练语料中的知识时间范围，研究模型的知识截止日期、时代认知偏差以及记忆与推理能力之间的关系。",
+  "why_valuable": "它提供了一种可控方式来评估知识时效性对大语言模型回答准确性、行为模式和推理表现的影响。",
+  "tags": [
+    "LLM",
+    "Knowledge Cutoff",
+    "AI",
+    "Model Evaluation",
+    "Research"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-18T14:51:05.229674+00:00",
+  "updated_at": "2026-12-18T14:51:47.647826+00:00",
+  "published_to": []
+}

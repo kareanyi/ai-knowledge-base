@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261218-007",
+  "source": "rss",
+  "source_url": "https://www.fredrin.com",
+  "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+  "summary": "Fredrin.com 定位为“多玩家软件工厂”，旨在让多个参与者或自动化代理协同进行软件开发。现有的标题、链接和社区讨论元数据未披露其具体架构、核心功能或实现细节，因此只能对其协作式软件开发方向进行概括。",
+  "tech_stack": [],
+  "problem_solved": "它尝试解决传统软件开发流程中任务分工、信息同步和多人协作效率不足的问题。",
+  "why_valuable": "如果平台能够有效组织多个开发参与者或软件代理并行工作，就可能显著提升软件构建效率并缩短交付周期。",
+  "tags": [
+    "Software Factory",
+    "Collaboration",
+    "Multiplayer",
+    "Software Development"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-18T14:50:20.217675+00:00",
+  "updated_at": "2026-12-18T14:51:47.647319+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261218-017",
+  "source": "rss",
+  "source_url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "title": "Keycloak authentication bypass/account takeover vulnerability",
+  "summary": "该内容涉及 Keycloak 中的身份认证绕过与账户接管漏洞（CVE-2026-127227），可能允许攻击者绕过正常身份验证流程并接管用户账户。文章引用 NVD、欧盟安全公告及 Hacker News 讨论，但现有内容未包含漏洞版本、触发条件或修复细节。",
+  "tech_stack": [
+    "Keycloak",
+    "Java",
+    "OAuth 2.0",
+    "OpenID Connect"
+  ],
+  "problem_solved": "揭示 Keycloak 身份验证机制中的安全缺陷，帮助安全团队识别、修复和评估潜在的账户接管风险。",
+  "why_valuable": "Keycloak 被广泛用于单点登录和访问管理，认证绕过漏洞可能影响大量依赖其进行身份验证的用户与业务系统。",
+  "tags": [
+    "Keycloak",
+    "Authentication Bypass",
+    "Account Takeover",
+    "CVE",
+    "Identity Security"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-18T14:51:33.815744+00:00",
+  "updated_at": "2026-12-18T14:51:47.648214+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261218-014",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/2612.26424",
+  "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+  "summary": "该论文研究如何在机器码层面形式化验证 Signal 消息应用的安全属性，以增强对其协议实现和底层代码正确性的可信度。现有输入仅包含标题、论文链接及社区讨论信息，未提供具体验证方法、工具链或实验结果。",
+  "tech_stack": [
+    "Signal",
+    "Formal Verification",
+    "Machine-Code Analysis",
+    "Cryptography"
+  ],
+  "problem_solved": "通过形式化方法检查 Signal 的机器码级实现，降低安全协议在编译和底层实现过程中出现漏洞的风险。",
+  "why_valuable": "机器码级验证能够覆盖源代码审查和形式化协议模型之间的实现差距，为高安全通信软件提供更强的正确性保证。",
+  "tags": [
+    "Formal Verification",
+    "Security",
+    "Signal",
+    "Machine Code",
+    "Cryptography"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-18T14:51:15.576149+00:00",
+  "updated_at": "2026-12-18T14:51:47.647978+00:00",
+  "published_to": []
+}
