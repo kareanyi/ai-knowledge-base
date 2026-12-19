@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261219-016",
+  "source": "rss",
+  "source_url": "https://project-elyx.github.io/ATor/",
+  "title": "Anna's Archive Torrent Swarm Triage",
+  "summary": "ATor（Anna's Archive Torrent Swarm Triage）是一个针对 Anna's Archive 大型种子（torrent）下载场景的辅助工具，用于对种子 Swarm（正在做种的节点）进行筛选与分诊，帮助用户识别真正有效的做种者、剔除虚假/低效 peer，从而提升下载完整性与速度。项目以静态网页形式托管在 GitHub Pages 上，并在 Hacker News 社区获得了千余点关注与数百条讨论。",
+  "tech_stack": [
+    "Python",
+    "BitTorrent Protocol",
+    "JavaScript",
+    "HTML/CSS",
+    "GitHub Pages"
+  ],
+  "problem_solved": "解决 Anna's Archive 种子文件中 peer 质量参差不齐、虚假做种和下载卡顿的问题，通过对 Swarm 中的节点进行 triage 找出最可靠的下载来源。",
+  "why_valuable": "公开的影子图书馆资源体积极大且长期缺乏做种，其种子 Swarm 中充斥虚假 peer 与劣化节点，一套自动化的分诊与筛选工具能显著降低用户寻找可用镜像的时间与失败率。",
+  "tags": [
+    "BitTorrent",
+    "P2P",
+    "Swarm",
+    "Anna's Archive",
+    "Triage"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-19T13:58:56.323183+00:00",
+  "updated_at": "2026-12-19T13:59:22.806305+00:00",
+  "published_to": []
+}

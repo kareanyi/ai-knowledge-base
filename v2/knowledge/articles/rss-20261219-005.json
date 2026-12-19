@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261219-005",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50960937",
+  "title": "Ask HN: How can one help improve open models?",
+  "summary": "该 Hacker News 讨论源于 Anthropic 限制预训练研究后，提问者希望了解个人或社区可以采取哪些行动来推动开放模型的发展。讨论重点聚焦于如何促进开放模型的改进，并围绕研究限制、开放生态与社区贡献展开。",
+  "tech_stack": [
+    "Open Models",
+    "Pretraining",
+    "Machine Learning",
+    "Large Language Models"
+  ],
+  "problem_solved": "探讨在闭源企业限制预训练研究的背景下，社区如何推动开放模型的技术进步与持续发展。",
+  "why_valuable": "开放模型的进步能够促进技术透明度、降低研究门槛，并维护人工智能领域的创新与多样性。",
+  "tags": [
+    "Open Source",
+    "AI",
+    "LLM",
+    "Pretraining",
+    "Research"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-19T13:57:49.384536+00:00",
+  "updated_at": "2026-12-19T13:59:22.804800+00:00",
+  "published_to": []
+}

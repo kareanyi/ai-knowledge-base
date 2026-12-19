@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261219-006",
+  "source": "rss",
+  "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "title": "Expanding our safeguards on AI research",
+  "summary": "Anthropic 宣布扩大针对 AI 研究的保障措施，重点关注高能力模型开发与部署过程中的安全评估、访问控制和风险管理。原文正文未提供，因此无法确认具体新增机制及其适用范围。",
+  "tech_stack": [
+    "Claude",
+    "AI Safety",
+    "Model Evaluation",
+    "Access Control"
+  ],
+  "problem_solved": "降低高风险 AI 研究与模型能力扩张过程中出现滥用、失控或安全承诺无法落实的风险。",
+  "why_valuable": "通过制度化评估和技术防护，可提高先进 AI 研发的透明度、安全性与可控性。",
+  "tags": [
+    "AI Safety",
+    "AI Governance",
+    "Model Evaluation",
+    "Risk Management",
+    "Anthropic"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-19T13:57:55.690670+00:00",
+  "updated_at": "2026-12-19T13:59:22.804976+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261219-019",
+  "source": "rss",
+  "source_url": "https://github.com/anthropics/rattle",
+  "title": "Anthropic's Rattle Language",
+  "summary": "Anthropic's Rattle Language 是一个由 Anthropic 开源的编程语言项目，目标是提供一种用于构建大语言模型应用与智能体工作流的新表达方式。该项目在 Hacker News 获得 711 分和 402 条评论，表明其语言设计、LLM 编程范式及智能体开发生态受到较高关注。",
+  "tech_stack": [
+    "Rattle",
+    "Python",
+    "LLM",
+    "GitHub"
+  ],
+  "problem_solved": "Rattle 旨在简化大语言模型应用和智能体逻辑的编写，使开发者能够以编程语言的方式表达提示、工具调用及多步骤工作流。",
+  "why_valuable": "它为构建可维护、可组合且更可靠的 LLM 应用提供了一条面向工程化的路径，并可能推动智能体开发从临时提示词编排转向正式编程模型。",
+  "tags": [
+    "AI",
+    "Agent",
+    "Programming Language",
+    "LLM",
+    "Anthropic"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-19T13:59:15.796681+00:00",
+  "updated_at": "2026-12-19T13:59:22.806587+00:00",
+  "published_to": []
+}

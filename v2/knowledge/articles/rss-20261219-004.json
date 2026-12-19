@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261219-004",
+  "source": "rss",
+  "source_url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+  "title": "Gitlab.com now supports post-quantum SSH keys",
+  "summary": "GitLab.com 宣布支持后量子 SSH 密钥，以提升远程访问在量子计算威胁下的安全性。该功能将后量子密钥交换能力引入托管 Git 与代码协作场景，帮助用户逐步采用面向后量子时代的安全连接方式。",
+  "tech_stack": [
+    "GitLab.com",
+    "SSH",
+    "OpenSSH",
+    "Post-Quantum Cryptography"
+  ],
+  "problem_solved": "降低传统 SSH 密钥交换在未来量子计算攻击下被破解的风险，保护代码仓库和远程运维连接的安全。",
+  "why_valuable": "让开发者在无需完全替换现有 SSH 基础设施的情况下提前获得后量子安全能力，对长期保密的代码和组织通信尤其重要。",
+  "tags": [
+    "SSH",
+    "Post-Quantum",
+    "Security",
+    "GitLab",
+    "Cryptography"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-19T13:57:45.000510+00:00",
+  "updated_at": "2026-12-19T13:59:22.804480+00:00",
+  "published_to": []
+}

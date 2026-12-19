@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261219-012",
+  "source": "rss",
+  "source_url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+  "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+  "summary": "文章称 Redis 已确认其 GitHub 账户遭到入侵，攻击者利用被劫持的账户获取或滥用软件包签名密钥，从而对 Redis 的发布供应链构成风险。该事件凸显了开发者账户、签名凭据和软件包发布流程需要采用更强的防护与轮换机制。",
+  "tech_stack": [
+    "Redis",
+    "GitHub",
+    "Code Signing",
+    "Supply Chain Security"
+  ],
+  "problem_solved": "针对被劫持的 GitHub 账户可能滥用包签名密钥、污染软件供应链的问题，分析事件影响并强调相关安全防护的重要性。",
+  "why_valuable": "该事件揭示了即使代码托管平台和构建流程本身可信，账户及签名密钥失陷仍可能让攻击者伪装发布恶意软件包。",
+  "tags": [
+    "Redis",
+    "GitHub",
+    "Supply Chain",
+    "Signing Key",
+    "Security"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-19T13:58:27.531830+00:00",
+  "updated_at": "2026-12-19T13:59:22.805804+00:00",
+  "published_to": []
+}

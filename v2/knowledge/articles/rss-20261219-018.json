@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261219-018",
+  "source": "rss",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "title": "Gemini Helium",
+  "summary": "Google 在 Gemini 模型公告中介绍了 Gemini Helium，表明其持续扩展 Gemini 模型系列的能力与研究边界。现有内容仅包含标题、链接和社区讨论数据，未提供模型架构、基准测试或具体技术细节。",
+  "tech_stack": [
+    "Google Gemini",
+    "Artificial Intelligence"
+  ],
+  "problem_solved": "旨在通过新一代 Gemini 模型提升 Google AI 系统的智能与任务处理能力，但具体解决的问题尚缺乏正文说明。",
+  "why_valuable": "该发布可能推动通用大模型在推理、可靠性和实际应用方面进一步演进，并为开发者提供新的模型选择。",
+  "tags": [
+    "Gemini",
+    "LLM",
+    "Google AI",
+    "Model Release",
+    "AI Research"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-19T13:59:09.537653+00:00",
+  "updated_at": "2026-12-19T13:59:22.806500+00:00",
+  "published_to": []
+}

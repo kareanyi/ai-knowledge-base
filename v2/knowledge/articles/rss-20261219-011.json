@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261219-011",
+  "source": "rss",
+  "source_url": "https://dev.meta.ai/models/muse-glimmer",
+  "title": "Muse Glimmer 1.5",
+  "summary": "Muse Glimmer 1.5 是 Meta 发布的一款 30B 参数生成式 AI 模型，相关信息托管于 Hugging Face 模型页面。该项目在 Hacker News 获得了较高关注度和大量讨论，表明其在开源模型社区具有较大影响力。",
+  "tech_stack": [
+    "Muse Glimmer 1.5",
+    "PyTorch",
+    "Hugging Face",
+    "Transformer"
+  ],
+  "problem_solved": "提供一个具有较强语言理解与生成能力的大规模通用 AI 模型，以支持文本生成及相关应用开发。",
+  "why_valuable": "开放 30B 参数级模型资源，为研究者和开发者提供了可用于构建与评估大模型应用的先进基础模型。",
+  "tags": [
+    "AI",
+    "LLM",
+    "Open Source",
+    "Meta",
+    "Generative AI"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-19T13:58:22.455326+00:00",
+  "updated_at": "2026-12-19T13:59:22.805709+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261219-013",
+  "source": "rss",
+  "source_url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+  "title": "New versions of CockroachDB are going to be closed source",
+  "summary": "Cockroach Labs 宣布 CockroachDB 的部分新版本将不再公开源代码，以加强对核心实现和商业竞争力的保护。现有的开源版本仍可继续使用，但未来功能、修复与维护透明度可能因开源和闭源版本并存而出现差异。",
+  "tech_stack": [
+    "CockroachDB",
+    "Go",
+    "PostgreSQL",
+    "Distributed Systems"
+  ],
+  "problem_solved": "通过将关键的新版本转为闭源，防止竞争对手直接利用最新实现来开发替代产品。",
+  "why_valuable": "源码保护有助于 Cockroach Labs 维持商业差异化和长期研发投入，但也降低了社区审查、贡献及版本演进的透明度。",
+  "tags": [
+    "CockroachDB",
+    "Open Source",
+    "Closed Source",
+    "Database",
+    "Licensing"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-19T13:58:31.680027+00:00",
+  "updated_at": "2026-12-19T13:59:22.805925+00:00",
+  "published_to": []
+}

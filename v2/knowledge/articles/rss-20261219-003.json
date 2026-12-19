@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261219-003",
+  "source": "rss",
+  "source_url": "https://opendingo.com/research/2026-11-popular-websites",
+  "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+  "summary": "该研究考察热门网站上的“拒绝全部”隐私选项在用户实际点击并确认后，是否仍会继续进行追踪。研究指出，即使选择了拒绝所有非必要 Cookie，部分站点仍可能因点击行为、状态管理或实现缺陷而继续收集并传播用户数据。",
+  "tech_stack": [
+    "Browser Cookies",
+    "Web APIs",
+    "Tracking Scripts",
+    "Client-side Storage",
+    "Network Requests"
+  ],
+  "problem_solved": "揭示部分网站的“拒绝全部”选项并未真正终止追踪，从而帮助用户识别无效隐私控制并更准确地管理在线数据收集。",
+  "why_valuable": "它直接检验了主流隐私承诺的实际执行效果，为用户选择更可靠的隐私工具，也为监管机构评估网站合规性提供依据。",
+  "tags": [
+    "Privacy",
+    "Web Tracking",
+    "Cookies",
+    "Consent",
+    "Browser Security"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-19T13:57:39.252742+00:00",
+  "updated_at": "2026-12-19T13:59:22.797999+00:00",
+  "published_to": []
+}

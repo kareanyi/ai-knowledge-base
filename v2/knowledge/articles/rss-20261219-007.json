@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261219-007",
+  "source": "rss",
+  "source_url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+  "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+  "summary": "文章探讨了通过 Aurora 在搭载 M5 Max 的 MacBook 上运行《赛博朋克 2077》的性能表现，标题显示游戏可达到约 70 FPS。其重点是评估这一 Linux 游戏方案在 Apple Silicon 高端硬件上的实际可用性与性能潜力。",
+  "tech_stack": [
+    "Aurora",
+    "Linux",
+    "Apple Silicon",
+    "Metal",
+    "Cyberpunk 2077"
+  ],
+  "problem_solved": "让用户在配备 Apple Silicon 的 MacBook 上通过兼容与图形优化方案流畅运行原本主要面向 Windows 和 Linux 的《赛博朋克 2077》。",
+  "why_valuable": "它验证了高端 Mac 硬件在游戏兼容层和图形优化支持下运行大型 3A 游戏的能力，为 macOS 与 Linux 游戏生态提供了有价值的实践参考。",
+  "tags": [
+    "Linux Gaming",
+    "MacBook",
+    "Apple Silicon",
+    "Game Performance",
+    "Cyberpunk 2077"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-19T13:58:01.783497+00:00",
+  "updated_at": "2026-12-19T13:59:22.805127+00:00",
+  "published_to": []
+}

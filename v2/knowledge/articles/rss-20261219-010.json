@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261219-010",
+  "source": "rss",
+  "source_url": "https://portwatch-vi.xyz/",
+  "title": "GTA VI Now Playable at 30 FPS on Linux",
+  "summary": "该内容介绍《GTA VI》在 Linux 系统上已可运行，并在特定兼容或移植方案下达到约 30 FPS。其重点是突破该游戏对 Windows 的平台限制，为 Linux 玩家提供新的运行选择，但正文未提供具体实现细节与硬件要求。",
+  "tech_stack": [
+    "Linux",
+    "GTA VI",
+    "Wine/Proton",
+    "GPU 加速"
+  ],
+  "problem_solved": "解决《GTA VI》无法原生运行在 Linux、Linux 玩家缺乏可用游戏版本的问题。",
+  "why_valuable": "它扩展了大型 3A 游戏在 Linux 上的可玩性，并可能进一步推动跨平台兼容工具与开源社区的发展。",
+  "tags": [
+    "Linux Gaming",
+    "Game Porting",
+    "GTA VI",
+    "Compatibility Layer",
+    "Performance"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-19T13:58:17.807562+00:00",
+  "updated_at": "2026-12-19T13:59:22.805571+00:00",
+  "published_to": []
+}

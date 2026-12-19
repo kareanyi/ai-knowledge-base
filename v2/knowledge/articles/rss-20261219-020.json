@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261219-020",
+  "source": "rss",
+  "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "title": "GPT‑Live‑1.2 with full-duplex video",
+  "summary": "OpenAI 发布了 GPT‑Live‑1.2，重点是引入全双工视频能力，使模型能够在实时交互中同时处理音频与视频输入并即时响应。现有内容仅包含官方文章链接及 Hacker News 讨论数据，未提供更具体的技术细节或性能指标。",
+  "tech_stack": [
+    "GPT‑Live‑1.2",
+    "Full-duplex video",
+    "Real-time AI",
+    "Multimodal interaction"
+  ],
+  "problem_solved": "提升多模态 AI 在实时视频对话中的双向交互能力，减少等待、打断与响应延迟带来的体验问题。",
+  "why_valuable": "全双工视频交互可以让 AI 更自然地参与需要持续观察和即时反馈的场景，为实时助手、陪伴及视频理解应用提供基础能力。",
+  "tags": [
+    "GPT",
+    "Multimodal AI",
+    "Video",
+    "Real-time",
+    "Full-duplex"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-19T13:59:21.766406+00:00",
+  "updated_at": "2026-12-19T13:59:22.806724+00:00",
+  "published_to": []
+}

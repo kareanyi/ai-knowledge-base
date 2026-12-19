@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261219-002",
+  "source": "rss",
+  "source_url": "https://mlnews.fyi/",
+  "title": "Show HN: ML News – Hacker News for machine learning related content",
+  "summary": "ML News 是一个面向机器学习领域的每日聚合新闻网站，自动发现并整理相关论文、观点文章、教程、YouTube 视频和播客。平台还提供评测排行榜与历史趋势，帮助用户理解各类模型评测实际考察的能力与案例。",
+  "tech_stack": [
+    "AI Agents",
+    "Machine Learning",
+    "LLM",
+    "NLP",
+    "Web Dashboard"
+  ],
+  "problem_solved": "解决机器学习学习者需要手动筛选大量论文、教程、评测和多媒体内容的问题，并提供更直观的能力评测对比。",
+  "why_valuable": "它通过自动化内容发现和结构化评测数据，降低了追踪机器学习前沿动态与理解模型能力的成本。",
+  "tags": [
+    "Machine Learning",
+    "AI News",
+    "Content Discovery",
+    "Model Evaluation",
+    "Learning Resources"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-19T13:57:34.612130+00:00",
+  "updated_at": "2026-12-19T13:59:22.797849+00:00",
+  "published_to": []
+}

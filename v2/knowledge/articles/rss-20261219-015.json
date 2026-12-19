@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261219-015",
+  "source": "rss",
+  "source_url": "https://github.com/V3sr/chonk.cpp",
+  "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+  "summary": "chonk.cpp 是一个面向单张 RTX 3090 的高性能大语言模型推理项目，声称运行 95B 参数的 Mistral 5 Nano 时可达到 107.9 tok/s。该项目重点展示超大模型在消费级 GPU 上的低延迟量化推理能力，代码与相关讨论可通过 GitHub 和 Hacker News 获取。",
+  "tech_stack": [
+    "C++",
+    "CUDA",
+    "GGUF",
+    "llama.cpp",
+    "Quantization"
+  ],
+  "problem_solved": "通过模型量化与高效推理优化，使 95B 参数级模型能够在显存有限的单张 RTX 3090 上实现可用的生成速度。",
+  "why_valuable": "它降低了运行超大模型进行本地低延迟推理的硬件门槛，并为消费级 GPU 上的模型压缩和推理优化提供了实践方案。",
+  "tags": [
+    "LLM",
+    "Inference",
+    "Quantization",
+    "CUDA",
+    "Local AI"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-19T13:58:45.945006+00:00",
+  "updated_at": "2026-12-19T13:59:22.806202+00:00",
+  "published_to": []
+}
