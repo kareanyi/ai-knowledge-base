@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261220-013",
+  "source": "rss",
+  "source_url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+  "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+  "summary": "文章介绍了一位 90 岁的发明家 Mateo Flórez，他利用 X 光片、手术刀等工具创作绘画作品，并通过相关视频在网络上走红。内容聚焦这位艺术创作者的独特方法及其引发关注的创新故事。",
+  "tech_stack": [
+    "X-ray Imaging",
+    "Scalpel",
+    "Painting"
+  ],
+  "problem_solved": "通过将医学影像与精密切割工具结合，开辟了一种新颖且富有表现力的绘画创作方式。",
+  "why_valuable": "该案例展示了跨领域材料与工具的创造性结合，为数字时代的实验艺术和视觉表达提供了启发。",
+  "tags": [
+    "Art",
+    "Innovation",
+    "X-ray",
+    "Painting",
+    "Viral"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-20T14:13:48.105131+00:00",
+  "updated_at": "2026-12-20T14:14:30.484702+00:00",
+  "published_to": []
+}

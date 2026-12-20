@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261220-008",
+  "source": "rss",
+  "source_url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+  "title": "Can Archives Remain Open in the Age of AI?",
+  "summary": "文章以公开研讨会为形式，探讨人工智能时代档案资源如何继续保持开放、可访问，以及自动化处理可能带来的保存、版权和公共价值问题。现有材料仅包含标题、链接及少量社区互动数据，未提供文章正文或具体技术方案。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Digital Archives"
+  ],
+  "problem_solved": "探讨 AI 对档案开放性、长期保存和公共知识获取的影响，为制定负责任的档案管理与访问策略提供讨论基础。",
+  "why_valuable": "随着 AI 批量处理和分析数字档案成为常态，及时厘清开放访问、治理规范与保存责任有助于避免知识资源被不当限制或商业化垄断。",
+  "tags": [
+    "AI",
+    "Archives",
+    "Open Access",
+    "Digital Preservation",
+    "Public Seminar"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-20T14:12:40.215725+00:00",
+  "updated_at": "2026-12-20T14:14:30.484080+00:00",
+  "published_to": []
+}

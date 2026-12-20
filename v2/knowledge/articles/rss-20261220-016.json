@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261220-016",
+  "source": "rss",
+  "source_url": "https://github.com/the-shop/mitnc",
+  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "summary": "MITNC-1.0 是一种基于 MIT License 的增强型许可证，旨在保留宽松开源授权的同时，限制 Claude 等 AI 系统对项目内容的抓取、访问或训练使用。该项目通过 GitHub 发布标准化许可证文本，方便开发者为代码和内容设置 AI 使用边界。",
+  "tech_stack": [
+    "GitHub",
+    "Markdown",
+    "MITNC-1.0 License"
+  ],
+  "problem_solved": "解决 MIT 等传统开源许可证无法明确限制 AI 爬虫、模型训练和自动化内容采集的问题。",
+  "why_valuable": "它为开源项目提供了一种简单、可移植且兼顾自由使用与 AI 权益保护的授权机制。",
+  "tags": [
+    "License",
+    "Open Source",
+    "AI",
+    "Claude",
+    "Copyright"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-20T14:14:12.937900+00:00",
+  "updated_at": "2026-12-20T14:14:30.484974+00:00",
+  "published_to": []
+}

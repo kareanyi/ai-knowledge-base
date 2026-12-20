@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261220-003",
+  "source": "rss",
+  "source_url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+  "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+  "summary": "文章讨论 Cloudflare 如何识别并封锁试图规避浏览器指纹识别的用户，展示了反自动化与隐私保护工具之间的对抗。文章还链接了相关 Hacker News 讨论，评论者围绕指纹识别、验证码拦截、网络隐私及网站访问控制展开争论。",
+  "tech_stack": [
+    "Cloudflare",
+    "Browser Fingerprinting",
+    "JavaScript",
+    "Bot Detection",
+    "CAPTCHA"
+  ],
+  "problem_solved": "通过识别异常或被隐私工具修改的浏览器指纹，阻止自动化滥用、批量账号操作和绕过反爬机制的行为。",
+  "why_valuable": "揭示了网站安全防护与用户隐私保护之间的冲突，有助于理解现代反机器人技术的识别机制及其对匿名浏览的影响。",
+  "tags": [
+    "Cloudflare",
+    "Fingerprinting",
+    "Privacy",
+    "Anti-Bot",
+    "Browser Security"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-20T14:12:17.168355+00:00",
+  "updated_at": "2026-12-20T14:14:30.476984+00:00",
+  "published_to": []
+}

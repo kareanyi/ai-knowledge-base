@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261220-019",
+  "source": "rss",
+  "source_url": "https://twitter.com/mark_k/status/2134189805395120497",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "summary": "该内容是一篇围绕“Anthropic 正成为科学自由威胁”的讨论，引用了 Mark Zuckerberg 与 Yann LeCun 的相关 Twitter 言论，并在 Hacker News 社区引发大量评论。文章聚焦大型 AI 公司的商业、政策与价值观可能对开放研究环境产生的影响。",
+  "tech_stack": [
+    "Anthropic",
+    "Large Language Models",
+    "Twitter",
+    "Hacker News"
+  ],
+  "problem_solved": "它试图唤起对 AI 平台权力扩张、企业政策可能限制科学研究与知识开放性的关注。",
+  "why_valuable": "该讨论促使技术社区审视 AI 公司在模型访问、研究规范和科学自由方面的治理责任与影响力。",
+  "tags": [
+    "AI",
+    "Anthropic",
+    "Scientific Freedom",
+    "AI Governance",
+    "Open Science"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-20T14:14:29.654583+00:00",
+  "updated_at": "2026-12-20T14:14:30.485233+00:00",
+  "published_to": []
+}

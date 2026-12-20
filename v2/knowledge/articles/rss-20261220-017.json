@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261220-017",
+  "source": "rss",
+  "source_url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+  "title": "1Password to stop using Linux devices after fake job interview led to breach",
+  "summary": "1Password 因遭遇虚假求职面试引发的安全入侵，将停止在公司环境中使用 Linux 设备。文章聚焦此次入侵事件及其对跨平台密码管理器、终端安全和企业设备管理策略的影响。",
+  "tech_stack": [
+    "Linux",
+    "1Password",
+    "Password Management",
+    "Endpoint Security"
+  ],
+  "problem_solved": "应对恶意招聘者通过虚假面试诱导员工安装恶意软件并泄露凭证所带来的供应链与企业终端安全风险。",
+  "why_valuable": "该事件揭示了看似可信的招聘流程如何成为攻击入口，并促使企业在操作系统选择、密码管理和员工安全培训方面采取更严格的防护措施。",
+  "tags": [
+    "Security",
+    "Linux",
+    "Credential Theft",
+    "Social Engineering",
+    "Incident Response"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-20T14:14:18.012883+00:00",
+  "updated_at": "2026-12-20T14:14:30.485061+00:00",
+  "published_to": []
+}

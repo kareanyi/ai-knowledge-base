@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261220-009",
+  "source": "rss",
+  "source_url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+  "title": "AMD's Venice SoC: Navigating the Data Canals",
+  "summary": "文章探讨 AMD Venice SoC 的芯片架构与数据流动方式，重点分析其计算模块、I/O 和缓存等组件之间的互联设计。随着服务器处理器 increasingly 采用 chiplet 架构，高效的数据传输与延迟控制已成为决定整体性能的关键因素。",
+  "tech_stack": [
+    "AMD Venice",
+    "Zen 6",
+    "Chiplets",
+    "3D V-Cache",
+    "Infinity Fabric"
+  ],
+  "problem_solved": "解析 AMD Venice SoC 中不同 chiplet、缓存与 I/O 模块之间传输数据的方式，并评估其对性能和能效的影响。",
+  "why_valuable": "深入理解 Venice 的数据通路有助于判断 AMD 新一代服务器平台在计算吞吐、互连能力和实际应用中的竞争力。",
+  "tags": [
+    "AMD",
+    "SoC",
+    "Chiplet",
+    "Data Interconnect",
+    "Server CPU"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-20T14:13:07.298819+00:00",
+  "updated_at": "2026-12-20T14:14:30.484215+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261220-004",
+  "source": "rss",
+  "source_url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+  "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+  "summary": "美国一项调查发现，牛奶和牛肉中检测到永久性化学物质，并涉及污水污泥处理不当的问题。报道指出，相关部门可能淡化这些污染物对食品安全和人体健康的潜在风险。",
+  "tech_stack": [
+    "Investigative Journalism",
+    "Environmental Testing",
+    "Food Safety",
+    "Public Health"
+  ],
+  "problem_solved": "揭示食品供应链中的永久性化学物质污染及监管机构风险处置可能存在的不足。",
+  "why_valuable": "该调查提高了公众对食品安全、环境污染和监管透明度的关注，并可能推动更严格的检测与监管措施。",
+  "tags": [
+    "PFAS",
+    "Food Safety",
+    "Environment",
+    "Public Health",
+    "Investigation"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-20T14:12:21.029006+00:00",
+  "updated_at": "2026-12-20T14:14:30.483490+00:00",
+  "published_to": []
+}

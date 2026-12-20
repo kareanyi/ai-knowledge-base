@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261220-014",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50968353",
+  "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+  "summary": "文章称，OpenAI 的 Opus 5.5 会拒绝处理与生物学相关的代码，给从事血液细胞计算分析和深度学习模型训练的科研团队带来障碍。发帖者表示，该模型此前表现良好，但近期出现了针对“生物学邻近”任务的系统性拒答现象。",
+  "tech_stack": [
+    "Python",
+    "Deep Learning",
+    "OpenAI Opus 5.5",
+    "Claude for Science",
+    "OpenCode"
+  ],
+  "problem_solved": "该内容讨论了面向生物医学研究的 AI 编程助手因安全限制而拒绝执行合法科研代码，导致科研人员工作流受阻的问题。",
+  "why_valuable": "它揭示了通用 AI 在专业科研场景中的领域适配与策略拒答问题，提醒开发者关注模型可用性、误报防护和面向研究机构的产品支持。",
+  "tags": [
+    "AI",
+    "Code Generation",
+    "Biomedical Research",
+    "Model Refusal",
+    "Deep Learning"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-20T14:13:55.132693+00:00",
+  "updated_at": "2026-12-20T14:14:30.484792+00:00",
+  "published_to": []
+}

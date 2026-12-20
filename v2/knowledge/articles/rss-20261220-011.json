@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261220-011",
+  "source": "rss",
+  "source_url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+  "summary": "该项目研究有理数域上椭圆曲线的 Birch–Swinnerton-Dyer（BSD）秩猜想，即尝试将椭圆曲线的 Mordell–Weil 秩与其 L 函数在中心点处导数及前导系数联系起来。研究材料通过 GitHub 公开，可能包含基于 Lean 与 Mathlib 的形式化证明及配套论证。",
+  "tech_stack": [
+    "Lean 4",
+    "Mathlib",
+    "Git",
+    "LaTeX"
+  ],
+  "problem_solved": "它试图证明或形式化 BSD 秩猜想在有理数域椭圆曲线情形下关于曲线秩、L 函数中心点阶数及前导系数的等价关系。",
+  "why_valuable": "BSD 猜想是数论中的核心未决问题，其秩部分若得到严格证明，将为椭圆曲线算术与 L 函数理论之间建立基础性的统一框架。",
+  "tags": [
+    "BSD Conjecture",
+    "Elliptic Curves",
+    "Number Theory",
+    "Lean",
+    "Formalization"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-20T14:13:32.080376+00:00",
+  "updated_at": "2026-12-20T14:14:30.484492+00:00",
+  "published_to": []
+}

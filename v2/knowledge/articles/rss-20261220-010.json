@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261220-010",
+  "source": "rss",
+  "source_url": "https://github.com/gianklug/esp-dect",
+  "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+  "summary": "ESP-DECT 是一个基于低成本 ESP32-S3 开发板实现的 DECT 基站项目，核心特点是不依赖专用 DECT 芯片。项目通过软件方式实现 DECT 基站相关功能，探索了利用通用嵌入式硬件承载数字无绳电话协议的可能性。",
+  "tech_stack": [
+    "ESP32-S3",
+    "ESP-IDF",
+    "C/C++",
+    "DECT",
+    "Embedded Systems"
+  ],
+  "problem_solved": "它解决了 DECT 基站通常需要专用 DECT 芯片、成本较高且硬件扩展受限的问题，利用通用 ESP32-S3 硬件实现 DECT 基站功能。",
+  "why_valuable": "该方案有望显著降低 DECT 基站的开发门槛和物料成本，并为低成本、灵活定制的数字无绳电话系统提供技术验证。",
+  "tags": [
+    "DECT",
+    "ESP32",
+    "Embedded",
+    "Wireless",
+    "Open Source"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-20T14:13:13.659564+00:00",
+  "updated_at": "2026-12-20T14:14:30.484348+00:00",
+  "published_to": []
+}

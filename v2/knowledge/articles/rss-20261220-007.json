@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261220-007",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=50975131",
+  "title": "Show HN: A web browser for going down rabbit holes",
+  "summary": "Canvas Browser 是一款单人开发者打造的实验性网页浏览器，将传统标签页浏览替换为无限画布体验。用户可通过 Option+点击在来源页面旁打开链接，并自由移动、缩放或整体查看浏览路径，从而更直观地呈现探索信息时产生的“兔子洞”。",
+  "tech_stack": [
+    "Web",
+    "Canvas-based UI",
+    "Browser Interface"
+  ],
+  "problem_solved": "解决传统浏览器标签页难以组织、并直观呈现多页面探索关系和上下文的问题。",
+  "why_valuable": "它为研究、资料收集和并行网页浏览提供了空间化且视觉直观的交互方式，有助于保留探索过程中的上下文关系。",
+  "tags": [
+    "Web Browser",
+    "Infinite Canvas",
+    "UX Design",
+    "Productivity",
+    "Browsing"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-20T14:12:35.126012+00:00",
+  "updated_at": "2026-12-20T14:14:30.483939+00:00",
+  "published_to": []
+}

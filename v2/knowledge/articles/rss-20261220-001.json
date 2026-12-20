@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261220-001",
+  "source": "rss",
+  "source_url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+  "title": "A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened",
+  "summary": "文章审视遗传学公司 Colossal Biosciences 宣称“复活”已灭绝 dire wolves（ dire wolf）的真实性，重点区分其科学突破、媒体表述与实际成果。现有材料仅包含标题、链接和社区讨论信息，未提供文章正文或技术细节，因此无法确认具体实验过程及结论。",
+  "tech_stack": [
+    "Genomics",
+    "Synthetic Biology",
+    "Gene Editing",
+    "Cloning",
+    "De-extinction"
+  ],
+  "problem_solved": "该内容试图澄清灭绝 dire wolves 的所谓“复活”在科学证据、商业宣传和伦理层面的真实含义。",
+  "why_valuable": "对基因编辑和去灭绝项目的独立审查有助于公众区分突破性科研、概念验证与夸大宣传，并理解相关生物伦理风险。",
+  "tags": [
+    "Genetics",
+    "De-extinction",
+    "Gene Editing",
+    "Science Journalism",
+    "Biosecurity"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-20T14:12:04.903459+00:00",
+  "updated_at": "2026-12-20T14:14:30.476481+00:00",
+  "published_to": []
+}
