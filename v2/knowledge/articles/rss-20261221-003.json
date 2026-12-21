@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261221-003",
+  "source": "rss",
+  "source_url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+  "title": "The Anti-Singularity",
+  "summary": "《The Anti-Singularity》讨论了人工智能发展的所谓“奇点”叙事，并对技术加速、智能爆炸及未来预期的核心前提提出反方观点。文章结合关于智能本质与现实技术瓶颈的分析，探讨快速发展的 AI 是否真的会引发颠覆性的递归自我改进。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Neuroscience",
+    "Complexity Science"
+  ],
+  "problem_solved": "反驳将 AI 进步简单外推为必然出现智能奇点的观点，并帮助读者区分技术发展速度与系统性智能爆炸之间的差异。",
+  "why_valuable": "它促使决策者和开发者从基础能力、现实约束与复杂度等维度审视 AI 预测，避免仅凭指数增长叙事形成不切实际的预期。",
+  "tags": [
+    "AI",
+    "Singularity",
+    "AGI",
+    "Complexity",
+    "Future"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-21T17:43:59.352958+00:00",
+  "updated_at": "2026-12-21T17:45:25.380163+00:00",
+  "published_to": []
+}

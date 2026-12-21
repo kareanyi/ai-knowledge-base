@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261221-018",
+  "source": "rss",
+  "source_url": "https://words.filippo.io/yubikey-agent-pqc/",
+  "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+  "summary": "文章介绍了 yubikey-agent 对后量子 SSH 密钥支持的新进展，旨在让用户使用 YubiKey 安全存储并调用具备抗量子破解能力的 SSH 私钥。内容聚焦于将硬件密钥管理与下一代密码算法结合，以提升远程访问身份认证的长期安全性。",
+  "tech_stack": [
+    "Go",
+    "YubiKey",
+    "SSH",
+    "Post-Quantum Cryptography",
+    "FIDO2/PIV"
+  ],
+  "problem_solved": "它解决了传统 SSH 私钥面临量子计算威胁、同时需要兼顾安全存储与便捷身份认证的问题。",
+  "why_valuable": "通过在 YubiKey 中使用后量子 SSH 密钥，该方案可为迁移到抗量子密码体系提供更安全且易于部署的实践路径。",
+  "tags": [
+    "Security",
+    "SSH",
+    "Post-Quantum",
+    "YubiKey",
+    "Authentication"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-21T17:45:20.675524+00:00",
+  "updated_at": "2026-12-21T17:45:25.388725+00:00",
+  "published_to": []
+}

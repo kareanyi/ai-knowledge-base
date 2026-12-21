@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261221-017",
+  "source": "rss",
+  "source_url": "https://freethefirmware.org/",
+  "title": "Free the Firmware",
+  "summary": "Free the Firmware 是一个关注固件自由与开放性的项目或倡议，旨在推动设备固件更透明、可审计和可控制。现有内容主要提供项目网站及 Hacker News 讨论链接，但未包含足够的技术细节。",
+  "tech_stack": [],
+  "problem_solved": "通过推动固件开放、源码可用和可审计，降低用户对设备底层行为的盲目依赖，并增强安全验证与用户控制能力。",
+  "why_valuable": "开放且可验证的固件有助于发现漏洞、防止恶意或不可控行为，并为设备的长期维护与自主控制提供基础。",
+  "tags": [
+    "Firmware",
+    "Open Source",
+    "Security",
+    "Hardware",
+    "Transparency"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-21T17:45:15.253583+00:00",
+  "updated_at": "2026-12-21T17:45:25.388595+00:00",
+  "published_to": []
+}

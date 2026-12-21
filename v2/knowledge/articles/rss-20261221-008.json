@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261221-008",
+  "source": "rss",
+  "source_url": "https://openai.com/index/next-generation-game-development/",
+  "title": "The next generation of game development",
+  "summary": "文章探讨生成式 AI 如何推动下一代游戏开发，重点可能涉及游戏内容创作、角色行为、交互体验以及开发流程自动化。文章旨在说明 AI 不仅能辅助制作素材，还可能成为运行时游戏系统与 NPC 的核心能力。",
+  "tech_stack": [
+    "OpenAI API",
+    "Generative AI",
+    "Game Engines"
+  ],
+  "problem_solved": "利用 AI 降低游戏内容与系统开发成本，并提升角色交互和玩家体验的动态性。",
+  "why_valuable": "它展示了 AI 在游戏研发与运行时体验中的应用潜力，有助于开发者理解下一代游戏工作流的变化。",
+  "tags": [
+    "Game Development",
+    "Generative AI",
+    "NPC",
+    "OpenAI",
+    "Player Experience"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-21T17:44:26.079975+00:00",
+  "updated_at": "2026-12-21T17:45:25.387288+00:00",
+  "published_to": []
+}

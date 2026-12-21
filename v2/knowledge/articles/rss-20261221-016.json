@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261221-016",
+  "source": "rss",
+  "source_url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+  "title": "Not a great way for paying back what you learned from others",
+  "summary": "这是一条推文链接及对应的 Hacker News 讨论（Arthur Mensch 转发），主题围绕「如何回报/偿还从他人那里学到的东西」，即对开源贡献、思想来源与引用致谢方式的讨论。原始推文与文章正文未在给定内容中提供，仅有标题、链接与 HN 社区互动数据（1145 分、454 条评论），因此分析主要基于标题语义与社区热度推断。",
+  "tech_stack": [
+    "Twitter",
+    "Hacker News",
+    "News Aggregator"
+  ],
+  "problem_solved": "探讨在技术社区中学习他人成果后应如何致谢与回馈，避免知识传播中的署名与归属不清问题。",
+  "why_valuable": "引发关于开源精神、学术引用与社区互惠机制的深度辩论，对关注技术社区规范的从业者有参考价值。",
+  "tags": [
+    "Open Source",
+    "Attribution",
+    "Tech Community",
+    "Discussion",
+    "Social Media"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-21T17:45:09.415663+00:00",
+  "updated_at": "2026-12-21T17:45:25.388462+00:00",
+  "published_to": []
+}

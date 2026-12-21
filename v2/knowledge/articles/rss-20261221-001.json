@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261221-001",
+  "source": "rss",
+  "source_url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+  "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+  "summary": "该研究通过数千个开放式文化问题测试主流 AI 模型，发现模型在回答涉及国家与文化偏好的问题时倾向于选择日本。研究成果揭示了大型语言模型可能存在的文化偏差，并引发关于模型地域偏置与评测方法的讨论。",
+  "tech_stack": [
+    "Large Language Models",
+    "Natural Language Processing",
+    "AI Evaluation",
+    "Cultural Bias Analysis"
+  ],
+  "problem_solved": "该研究量化并揭示了 AI 模型在开放式文化问题中表现出的国家偏好与潜在文化偏差。",
+  "why_valuable": "识别模型的文化倾向有助于改进模型评测、减少偏见，并为构建更均衡和多元的 AI 系统提供依据。",
+  "tags": [
+    "AI",
+    "LLM",
+    "Cultural Bias",
+    "Model Evaluation",
+    "NLP"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-21T17:43:48.457609+00:00",
+  "updated_at": "2026-12-21T17:45:25.379767+00:00",
+  "published_to": []
+}

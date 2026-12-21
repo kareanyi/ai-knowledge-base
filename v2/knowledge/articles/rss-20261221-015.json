@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261221-015",
+  "source": "rss",
+  "source_url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+  "title": "Working on Servo and improving the web platform for everyone",
+  "summary": "文章介绍了在 Servo 浏览器引擎及相关 Web 平台实现上的工作，重点关注如何通过参与开源项目、完善 Web 标准实现和推动跨浏览器协作来改善网页技术。它还讨论了 Servo 对 Web 平台长期演进、测试验证及开发者体验的价值。",
+  "tech_stack": [
+    "Servo",
+    "Rust",
+    "HTML",
+    "CSS",
+    "Web APIs"
+  ],
+  "problem_solved": "通过推进 Servo 及 Web 标准实现，减少浏览器兼容性问题并提升 Web 平台功能的互操作性、可靠性和可用性。",
+  "why_valuable": "Servo 等独立实现能够为 Web 标准提供验证与反馈，从而帮助整个 Web 生态更一致地支持现代能力。",
+  "tags": [
+    "Servo",
+    "Rust",
+    "Web Platform",
+    "Browser Engine",
+    "Open Source"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-21T17:45:02.276170+00:00",
+  "updated_at": "2026-12-21T17:45:25.388317+00:00",
+  "published_to": []
+}

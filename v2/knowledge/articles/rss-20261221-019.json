@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261221-019",
+  "source": "rss",
+  "source_url": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
+  "title": "The digital library of inscriptions and calligraphies",
+  "summary": "这是一个由亚历山大图书馆建设的数字图书馆，集中收录并展示碑铭与书法资料。其主要价值在于通过在线平台保存、研究和传播这些文化遗产。",
+  "tech_stack": [
+    "ASP.NET",
+    "Web Platform"
+  ],
+  "problem_solved": "解决碑铭和书法资料分散、难以在线检索、访问与学术研究的问题。",
+  "why_valuable": "为研究者及文化爱好者提供集中、可访问的珍贵历史文献数字资源。",
+  "tags": [
+    "Digital Library",
+    "Inscriptions",
+    "Calligraphy",
+    "Cultural Heritage",
+    "Online Archive"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-21T17:45:24.687564+00:00",
+  "updated_at": "2026-12-21T17:45:25.388875+00:00",
+  "published_to": []
+}

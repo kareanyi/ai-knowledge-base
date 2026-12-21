@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261221-006",
+  "source": "rss",
+  "source_url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+  "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+  "summary": "文章从蛋白质折叠专家的视角讨论数学方法在理解和预测蛋白质复杂结构中的重要性，并尝试推动计算生物学与数学领域之间的更深入合作。现有输入仅包含标题、链接及讨论热度，未提供正文，因此无法确认文章涉及的具体算法、模型或研究案例。",
+  "tech_stack": [
+    "Mathematics",
+    "Computational Biology",
+    "Protein Folding",
+    "Mathematical Modeling"
+  ],
+  "problem_solved": "梳理蛋白质折叠研究中的数学挑战，并促进数学工具与计算生物学的跨学科结合，以提升复杂蛋白质结构预测能力。",
+  "why_valuable": "跨学科方法有望突破仅依赖物理模拟或实验的局限，为蛋白质结构预测、功能研究和药物设计提供新的分析框架。",
+  "tags": [
+    "Protein Folding",
+    "Mathematics",
+    "Computational Biology",
+    "Mathematical Modeling",
+    "Science Communication"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-21T17:44:13.067307+00:00",
+  "updated_at": "2026-12-21T17:45:25.387025+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261221-013",
+  "source": "rss",
+  "source_url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+  "title": "Meta Spies on Muse Conversations",
+  "summary": "该文章讨论 Meta 可能监视或分析用户与 Muse 的对话，涉及大型语言模型交互中的隐私与数据使用问题。现有内容仅包含标题、链接及讨论热度，缺少文章正文和具体技术细节，因此无法判断所谓“监视”的实现方式及 Meta 的回应。",
+  "tech_stack": [
+    "Meta AI",
+    "Muse",
+    "Large Language Models",
+    "Natural Language Processing"
+  ],
+  "problem_solved": "揭示 AI 平台在处理用户对话时可能存在的隐私风险，并促使读者审视数据收集、监听和平台治理机制。",
+  "why_valuable": "该主题有助于提高用户对生成式 AI 隐私边界和数据收集行为的警觉，并推动更透明的平台政策。",
+  "tags": [
+    "Privacy",
+    "AI",
+    "Surveillance",
+    "Conversational AI",
+    "Meta"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-21T17:44:51.123067+00:00",
+  "updated_at": "2026-12-21T17:45:25.388018+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261221-014",
+  "source": "rss",
+  "source_url": "https://actionmeshv2.rsabathier.com/",
+  "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+  "summary": "ActionMeshV2 是一种面向长时间 4D 内容生成的自监督 3D 形状分解方法，旨在将可形变对象解耦为具有时间连续性的形状与运动表示。项目重点解决长时序 3D/4D 生成中的结构一致性、动态建模效率和表示学习问题。",
+  "tech_stack": [
+    "Self-Supervised Learning",
+    "3D Shape Factorization",
+    "4D Generation",
+    "Neural Networks"
+  ],
+  "problem_solved": "它通过自监督形状分解学习可跨长时间尺度保持结构一致性的 3D 动态表示，从而提升长时序 4D 对象生成的质量与效率。",
+  "why_valuable": "可扩展的解耦表示能够降低长时 4D 生成对逐帧监督和大量人工标注的依赖，并提高生成结果的连续性与可控性。",
+  "tags": [
+    "3D Generation",
+    "4D Reconstruction",
+    "Self-Supervised Learning",
+    "Shape Factorization",
+    "Neural Rendering"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-21T17:44:56.422353+00:00",
+  "updated_at": "2026-12-21T17:45:25.388159+00:00",
+  "published_to": []
+}

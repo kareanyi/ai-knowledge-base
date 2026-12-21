@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261221-009",
+  "source": "rss",
+  "source_url": "https://openai.com/index/voyager/",
+  "title": "OpenAI Voyager",
+  "summary": "OpenAI Voyager 是一个能够在 Minecraft 中自主探索、学习并掌握复杂技能的具身智能体。该项目结合 GPT-4、自动课程生成、迭代式提示和可复用技能库，使智能体能够持续获取新目标并通过代码执行提升长期生存与探索能力。",
+  "tech_stack": [
+    "GPT-4",
+    "Minecraft",
+    "Mineflayer",
+    "JavaScript",
+    "Iterative Prompting"
+  ],
+  "problem_solved": "解决大语言模型代理难以在开放环境中持续自主学习、积累可复用技能并完成长期复杂任务的问题。",
+  "why_valuable": "它展示了通用 AI 代理通过自主探索、程序化反馈和技能记忆实现持续学习的可行路径，为具身智能、研究代理和自动化任务系统提供了重要技术范式。",
+  "tags": [
+    "AI Agent",
+    "Embodied AI",
+    "Lifelong Learning",
+    "GPT-4",
+    "Minecraft"
+  ],
+  "score": 9,
+  "status": "published",
+  "created_at": "2026-12-21T17:44:30.312842+00:00",
+  "updated_at": "2026-12-21T17:45:25.387413+00:00",
+  "published_to": []
+}

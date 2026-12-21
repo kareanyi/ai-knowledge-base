@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261221-007",
+  "source": "rss",
+  "source_url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+  "title": "Darktable 5.8.0",
+  "summary": "Darktable 5.8.0 是开源摄影暗房软件的新版本发布公告，重点面向 RAW 图像处理与照片后期工作流。现有内容仅提供发布文章及 Hacker News 讨论链接，未包含具体功能更新、修复内容或性能改进详情。",
+  "tech_stack": [
+    "Darktable",
+    "C",
+    "OpenCL",
+    "Lua"
+  ],
+  "problem_solved": "为摄影爱好者和专业摄影师提供免费、开源且可扩展的 RAW 图像处理与非线性后期编辑工具。",
+  "why_valuable": "它允许用户通过本地、可复现且高度可定制的工作流管理照片，同时避免依赖昂贵的商业摄影软件。",
+  "tags": [
+    "Photography",
+    "RAW",
+    "Image Processing",
+    "Open Source",
+    "Darkroom"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-21T17:44:18.228475+00:00",
+  "updated_at": "2026-12-21T17:45:25.387152+00:00",
+  "published_to": []
+}

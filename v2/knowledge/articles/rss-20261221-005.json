@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261221-005",
+  "source": "rss",
+  "source_url": "https://simmsreeve.com/blog/lucky/",
+  "title": "Anthropic Wants to End Humanity's Good Fortunes",
+  "summary": "文章围绕 Anthropic 及其 AI 工具展开，讨论自动化和代理式人工智能可能削弱人类过去依赖偶然、试错与随机发现所获得的“幸运”。核心担忧是，当 AI 接管搜索、执行与决策流程后，人类或将失去产生意外连接和突破性创新的环境。",
+  "tech_stack": [
+    "Anthropic",
+    "Claude",
+    "AI Agents",
+    "Automation"
+  ],
+  "problem_solved": "探讨 AI 自动化在提升效率的同时，是否会消除人类探索中的偶然性、试错空间与意外创新机会。",
+  "why_valuable": "它促使技术决策者从生产力之外审视 AI 的社会影响，并在效率提升与保留人类探索空间之间寻找平衡。",
+  "tags": [
+    "AI",
+    "Anthropic",
+    "Automation",
+    "Innovation",
+    "Philosophy"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-21T17:44:08.572428+00:00",
+  "updated_at": "2026-12-21T17:45:25.386898+00:00",
+  "published_to": []
+}

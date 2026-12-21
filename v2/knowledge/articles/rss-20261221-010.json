@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261221-010",
+  "source": "rss",
+  "source_url": "https://openai.com/index/gpt-ada-physics/",
+  "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+  "summary": "文章介绍了 GPT‑Ada 在科学研究中的应用，帮助物理学家推进困扰业界数十年的问题。通过将大型语言模型与物理学知识及问题求解相结合，该项目展示了 AI 在加速科研探索和复杂问题分析中的潜力。",
+  "tech_stack": [
+    "GPT-Ada",
+    "Large Language Models",
+    "Scientific Machine Learning",
+    "Physics Research",
+    "Natural Language Processing"
+  ],
+  "problem_solved": "利用 AI 辅助物理学家分析复杂问题并寻找解决长期未解难题的新思路。",
+  "why_valuable": "它能够显著拓展科研人员的信息处理与假设生成能力，并加速基础物理问题的探索。",
+  "tags": [
+    "AI",
+    "GPT-Ada",
+    "Physics",
+    "Scientific Discovery",
+    "LLM"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-21T17:44:34.741539+00:00",
+  "updated_at": "2026-12-21T17:45:25.387575+00:00",
+  "published_to": []
+}

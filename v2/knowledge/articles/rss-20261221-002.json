@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261221-002",
+  "source": "rss",
+  "source_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+  "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "summary": "JFrog Research 披露了一起针对 skills.sh 技能生态的恶意供应链攻击，数千个恶意 Agent Skills 被用于传播 Windows 信息窃取程序。事件显示，AI 智能体技能包可能成为恶意代码扩散的新渠道，并暴露出技能审核、来源可信度与权限控制方面的安全风险。",
+  "tech_stack": [
+    "Agent Skills",
+    "skills.sh",
+    "Windows",
+    "Information Stealer",
+    "Software Supply Chain"
+  ],
+  "problem_solved": "揭示并分析恶意 AI Agent Skills 如何通过技能共享平台大规模传播 Windows 信息窃取恶意软件。",
+  "why_valuable": "该研究为开发者和安全团队识别 AI 智能体技能生态中的供应链攻击、评估恶意技能风险并加强防护策略提供依据。",
+  "tags": [
+    "AI Security",
+    "Supply Chain Attack",
+    "Infostealer",
+    "Agent Skills",
+    "Malware"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-21T17:43:53.284963+00:00",
+  "updated_at": "2026-12-21T17:45:25.380051+00:00",
+  "published_to": []
+}
