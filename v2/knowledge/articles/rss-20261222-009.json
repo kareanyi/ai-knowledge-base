@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261222-009",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51004044",
+  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+  "summary": "该 Hacker News 讨论提议增加一个不包含 AI 相关话题的额外首页，以恢复社区过去更多样化的内容体验。讨论重点在于用户是否需要按主题过滤内容，以及这种设计对社区信息流和 AI 话题可见性的影响。",
+  "tech_stack": [
+    "Hacker News"
+  ],
+  "problem_solved": "通过按主题过滤信息流，为希望减少 AI 相关讨论、偏好其他内容的用户提供更符合个人兴趣的浏览体验。",
+  "why_valuable": "主题分流可以改善用户体验并保留社区内容的多样性，但实施时需要平衡过滤机制与公开可见性、公平性及潜在的信息操纵问题。",
+  "tags": [
+    "Hacker News",
+    "Content Filtering",
+    "Community",
+    "AI",
+    "User Experience"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-22T15:42:13.506247+00:00",
+  "updated_at": "2026-12-22T15:43:24.189129+00:00",
+  "published_to": []
+}

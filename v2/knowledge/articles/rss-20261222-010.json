@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261222-010",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51002983",
+  "title": "I'm canceling my Anthropic Max subscription",
+  "summary": "文章作者因 Anthropic 近期对数学、研究、生物与安全相关领域施加限制，决定取消其 Max 订阅，以避免继续为其收入作出贡献。该内容反映了用户对平台使用政策、价值观及 AI 应用边界的强烈异议。",
+  "tech_stack": [
+    "Anthropic",
+    "Claude",
+    "Anthropic Max"
+  ],
+  "problem_solved": "回应用户因 Anthropic 限制高风险研究领域而希望停止付费和支持该平台的问题。",
+  "why_valuable": "它揭示了 AI 订阅用户如何基于平台的伦理、政策和科研限制调整支持选择，并体现了 AI 商业化中的信任冲突。",
+  "tags": [
+    "AI",
+    "Anthropic",
+    "Subscription",
+    "AI Ethics",
+    "Policy"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-22T15:42:18.174476+00:00",
+  "updated_at": "2026-12-22T15:43:24.189272+00:00",
+  "published_to": []
+}

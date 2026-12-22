@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261222-019",
+  "source": "rss",
+  "source_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "summary": "文章介绍 Anthropic 的 Claude 5.6 Sonnet 与 Opus 模型，并讨论它们如何作为用户的 AI 工作助手执行任务。内容重点在于模型能力及其实际应用潜力，但所给摘要未包含更具体的技术细节或使用案例。",
+  "tech_stack": [
+    "Anthropic Claude",
+    "Claude 5.6 Sonnet",
+    "Claude 5.6 Opus"
+  ],
+  "problem_solved": "通过让 Claude 模型代表用户执行任务，降低复杂工作的完成门槛并提高自动化效率。",
+  "why_valuable": "它为个人和企业利用先进 AI 模型进行任务委派、辅助决策与工作自动化提供了新的选择。",
+  "tags": [
+    "AI",
+    "Anthropic",
+    "Claude",
+    "Automation",
+    "LLM"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-22T15:43:17.020424+00:00",
+  "updated_at": "2026-12-22T15:43:24.190377+00:00",
+  "published_to": []
+}

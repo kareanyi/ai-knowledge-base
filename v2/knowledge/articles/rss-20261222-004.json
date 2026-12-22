@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261222-004",
+  "source": "rss",
+  "source_url": "https://lwn.net/Articles/1115634/",
+  "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+  "summary": "OpenWrt 25.12.7 是一次安全更新，旨在修复一个被标记为关键的漏洞。文章面向使用 OpenWrt 软路由或嵌入式网络设备的用户，建议相关用户尽快升级到最新版本，以消除潜在风险。",
+  "tech_stack": [
+    "OpenWrt",
+    "Linux",
+    "OpenWrt Package System"
+  ],
+  "problem_solved": "修复 OpenWrt 中可能允许攻击者利用系统的高危安全漏洞。",
+  "why_valuable": "及时升级可保护家庭网关和嵌入式网络设备免受入侵，并降低网络基础设施被攻陷的风险。",
+  "tags": [
+    "OpenWrt",
+    "Security",
+    "Vulnerability",
+    "Networking",
+    "Patch"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-22T15:41:33.828327+00:00",
+  "updated_at": "2026-12-22T15:43:24.188403+00:00",
+  "published_to": []
+}

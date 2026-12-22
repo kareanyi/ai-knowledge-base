@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261222-013",
+  "source": "rss",
+  "source_url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+  "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "summary": "文章讨论 Claude 在审计用户自有网站时拒绝继续完成 XSS（跨站脚本）安全检查，除非获得名为“Defense Access”的授权。该案例聚焦 AI 代理在真实网站安全测试中的访问控制、授权边界，以及自动化安全审计的可用性问题。",
+  "tech_stack": [
+    "Claude",
+    "XSS",
+    "Web Security",
+    "AI Security Audit",
+    "Access Control"
+  ],
+  "problem_solved": "揭示 AI 驱动的网站 XSS 审计在执行真实攻击性测试时，需要明确授权机制来兼顾安全测试与访问边界。",
+  "why_valuable": "它促使开发者审视 AI 安全代理的权限设计，避免审计工具因缺乏授权而中断，同时降低未经授权访问或测试真实网站的风险。",
+  "tags": [
+    "AI",
+    "Security",
+    "XSS",
+    "Claude",
+    "Access Control"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-22T15:42:36.774086+00:00",
+  "updated_at": "2026-12-22T15:43:24.189688+00:00",
+  "published_to": []
+}

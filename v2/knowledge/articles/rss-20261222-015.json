@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261222-015",
+  "source": "rss",
+  "source_url": "https://www.beautifulpublicdata.com/places-renamed/",
+  "title": "A map of almost 40k places in the US that have been renamed",
+  "summary": "该文章整理并可视化了一份包含近4万个美国地名变更记录的数据集，展示了美国各地曾经使用过的旧名称及其历史沿革。其核心价值在于以直观地图形式帮助读者探索地方命名、移民文化、行政区划与城市发展之间的关系。",
+  "tech_stack": [
+    "Geospatial Data",
+    "Data Visualization",
+    "Interactive Map",
+    "Data Curation"
+  ],
+  "problem_solved": "解决美国地名变更信息分散、难以检索和空间关联分析的问题。",
+  "why_valuable": "它将大规模地名历史资料转化为易于浏览和探索的可视化资源，可用于历史研究、地理教育和文化调查。",
+  "tags": [
+    "Geospatial",
+    "Public Data",
+    "Place Names",
+    "Data Visualization",
+    "US History"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-22T15:42:49.601618+00:00",
+  "updated_at": "2026-12-22T15:43:24.189915+00:00",
+  "published_to": []
+}

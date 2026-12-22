@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261222-012",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51002896",
+  "title": "Ask HN: Where did you move to from Claude Code",
+  "summary": "该 Hacker News 讨论源于 Anthropic 近期调整 Claude Code 的模型安全护栏，导致用户不再信任其生成安全代码的能力。讨论重点集中在替代性的智能编程工具、订阅或按 token 计费模式，以及不同代理框架和开发环境的实际使用体验。",
+  "tech_stack": [
+    "Claude Code",
+    "Anthropic Claude",
+    "AI Coding Agent",
+    "Token-based Billing",
+    "Developer Tools"
+  ],
+  "problem_solved": "为因安全护栏收紧而需要替代方案、计费方式和智能编程工具链的技术人员提供选型参考。",
+  "why_valuable": "汇集了开发者对 AI 编程代理的安全性、可靠性、成本和工具生态的真实反馈，有助于团队进行迁移和技术选型。",
+  "tags": [
+    "AI",
+    "Coding Agent",
+    "Claude Code",
+    "Developer Tools",
+    "LLM Security"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-22T15:42:32.288431+00:00",
+  "updated_at": "2026-12-22T15:43:24.189573+00:00",
+  "published_to": []
+}

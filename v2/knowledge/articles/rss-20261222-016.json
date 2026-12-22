@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261222-016",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51000903",
+  "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+  "summary": "文章讨论 Anthropic 的 Opus 5.6 在处理一份家族谱系研究请求时触发安全机制并停止生成回复。作者认为，这类本应属于普通信息整理和家谱研究任务不应被误拦截，事件也反映了模型安全策略在真实使用中的边界与误判问题。",
+  "tech_stack": [
+    "Anthropic Claude Opus 5.6",
+    "Generative AI",
+    "AI Safety",
+    "Family Tree Research"
+  ],
+  "problem_solved": "揭示大语言模型的安全防护可能误判并阻断正常的家族史与家谱研究请求。",
+  "why_valuable": "该案例提醒开发者和用户评估 AI 安全策略时兼顾风险控制与普通任务的可用性，并通过更精细的提示词、权限和分类机制减少误拦截。",
+  "tags": [
+    "AI",
+    "Safety",
+    "False Positive",
+    "Genealogy",
+    "LLM"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-22T15:42:58.484829+00:00",
+  "updated_at": "2026-12-22T15:43:24.190026+00:00",
+  "published_to": []
+}

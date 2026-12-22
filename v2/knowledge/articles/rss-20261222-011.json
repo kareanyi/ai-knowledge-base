@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261222-011",
+  "source": "rss",
+  "source_url": "https://www.zotero.org/blog/zotero-11/",
+  "title": "Zotero 11",
+  "summary": "内容介绍了 Zotero 11 的发布信息，Zotero 是一款用于收集、标注、引用和组织学术研究资料的文献管理与协作工具。提供的正文仅包含文章及评论链接，未说明该版本的具体新增功能、技术实现或性能改进。",
+  "tech_stack": [
+    "Zotero",
+    "JavaScript",
+    "C++",
+    "SQLite",
+    "HTML/CSS"
+  ],
+  "problem_solved": "Zotero 旨在简化学术资料的收集、存储、标注、引用管理和研究协作流程。",
+  "why_valuable": "它通过统一的资料管理与引用工作流帮助研究人员更高效地组织知识并生成规范的参考文献。",
+  "tags": [
+    "Reference Management",
+    "Research",
+    "Citation",
+    "Knowledge Management",
+    "Zotero"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-22T15:42:23.010494+00:00",
+  "updated_at": "2026-12-22T15:43:24.189434+00:00",
+  "published_to": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261222-005",
+  "source": "rss",
+  "source_url": "https://www.vals.ai/research/hand-built-language-model",
+  "title": "A Language Model Built by Hand",
+  "summary": "该项目探讨如何不依赖现成的大语言模型工具，而是从底层设计并手工构建一个语言模型。现有输入仅包含文章标题、链接及社区互动数据，未提供模型架构、训练流程或具体实现细节，因此无法进一步确认其技术方案。",
+  "tech_stack": [
+    "Language Model",
+    "NLP"
+  ],
+  "problem_solved": "通过展示语言模型从设计到实现的完整过程，帮助开发者理解语言模型的核心机制与工程约束。",
+  "why_valuable": "手工实现语言模型能够减少对高层封装工具的依赖，提升开发者对模型训练、推理过程以及关键设计选择的可解释性。",
+  "tags": [
+    "Language Model",
+    "NLP",
+    "Model Architecture",
+    "From Scratch"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-22T15:41:41.261967+00:00",
+  "updated_at": "2026-12-22T15:43:24.188568+00:00",
+  "published_to": []
+}

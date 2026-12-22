@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261222-018",
+  "source": "rss",
+  "source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "title": "Kimi K3.2 Flash",
+  "summary": "该内容介绍了 Kimi K3.2 Flash，相关资源指向 Kimi 官方博客及 Hacker News 讨论。由于提供的信息仅包含标题、链接和互动数据，具体模型能力、架构与基准表现尚无法从内容中确认。",
+  "tech_stack": [
+    "Kimi K3.2 Flash",
+    "大语言模型",
+    "AI 推理"
+  ],
+  "problem_solved": "可能旨在提供更低延迟或更高性价比的大语言模型推理能力，但原始内容未给出明确说明。",
+  "why_valuable": "Kimi 系列的 Flash 定位通常强调快速响应与成本效率，若相关能力得到验证，可提升实时应用和大规模部署的实用性。",
+  "tags": [
+    "LLM",
+    "Kimi",
+    "AI Inference",
+    "Fast Models"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-22T15:43:11.647248+00:00",
+  "updated_at": "2026-12-22T15:43:24.190241+00:00",
+  "published_to": []
+}

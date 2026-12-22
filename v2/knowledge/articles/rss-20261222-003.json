@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261222-003",
+  "source": "rss",
+  "source_url": "https://aurorasilicon.org/",
+  "title": "Linux on Apple Silicon M1-M6",
+  "summary": "该项目关注在 Apple Silicon M1 至 M6 芯片设备上运行 Linux，旨在解决苹果 ARM 架构硬件与传统 Linux 发行版之间的兼容性问题。其目标可能包括提供设备支持、内核适配以及必要的软硬件驱动支持，但现有内容未展示具体实现细节或项目进展。",
+  "tech_stack": [
+    "Linux",
+    "ARM64",
+    "Apple Silicon",
+    "Linux Kernel"
+  ],
+  "problem_solved": "为 Apple Silicon 设备提供可用的 Linux 运行环境与底层硬件兼容支持。",
+  "why_valuable": "这将扩大 Linux 在苹果平台上的可用性，并为开发者提供不同于 macOS 与 Windows 的本地开发及系统实验选择。",
+  "tags": [
+    "Linux",
+    "Apple Silicon",
+    "ARM64",
+    "Kernel",
+    "Porting"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-22T15:41:29.494040+00:00",
+  "updated_at": "2026-12-22T15:43:24.181953+00:00",
+  "published_to": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261222-007",
+  "source": "rss",
+  "source_url": "https://xlii.space/eng/little-gift-inboxctl/",
+  "title": "A Little Gift: Inboxctl",
+  "summary": "文章介绍名为 Inboxctl 的小型工具，可将其理解为一种收件箱控制或管理方案。当前提供的信息仅包含标题、链接及讨论热度，未包含功能细节、架构或实现说明，因此无法对其具体能力作出更深入判断。",
+  "tech_stack": [],
+  "problem_solved": "为需要更直接、便捷地查看或管理收件箱的用户提供一种轻量化工具。",
+  "why_valuable": "专注收件箱管理这一具体任务，有望减少常规处理邮件时的操作成本。",
+  "tags": [
+    "Inbox",
+    "Email",
+    "Productivity",
+    "CLI"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-22T15:41:51.747147+00:00",
+  "updated_at": "2026-12-22T15:43:24.188849+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261222-006",
+  "source": "rss",
+  "source_url": "https://developer.bosch-homecomfortgroup.com/",
+  "title": "Bosch launches official heat pump APIs for local and remote access",
+  "summary": "Bosch 推出面向热泵的官方 API，允许开发者或用户在本地及远程访问设备与相关功能。该项目为构建家庭能源管理、自动化和设备集成应用提供了标准接口，但当前内容主要包含开发者门户链接及社区讨论信息，技术细节有限。",
+  "tech_stack": [
+    "Bosch Heat Pump APIs",
+    "REST API",
+    "IoT",
+    "Smart Home"
+  ],
+  "problem_solved": "解决热泵设备缺少标准化开发接口、难以被第三方应用集成的问题。",
+  "why_valuable": "官方 API 降低了访问和控制热泵的集成门槛，有利于推动智能家居及家庭能源管理应用开发。",
+  "tags": [
+    "Heat Pump",
+    "API",
+    "IoT",
+    "Smart Home",
+    "Energy Management"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-22T15:41:45.931637+00:00",
+  "updated_at": "2026-12-22T15:43:24.188714+00:00",
+  "published_to": []
+}

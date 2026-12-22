@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261222-002",
+  "source": "rss",
+  "source_url": "https://apollo.rokas.dev/",
+  "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+  "summary": "这是一个 Show HN 项目，提供可持续播放的深度专注背景音，将浏览器实时生成的音乐与阿波罗 11 号任务控制中心的真实录音混合。其灵感来自曾因音频流授权问题停止运营的 lofiATC，通过使用历史任务录音规避实时直播流的许可障碍。",
+  "tech_stack": [
+    "JavaScript",
+    "Web Audio API",
+    "HTML",
+    "CSS",
+    "Apollo 11 Audio"
+  ],
+  "problem_solved": "为需要沉浸式工作或学习环境的用户解决背景音乐匮乏、实时环境音频易受干扰且授权不稳定的问题。",
+  "why_valuable": "独特的任务控制中心录音兼具怀旧氛围与专注价值，并以本地生成音乐和历史音频提供稳定、无直播依赖的收听体验。",
+  "tags": [
+    "Focus",
+    "Ambient",
+    "WebAudio",
+    "Music",
+    "Space"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-22T15:41:23.773685+00:00",
+  "updated_at": "2026-12-22T15:43:24.181793+00:00",
+  "published_to": []
+}

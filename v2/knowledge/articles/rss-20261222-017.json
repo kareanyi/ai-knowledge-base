@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261222-017",
+  "source": "rss",
+  "source_url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "summary": "文章讨论 DeepSeek 激进且低价的模型服务可能对 Anthropic 构成竞争压力，并推测这种商业压力或促使 Anthropic 影响政府监管决策。现有内容仅提供文章链接和社区讨论数据，具体论点仍需阅读全文验证。",
+  "tech_stack": [
+    "DeepSeek",
+    "Anthropic",
+    "Large Language Models",
+    "AI Regulation"
+  ],
+  "problem_solved": "分析低价大模型竞争如何改变头部 AI 公司的商业策略及其对政府监管政策的影响。",
+  "why_valuable": "揭示 AI 行业竞争、资本利益与政策制定之间可能的联系，有助于理解大模型价格战及监管背后的商业动因。",
+  "tags": [
+    "DeepSeek",
+    "Anthropic",
+    "AI Regulation",
+    "Pricing",
+    "LLM"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-22T15:43:03.345939+00:00",
+  "updated_at": "2026-12-22T15:43:24.190134+00:00",
+  "published_to": []
+}
