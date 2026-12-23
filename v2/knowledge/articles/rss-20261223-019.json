@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261223-019",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51019938",
+  "title": "Tell HN: Claude Is Stopping My Everything",
+  "summary": "作者称 Claude 近期限制了其在个人协议和决策板上的多模型模糊测试能力，导致原本依赖 Claude 的工作流无法继续，因此决定停用 Claude 并探索开放权重模型。文章表达了对主流 AI 工具权限收缩、平台可控性以及用户迁移风险的不满。",
+  "tech_stack": [
+    "Claude",
+    "Open-weight Models",
+    "LLM",
+    "Fuzz Testing",
+    "Multi-model Evaluation"
+  ],
+  "problem_solved": "针对 AI 平台限制高级测试与跨模型实验、阻碍用户自主工作流的问题，该内容倡导转向开放权重模型以恢复控制权。",
+  "why_valuable": "它揭示了用户对闭源 AI 工具平台依赖、策略变更和供应商锁定风险日益增长，并推动采用更可控、可本地部署的模型方案。",
+  "tags": [
+    "AI",
+    "Claude",
+    "Open-weight",
+    "Model Testing",
+    "Vendor Lock-in"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-23T15:41:06.972398+00:00",
+  "updated_at": "2026-12-23T15:41:13.229504+00:00",
+  "published_to": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261223-015",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51021542",
+  "title": "Ask HN: What is your experience with DeepSeek harness?",
+  "summary": "该 Hacker News 讨论围绕 DeepSeek harness 的实际使用体验展开，发帖者希望了解其在引发关注后的长期表现。讨论包含 72 条评论和 94 个赞，但所提供内容未包含具体功能、部署方式或用户反馈，因此无法对其技术实现和实际效果作出深入判断。",
+  "tech_stack": [
+    "DeepSeek",
+    "Large Language Models"
+  ],
+  "problem_solved": "试图收集 DeepSeek harness 在真实用户环境中的长期使用经验与实际表现。",
+  "why_valuable": "真实体验可以帮助潜在用户评估该工具是否值得关注、是否适用于自己的实际工作流。",
+  "tags": [
+    "DeepSeek",
+    "LLM",
+    "User Experience",
+    "Hacker News"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-23T15:40:41.385544+00:00",
+  "updated_at": "2026-12-23T15:41:13.228739+00:00",
+  "published_to": []
+}

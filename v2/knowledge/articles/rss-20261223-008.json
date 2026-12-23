@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261223-008",
+  "source": "rss",
+  "source_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+  "summary": "文章讨论 Anthropic 新发布的 Claude 5.6 对 JSON 输出机制的重大变更：模型不再保证返回严格有效的 JSON，并且在输出失败时仍可能产生费用。该变化可能影响依赖结构化输出、自动解析或高可靠性工作流的开发者，并增加错误处理与成本控制的重要性。",
+  "tech_stack": [
+    "Claude 5.6",
+    "Anthropic API",
+    "JSON",
+    "Structured Output"
+  ],
+  "problem_solved": "文章揭示了 Claude 5.6 取消保证性 JSON 输出并可能对失败结果收费所带来的兼容性、可靠性与成本风险。",
+  "why_valuable": "它提醒开发者重新评估结构化输出流程，加入格式校验、重试与失败降级机制，以避免生产环境中的解析错误和额外开销。",
+  "tags": [
+    "Claude",
+    "JSON",
+    "LLM",
+    "API",
+    "Structured Output"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-23T15:39:49.313222+00:00",
+  "updated_at": "2026-12-23T15:41:13.227328+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261223-007",
+  "source": "rss",
+  "source_url": "https://sunfield.dev/alexandria",
+  "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+  "summary": "该项目以仅 154 KB 的体积，在浏览器中程序化重建公元前 48 年的亚历山大图书馆及其周边环境。作品使用 Three.js 实现三维场景，重点展示轻量化程序建模与交互式 Web 图形技术的应用。",
+  "tech_stack": [
+    "Three.js",
+    "JavaScript",
+    "WebGL",
+    "Procedural Generation",
+    "3D Graphics"
+  ],
+  "problem_solved": "它展示了如何在极小的文件体积下，利用程序化生成技术构建具有历史氛围的可交互三维场景。",
+  "why_valuable": "该实践为浏览器端轻量化 3D 展示、历史场景复原和程序化资产管理提供了具有参考价值的技术方案。",
+  "tags": [
+    "Three.js",
+    "Procedural",
+    "WebGL",
+    "3D",
+    "History"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-23T15:39:44.282582+00:00",
+  "updated_at": "2026-12-23T15:41:13.227117+00:00",
+  "published_to": []
+}

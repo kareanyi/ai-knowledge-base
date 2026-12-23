@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261223-001",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51023937",
+  "title": "Digikey Dynamic Pricing",
+  "summary": "该讨论是一家长期使用 DigiKey 的美国公司指控其采用客户差异化动态定价：部分客户看到的价格更低，但实际结账时无法获得优惠。公司认为这种做法是在利用个性化价格机制提高收益，并将其质疑为欺诈；讨论主要基于个人经历与 AI 辅助分析，尚未提供充分的公开证据。",
+  "tech_stack": [
+    "AI",
+    "Dynamic Pricing",
+    "E-commerce"
+  ],
+  "problem_solved": "文章旨在揭示电子元器件电商平台可能存在的客户差异化定价与价格展示不一致问题。",
+  "why_valuable": "这一案例提醒企业采购者关注供应商的价格透明度，并可能推动更明确、可审计的定价规则。",
+  "tags": [
+    "Dynamic Pricing",
+    "E-commerce",
+    "Pricing Transparency",
+    "DigiKey",
+    "AI"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-23T15:39:11.761303+00:00",
+  "updated_at": "2026-12-23T15:41:13.219084+00:00",
+  "published_to": []
+}

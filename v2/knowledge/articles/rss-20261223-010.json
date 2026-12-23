@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261223-010",
+  "source": "rss",
+  "source_url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+  "title": "Making sense of Anthropic's crypto dump",
+  "summary": "这是一篇由 Symbolic Software 发布的分析文章，主题是解读 Anthropic 所谓“crypto dump”所代表的技术内容及其影响。当前输入仅包含标题、链接和社区讨论元数据，未提供正文，因此无法确认该“dump”具体指数据集、代码、模型输出还是加密研究资料。",
+  "tech_stack": [
+    "Anthropic Claude",
+    "Cryptography"
+  ],
+  "problem_solved": "帮助读者理解 Anthropic 发布的加密相关资源或数据的性质、来源、技术背景与实际意义。",
+  "why_valuable": "对这类来源与用途容易产生歧义的发布内容进行技术解读，有助于开发者、研究人员和安全从业者判断其可用性与潜在影响。",
+  "tags": [
+    "AI",
+    "Anthropic",
+    "Cryptography",
+    "Technical Analysis"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-23T15:40:11.714355+00:00",
+  "updated_at": "2026-12-23T15:41:13.227760+00:00",
+  "published_to": []
+}

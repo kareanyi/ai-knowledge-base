@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261223-011",
+  "source": "rss",
+  "source_url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+  "title": "Companies Race to Make Their Cochlear Implants Invisible",
+  "summary": "文章报道多家企业竞相开发完全植入式人工耳蜗，使听觉辅助设备在外观上不再明显。该方向旨在改善佩戴者的便利性、舒适度与形象，同时推动植入式医疗设备和神经接口技术的应用。",
+  "tech_stack": [
+    "Cochlear Implants",
+    "Implantable Medical Devices",
+    "Auditory Neuroscience",
+    "Biomedical Engineering",
+    "Wireless Power"
+  ],
+  "problem_solved": "解决传统人工耳蜗依赖外部设备、佩戴不隐蔽且日常使用不便的问题。",
+  "why_valuable": "完全植入式设计可提升听障者的使用体验与生活便利性，并扩大先进听觉辅助技术的临床应用潜力。",
+  "tags": [
+    "Cochlear Implant",
+    "Medical Device",
+    "Bioengineering",
+    "Neurotechnology",
+    "Hearing Loss"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-23T15:40:16.841706+00:00",
+  "updated_at": "2026-12-23T15:41:13.227965+00:00",
+  "published_to": []
+}

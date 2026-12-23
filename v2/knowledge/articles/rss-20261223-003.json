@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261223-003",
+  "source": "rss",
+  "source_url": "https://huggingface.co/zai-org/GLM-5.4",
+  "title": "GLM-5.4 Weights Released",
+  "summary": "智谱 AI 在 Hugging Face 上发布了 GLM-5.4 模型权重，使开发者能够获取并使用该模型进行部署、微调和研究。文章同时收录了 Hacker News 社区讨论链接，但当前提供的内容未包含模型架构、参数规模、性能基准或许可证等详细信息。",
+  "tech_stack": [
+    "Hugging Face",
+    "PyTorch",
+    "Transformers"
+  ],
+  "problem_solved": "通过公开发布 GLM-5.4 模型权重，为研究人员和开发者使用、评估及定制该大语言模型提供了基础。",
+  "why_valuable": "模型权重的开放降低了开发者体验和二次开发 GLM 系列模型的门槛，并支持更广泛的技术研究与生态集成。",
+  "tags": [
+    "LLM",
+    "Open Weights",
+    "GLM",
+    "Hugging Face"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-23T15:39:23.245224+00:00",
+  "updated_at": "2026-12-23T15:41:13.219578+00:00",
+  "published_to": []
+}

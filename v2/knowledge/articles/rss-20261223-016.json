@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261223-016",
+  "source": "rss",
+  "source_url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+  "title": "How the Clipboard Works (2022)",
+  "summary": "文章旨在解释操作系统剪贴板的工作机制，包括内容如何被写入、存储并在应用程序或系统之间传递。内容还可能涉及不同平台、剪贴板管理器以及复制粘贴过程中的安全与隐私问题。",
+  "tech_stack": [
+    "Clipboard API",
+    "Operating Systems",
+    "IPC",
+    "X11",
+    "Wayland"
+  ],
+  "problem_solved": "梳理剪贴板的数据流、平台实现和潜在风险，帮助读者理解复制粘贴功能背后的技术原理。",
+  "why_valuable": "理解剪贴板机制有助于开发者排查跨应用复制粘贴问题，并提升用户对数据泄露和隐私风险的认识。",
+  "tags": [
+    "Clipboard",
+    "Operating Systems",
+    "IPC",
+    "Security",
+    "Privacy"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-23T15:40:47.765749+00:00",
+  "updated_at": "2026-12-23T15:41:13.228925+00:00",
+  "published_to": []
+}

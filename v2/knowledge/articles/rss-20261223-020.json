@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261223-020",
+  "source": "rss",
+  "source_url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+  "title": "Microsoft's 1.4B Buildings",
+  "summary": "该内容讨论微软规模达 14 亿的建筑数据项目，重点可能涉及利用 AI 与地理空间技术生成、识别或管理大规模建筑信息。当前提供的信息仅包含标题、链接及社区讨论数据，未包含文章正文，因此无法确认具体实现细节。",
+  "tech_stack": [
+    "Microsoft",
+    "AI",
+    "Computer Vision",
+    "GIS",
+    "Geospatial Data"
+  ],
+  "problem_solved": "通过大规模自动化处理建筑影像与地理空间数据，解决建筑实体识别、定位和地图数据覆盖不足的问题。",
+  "why_valuable": "规模达 14 亿的建筑数据可为城市规划、地图服务、基础设施分析及空间智能应用提供高价值的数据基础。",
+  "tags": [
+    "Microsoft",
+    "AI",
+    "Buildings",
+    "Geospatial",
+    "Computer Vision"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-23T15:41:12.554078+00:00",
+  "updated_at": "2026-12-23T15:41:13.229691+00:00",
+  "published_to": []
+}

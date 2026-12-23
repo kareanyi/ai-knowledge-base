@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261223-014",
+  "source": "rss",
+  "source_url": "https://karimmaassen.com/cubicles/",
+  "title": "Show HN: Cubicles",
+  "summary": "Cubicles 是一款受经典游戏《Yoshi's Cookie》启发的小型网页益智游戏，其玩法设计源于作者 15 年前，但借助 AI 最终完成开发。项目在 Hacker News 获得了一定关注，共有 33 分和 17 条评论。",
+  "tech_stack": [
+    "JavaScript",
+    "HTML5",
+    "AI-assisted Development"
+  ],
+  "problem_solved": "通过 AI 辅助实现长期搁置的创意，将受经典 Cookie 配对游戏启发的网页游戏设计转化为可玩的数字产品。",
+  "why_valuable": "它展示了 AI 如何降低复古游戏创意原型与实现的门槛，同时为经典益智游戏机制注入新的网页版本。",
+  "tags": [
+    "Web Game",
+    "Puzzle Game",
+    "AI Development",
+    "Indie Game"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-23T15:40:37.711438+00:00",
+  "updated_at": "2026-12-23T15:41:13.228553+00:00",
+  "published_to": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261223-012",
+  "source": "rss",
+  "source_url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+  "title": "The UK Web Archive: continuing our work behind the scenes",
+  "summary": "文章介绍了英国网页档案馆（UK Web Archive）幕后持续开展的数字保存工作，包括网页资源的采集、归档与管理。该项目旨在保护和长期提供英国互联网内容，以应对网页消失及数字媒体不稳定带来的风险。",
+  "tech_stack": [
+    "UK Web Archive",
+    "Web Crawling",
+    "Digital Preservation",
+    "WARC"
+  ],
+  "problem_solved": "解决网页内容容易失效、无法长期访问以及英国网络文化遗产面临丢失的问题。",
+  "why_valuable": "它为研究人员、公众和文化遗产机构保留了可追溯且长期可用的英国网络历史。",
+  "tags": [
+    "Web Archiving",
+    "Digital Preservation",
+    "Cultural Heritage",
+    "Internet Archive"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-23T15:40:21.905190+00:00",
+  "updated_at": "2026-12-23T15:41:13.228162+00:00",
+  "published_to": []
+}

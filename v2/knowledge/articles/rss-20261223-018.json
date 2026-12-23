@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261223-018",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51020354",
+  "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+  "summary": "文章设想 AI 将在未来一二十年内取代桌面程序、移动应用和网页，成为用户操作技术的主要界面。未来的操作系统可能直接以 AI 模型为核心，在人类语言与机器语言之间完成转换与调度，使传统应用形态逐渐消失。作者借此讨论 AI 安全与护栏机制是否会因过度控制而导向 dystopia。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Large Language Models",
+    "Natural Language Processing",
+    "Operating Systems",
+    "Human-Computer Interaction"
+  ],
+  "problem_solved": "探索 AI 作为统一技术入口取代传统应用与操作系统交互模式时，如何在提升便利性的同时避免安全护rail演变为过度控制。",
+  "why_valuable": "它促使开发者从长期人机交互和 AI 治理视角思考，以 AI 为核心的计算平台将如何重塑软件生态、安全边界与社会体验。",
+  "tags": [
+    "AI",
+    "AI Safety",
+    "Guardrails",
+    "Human-Computer Interaction",
+    "Operating Systems"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-23T15:41:00.510474+00:00",
+  "updated_at": "2026-12-23T15:41:13.229316+00:00",
+  "published_to": []
+}

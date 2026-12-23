@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261223-009",
+  "source": "rss",
+  "source_url": "https://github.com/minimaxir/hacker-news-undocumented",
+  "title": "Undocumented Hacker News Features",
+  "summary": "该 GitHub 仓库收集并记录了 Hacker News 官方 API 与网页端中未在官方文档中说明的隐藏功能和行为，例如分页与排序端点（/best、/max、/top、/ask 等）、User-Agent 要求、速率限制、评论折叠与删除标记等细节。它为想要深度使用 HN 数据或网站机制的开发者提供了一份非官方的技术参考手册，并附有对应示例与说明。",
+  "tech_stack": [
+    "Hacker News API",
+    "JSON",
+    "Firebase",
+    "Markdown",
+    "HTTP/REST"
+  ],
+  "problem_solved": "解决开发者因 Hacker News 官方文档不完整而无法发现和正确调用其 API 隐藏端点与特殊行为的问题。",
+  "why_valuable": "填补了官方文档空白，节省了逆向摸索时间，使抓取 HN 数据的工具与脚本能更稳定、高效地工作。",
+  "tags": [
+    "HackerNews",
+    "API",
+    "WebScraping",
+    "ReverseEngineering",
+    "Documentation"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-23T15:39:57.929852+00:00",
+  "updated_at": "2026-12-23T15:41:13.227550+00:00",
+  "published_to": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261223-004",
+  "source": "rss",
+  "source_url": "https://mattmahoney.net/dc/calgary.html",
+  "title": "Calgary Compression Challenge",
+  "summary": "该文章围绕 Calgary Compression Challenge 展开，使用 Calgary 标准语料库评估无损数据压缩算法。内容重点应包括不同压缩方案的压缩率、压缩后体积及速度对比，但所给正文信息较少，无法确认具体获胜方法与实验细节。",
+  "tech_stack": [
+    "Lossless Compression",
+    "Calgary Corpus",
+    "Compression Benchmarking"
+  ],
+  "problem_solved": "它通过在统一测试语料上比较压缩算法的体积与效率，为评估和选择无损数据压缩方案提供基准。",
+  "why_valuable": "标准化语料和可复现的压缩结果有助于开发者理解算法在压缩率、运行时间与实现复杂度之间的权衡。",
+  "tags": [
+    "Data Compression",
+    "Benchmark",
+    "Calgary Corpus",
+    "Lossless Compression"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-23T15:39:29.125397+00:00",
+  "updated_at": "2026-12-23T15:41:13.226573+00:00",
+  "published_to": []
+}
