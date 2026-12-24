@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261224-003",
+  "source": "rss",
+  "source_url": "https://github.com/guilt/buse",
+  "title": "Show HN: BUSE – Block Devices in Userspace",
+  "summary": "BUSE（Block Devices in Userspace）是一个使用户能够在用户态中创建和操作块设备的开源项目，使块设备无需传统内核驱动即可运行。项目通过将块设备 I/O 映射到用户空间进程，为虚拟磁盘、存储测试及沙箱化存储实验提供更灵活的方案。",
+  "tech_stack": [
+    "C",
+    "Linux",
+    "Userspace I/O",
+    "Block Devices",
+    "GitHub"
+  ],
+  "problem_solved": "它简化了块设备的创建与管理，使用户态应用能够提供类似传统磁盘设备的存储接口，而不必编写或加载内核驱动。",
+  "why_valuable": "该方案降低了块设备开发、实验和部署的门槛，并可广泛应用于虚拟化、容器存储、测试环境及自定义存储服务。",
+  "tags": [
+    "Block Devices",
+    "Userspace",
+    "Storage",
+    "Linux",
+    "Virtualization"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-24T15:34:03.537037+00:00",
+  "updated_at": "2026-12-24T15:36:08.329817+00:00",
+  "published_to": []
+}

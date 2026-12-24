@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261224-007",
+  "source": "rss",
+  "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "summary": "文章讨论英伟达 CEO 黄仁勋提出的战略转向，即英伟达将从主要提供 AI 算力和基础设施，进一步成为前沿 AI 模型开发者与供应商。现有内容仅包含标题、链接及社区讨论数据，未提供模型架构、训练方法、产品计划或商业化细节，因此具体影响仍需结合原文判断。",
+  "tech_stack": [
+    "NVIDIA GPUs",
+    "CUDA",
+    "Frontier AI Models",
+    "AI Infrastructure"
+  ],
+  "problem_solved": "旨在推动英伟达从 AI 算力供应商扩展为能够直接提供前沿模型与完整 AI 解决方案的公司。",
+  "why_valuable": "这一战略可能强化英伟达在芯片、平台、模型和开发生态之间的一体化竞争优势，但也可能加剧其与云厂商及 AI 模型公司的竞争。",
+  "tags": [
+    "Nvidia",
+    "Frontier AI",
+    "AI Models",
+    "AI Strategy",
+    "Semiconductors"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-24T15:34:28.282776+00:00",
+  "updated_at": "2026-12-24T15:36:08.337013+00:00",
+  "published_to": []
+}

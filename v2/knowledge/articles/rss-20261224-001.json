@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261224-001",
+  "source": "rss",
+  "source_url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+  "title": "Rust 1.101.0",
+  "summary": "本文介绍了 Rust 1.101.0 版本，是 Rust 官方博客发布的版本更新公告。现有内容仅包含文章链接和讨论数据，未提供具体的新特性、 bug 修复或兼容性变更细节。",
+  "tech_stack": [
+    "Rust",
+    "Cargo",
+    "Rust Compiler"
+  ],
+  "problem_solved": "该版本发布用于向 Rust 用户同步编译器、标准库及工具链的更新与改进。",
+  "why_valuable": "版本公告能够帮助开发者了解升级影响、采用新功能并及时处理潜在的兼容性问题。",
+  "tags": [
+    "Rust",
+    "Release",
+    "Compiler",
+    "Toolchain"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-24T15:33:46.295849+00:00",
+  "updated_at": "2026-12-24T15:36:08.329406+00:00",
+  "published_to": []
+}

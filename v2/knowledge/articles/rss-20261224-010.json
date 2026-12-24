@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261224-010",
+  "source": "rss",
+  "source_url": "https://mackgrenfell.com/berlin-wall",
+  "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+  "summary": "一个名为 mackgrenfell.com/berlin-wall 的 Show HN 项目，用 3D 技术重建了柏林墙约 5.3 公里的路段，并还原了其 1984 年时的涂鸦壁画。项目在浏览器中提供可交互的 3D 沉浸式体验，让用户在地理上重新审视这段已经消失的历史遗迹。",
+  "tech_stack": [
+    "Three.js",
+    "WebGL",
+    "JavaScript",
+    "3D Modeling",
+    "Photogrammetry"
+  ],
+  "problem_solved": "通过 3D 扫描与重建技术，把已拆毁的柏林墙及其历史涂鸦以数字化、可交互的方式保存并重现，让公众能够直观了解这段冷战历史遗迹的原貌。",
+  "why_valuable": "它把难以实地参观的历史遗迹转化为可探索的交互式数字档案，兼具教育意义与纪念价值，展示了 Web 3D 在文化遗产数字化保护中的潜力。",
+  "tags": [
+    "3D",
+    "WebGL",
+    "History",
+    "BerlinWall",
+    "ShowHN"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-24T15:34:48.514213+00:00",
+  "updated_at": "2026-12-24T15:36:08.337588+00:00",
+  "published_to": []
+}

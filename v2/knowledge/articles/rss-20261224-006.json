@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261224-006",
+  "source": "rss",
+  "source_url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+  "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+  "summary": "文章报道荷兰法院在一宗短期诉讼程序中作出立即生效的禁令，限制 Meta 智能眼镜在荷兰的销售或使用。该裁决凸显了可穿戴设备、摄像头与监管政策之间的冲突，并在技术社区引发了广泛讨论。",
+  "tech_stack": [
+    "Meta Glasses",
+    "Artificial Intelligence",
+    "Computer Vision",
+    "Augmented Reality",
+    "Wearable Technology"
+  ],
+  "problem_solved": "通过司法禁令回应智能眼镜可能带来的隐私、数据采集及合规风险。",
+  "why_valuable": "该事件为 AI 可穿戴产品的法律边界、隐私保护和商业合规提供了重要案例。",
+  "tags": [
+    "Smart Glasses",
+    "AI",
+    "Privacy",
+    "Regulation",
+    "Wearable Technology"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-24T15:34:23.091898+00:00",
+  "updated_at": "2026-12-24T15:36:08.336773+00:00",
+  "published_to": []
+}

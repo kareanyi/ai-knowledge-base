@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261224-009",
+  "source": "rss",
+  "source_url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+  "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+  "summary": "荷兰法院裁定 Meta 必须停止在荷兰销售智能眼镜，对相关产品的合法推广与销售形成司法限制。此事件体现了智能眼镜产品在隐私、数据保护及消费者权益方面面临的监管风险，但现有内容仅包含标题、链接和讨论数据。",
+  "tech_stack": [
+    "Smart Glasses",
+    "Artificial Intelligence",
+    "Augmented Reality",
+    "Wearables"
+  ],
+  "problem_solved": "通过司法禁令限制可能存在合规争议的智能眼镜在荷兰继续销售，从而保护消费者权益并强化市场监管。",
+  "why_valuable": "该裁定为智能眼镜企业应对隐私法规、消费者诉讼和市场准入风险提供了重要警示。",
+  "tags": [
+    "Smart Glasses",
+    "Regulation",
+    "Privacy",
+    "Wearables",
+    "Meta"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-24T15:34:41.850070+00:00",
+  "updated_at": "2026-12-24T15:36:08.337401+00:00",
+  "published_to": []
+}

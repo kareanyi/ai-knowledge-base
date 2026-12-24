@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261224-015",
+  "source": "rss",
+  "source_url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "summary": "文章比较了 Opus 5.6 与 Opus 5.5 的语言表现，并指出 Opus 5.6 在讨论中呈现出更具居高临下感的“condescending”风格。文章同时汇集了 Hacker News 社区的广泛反馈，获得 565 分和 268 条评论，表明该模型行为与表达方式引发了热议。",
+  "tech_stack": [
+    "LLM",
+    "Claude Opus",
+    "Hacker News"
+  ],
+  "problem_solved": "通过模型对比和社区讨论，分析不同 Opus 版本在回答语气与交互体验上的差异。",
+  "why_valuable": "它提醒开发者关注模型语气、主观感受和用户反馈，而不仅是基准测试成绩。",
+  "tags": [
+    "LLM",
+    "Model Evaluation",
+    "Claude",
+    "AI Alignment",
+    "User Experience"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-24T15:35:38.443253+00:00",
+  "updated_at": "2026-12-24T15:36:08.338581+00:00",
+  "published_to": []
+}

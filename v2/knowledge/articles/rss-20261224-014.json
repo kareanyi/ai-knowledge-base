@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261224-014",
+  "source": "rss",
+  "source_url": "https://www.fermionresearch.com/research/neutrino-2/",
+  "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "summary": "Neutrino-2 是一款参数量约 260 亿的推理模型，通过量化将模型体积压缩至 4.8 GB，使其能够在资源受限的本地设备上运行。文章重点展示该模型在保持复杂推理能力与降低部署门槛之间的平衡。",
+  "tech_stack": [
+    "Large Language Model",
+    "Model Quantization",
+    "Local Inference",
+    "Reasoning Model"
+  ],
+  "problem_solved": "通过量化降低 26B 推理模型的显存和存储需求，使高性能本地推理可在消费级设备上实现。",
+  "why_valuable": "它为需要较强推理能力但硬件资源有限的用户提供了更现实的本地部署方案。",
+  "tags": [
+    "LLM",
+    "Quantization",
+    "Reasoning",
+    "Local AI",
+    "Edge AI"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-24T15:35:32.670903+00:00",
+  "updated_at": "2026-12-24T15:36:08.338398+00:00",
+  "published_to": []
+}

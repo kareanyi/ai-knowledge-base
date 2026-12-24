@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261224-013",
+  "source": "rss",
+  "source_url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+  "title": "Derek Lowe: A Clinical Trial Nightmare",
+  "summary": "文章围绕一次存在严重设计与解释问题的临床试验展开，讨论其中出现的异常结果、安慰剂效应及研究方法可能造成的误导。内容旨在通过具体案例说明随机对照试验在样本选择、终点设计和数据分析方面并非天然可靠，需要审慎核查。",
+  "tech_stack": [
+    "Randomized Controlled Trials",
+    "Clinical Trial Design",
+    "Placebo Effect",
+    "Statistical Analysis",
+    "Evidence-Based Medicine"
+  ],
+  "problem_solved": "揭示临床试验中异常或矛盾结果背后的方法学陷阱，帮助读者避免将表面统计显著性误读为可靠的医学证据。",
+  "why_valuable": "以直观案例连接试验设计、统计分析与临床解释，提升研究者、医生和医学读者评估临床证据质量的能力。",
+  "tags": [
+    "Clinical Trials",
+    "Placebo Effect",
+    "Randomization",
+    "Research Methods",
+    "Medical Statistics"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-24T15:35:17.748551+00:00",
+  "updated_at": "2026-12-24T15:36:08.338211+00:00",
+  "published_to": []
+}

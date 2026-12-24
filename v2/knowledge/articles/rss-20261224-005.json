@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261224-005",
+  "source": "rss",
+  "source_url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+  "title": "Meta Glasses Banned in the Netherlands",
+  "summary": "荷兰法院于 2026 年作出裁决，涉及在荷兰使用 Meta 智能眼镜是否被当地法律禁止或限制。该案例及其 Hacker News 讨论主要聚焦可穿戴设备、隐私保护、录像行为与科技产品合规之间的法律边界。",
+  "tech_stack": [
+    "Meta Smart Glasses",
+    "Augmented Reality",
+    "AI",
+    "Computer Vision",
+    "Wearable Technology"
+  ],
+  "problem_solved": "明确 Meta 智能眼镜在荷兰的使用限制，并探讨智能眼镜与当地隐私及公共空间法律之间的关系。",
+  "why_valuable": "该裁决为智能眼镜产品的市场准入、用户行为规范以及企业应对新兴隐私风险提供了重要法律参考。",
+  "tags": [
+    "Smart Glasses",
+    "Privacy",
+    "Wearable Tech",
+    "Legal Tech",
+    "AI Ethics"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-24T15:34:16.276029+00:00",
+  "updated_at": "2026-12-24T15:36:08.330189+00:00",
+  "published_to": []
+}

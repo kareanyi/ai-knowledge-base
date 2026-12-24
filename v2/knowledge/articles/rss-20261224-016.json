@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261224-016",
+  "source": "rss",
+  "source_url": "https://devin.ai/blog/neon-vs-opus",
+  "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "summary": "文章对比 Neon 与 Opus 两款 AI 模型或编程代理，重点考察基准测试无法反映的真实任务表现。内容旨在通过实践场景评测，揭示模型在代码开发中的实际能力差异。",
+  "tech_stack": [
+    "Neon",
+    "Claude Opus",
+    "AI Coding Agent",
+    "LLM Benchmarking"
+  ],
+  "problem_solved": "解决传统基准测试难以准确衡量模型真实编程能力与实际交付效果的问题。",
+  "why_valuable": "它为开发者和 AI 工具用户选择适合实际编码任务的模型提供更具参考价值的依据。",
+  "tags": [
+    "AI",
+    "LLM",
+    "Coding Agent",
+    "Benchmark",
+    "Model Comparison"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-24T15:35:47.262196+00:00",
+  "updated_at": "2026-12-24T15:36:08.338764+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261224-017",
+  "source": "rss",
+  "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+  "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+  "summary": "该文章介绍美国缉毒局（DEA）最终规则，该规则永久允许符合规定条件的医疗从业者通过远程医疗开具受管制药物处方。它扩大了远程医疗在处方药服务中的作用，同时仍受联邦监管及执业要求约束。",
+  "tech_stack": [
+    "Telehealth",
+    "Controlled Substance Prescribing",
+    "DEA Regulations",
+    "Digital Health",
+    "Healthcare"
+  ],
+  "problem_solved": "解决远程医疗从业者长期受到DEA临时性例外限制、无法稳定为患者开具受管制药物处方的问题。",
+  "why_valuable": "永久化相关规则可为患者和医疗提供者提供更明确、可持续的远程处方渠道，尤其改善获得专科医疗和持续用药支持的服务能力。",
+  "tags": [
+    "Telehealth",
+    "DEA",
+    "E-Prescribing",
+    "Regulation",
+    "Digital Health"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-24T15:35:53.262678+00:00",
+  "updated_at": "2026-12-24T15:36:08.338966+00:00",
+  "published_to": []
+}

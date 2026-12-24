@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261224-012",
+  "source": "rss",
+  "source_url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+  "title": "Samsung moves SmartThings API access behind paywall",
+  "summary": "文章讨论 Samsung 将 SmartThings API 访问权限置于付费墙之后对 Home Assistant 智能家居集成造成的影响。该变更可能影响现有集成、认证方式及用户对智能设备数据的访问，用户需要按照官方公告进行相应调整。",
+  "tech_stack": [
+    "SmartThings API",
+    "Home Assistant",
+    "Samsung SmartThings",
+    "OAuth",
+    "Smart Home"
+  ],
+  "problem_solved": "说明 SmartThings API 权限和收费政策变化对 Home Assistant 集成及用户配置工作的影响。",
+  "why_valuable": "帮助 Home Assistant 用户及时了解平台政策变化，评估兼容性风险并完成必要的迁移或配置调整。",
+  "tags": [
+    "SmartThings",
+    "Home Assistant",
+    "API",
+    "Paywall",
+    "Smart Home"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-24T15:35:05.710539+00:00",
+  "updated_at": "2026-12-24T15:36:08.338017+00:00",
+  "published_to": []
+}

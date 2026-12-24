@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261224-019",
+  "source": "rss",
+  "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "summary": "该 Show HN 项目持续跟踪 Hacker News 社区对多家 AI 实验室及其模型的舆论倾向，并尝试将讨论热度与情感变化可视化。项目可帮助研究人员、产品团队和观察者了解 AI 模型在开发者社区中的真实认知与讨论趋势。",
+  "tech_stack": [
+    "Hacker News API",
+    "Sentiment Analysis",
+    "Data Visualization",
+    "Python"
+  ],
+  "problem_solved": "解决 AI 实验室及其模型在 Hacker News 社区中的讨论热度与情感倾向缺乏集中、直观量化的问题。",
+  "why_valuable": "它把分散的用户讨论转化为可跟踪的公开舆论指标，为评估 AI 模型的开发者认知、关注度和社区反应提供参考。",
+  "tags": [
+    "AI",
+    "Sentiment Analysis",
+    "Hacker News",
+    "Data Visualization",
+    "LLM"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-24T15:36:07.100722+00:00",
+  "updated_at": "2026-12-24T15:36:08.339327+00:00",
+  "published_to": []
+}
