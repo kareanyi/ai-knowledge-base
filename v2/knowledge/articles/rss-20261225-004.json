@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261225-004",
+  "source": "rss",
+  "source_url": "https://github.com/cl3m/swift-native",
+  "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+  "summary": "Swift Native 是一个小型概念验证项目，尝试使用 Swift 构建可同时运行于 iOS 和 Android 的类 SwiftUI 应用。该框架基于 React Native 的 Fabric 渲染器实现跨平台 UI 与热重载，但目前距离完整的 SwiftUI 功能对等仍有较大差距，项目也未明确是否继续开发。",
+  "tech_stack": [
+    "Swift",
+    "SwiftUI",
+    "React Native",
+    "Fabric",
+    "Hot Reload"
+  ],
+  "problem_solved": "它探索通过共享 Swift 代码减少 iOS 与 Android 跨平台应用开发中的重复工作，同时提供类似 SwiftUI 的声明式界面和热重载体验。",
+  "why_valuable": "该 PoC 为利用 React Native 新架构实现 Swift 风格跨平台 UI 提供了有价值的实验路径，但当前成熟度和实用性有限。",
+  "tags": [
+    "Swift",
+    "Cross-Platform",
+    "Mobile Development",
+    "React Native",
+    "Hot Reload"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-25T15:35:23.997553+00:00",
+  "updated_at": "2026-12-25T15:37:21.852398+00:00",
+  "published_to": []
+}

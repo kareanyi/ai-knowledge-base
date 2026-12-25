@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261225-008",
+  "source": "rss",
+  "source_url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+  "title": "France suspends online fine payments after ANSSI confirms compromise",
+  "summary": "France suspended its ANTAI online traffic-fine payment service after the national cybersecurity agency ANSSI confirmed that the system had been compromised. The incident exposes a breach in a government e-payment portal handling citizens' identity, vehicle and payment data, and highlights the supply-chain and third-party risk in public-sector web platforms. The excerpt provides only the headline and links, so technical details of the intrusion are not stated.",
+  "tech_stack": [
+    "Government Web Portal",
+    "Online Payment Processing",
+    "Identity & Personal Data Systems",
+    "Cybersecurity Incident Response",
+    "Supply Chain Security"
+  ],
+  "problem_solved": "Documenting and raising awareness of a confirmed compromise of France's online traffic-fine payment platform, and the resulting suspension of that service to protect citizens' data.",
+  "why_valuable": "It shows how a single breach in a citizen-facing government payment system directly halts public services and creates regulatory, privacy and trust consequences (GDPR exposure).",
+  "tags": [
+    "Security",
+    "Cyberattack",
+    "Government IT",
+    "Data Breach",
+    "Online Payments"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-25T15:36:07.072083+00:00",
+  "updated_at": "2026-12-25T15:37:21.853030+00:00",
+  "published_to": []
+}

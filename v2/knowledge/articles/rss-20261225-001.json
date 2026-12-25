@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261225-001",
+  "source": "rss",
+  "source_url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "title": "Found a backdoor on my NixOS laptop",
+  "summary": "一位用户在 NixOS 笔记本电脑上发现了一个伪装成 Nix 更新服务的后门程序，表明攻击者已成功入侵其系统并植入隐蔽的恶意组件。该话题在 NixOS 社区论坛及 Hacker News 上引发讨论，重点在于系统被攻破的途径、恶意服务的伪装手法以及 NixOS 生态的安全检测与响应机制。",
+  "tech_stack": [
+    "NixOS",
+    "Nix Package Manager",
+    "Linux",
+    "systemd",
+    "Security/Malware Analysis"
+  ],
+  "problem_solved": "揭示了攻击者如何通过伪装成合法 Nix 更新服务的方式在 NixOS 系统上植入后门，并提醒用户关注该生态的供应链与主机安全风险。",
+  "why_valuable": "它为 NixOS 用户提供了真实入侵案例的警示，有助于理解不可变/声明式 Linux 配置的安全盲区并推动更完善的主机入侵检测与响应实践。",
+  "tags": [
+    "Security",
+    "NixOS",
+    "Backdoor",
+    "Malware",
+    "Linux"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-25T15:35:07.215110+00:00",
+  "updated_at": "2026-12-25T15:37:21.845617+00:00",
+  "published_to": []
+}

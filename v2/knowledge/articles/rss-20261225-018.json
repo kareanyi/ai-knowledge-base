@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261225-018",
+  "source": "rss",
+  "source_url": "https://nithinbekal.com/posts/ruby-4-1/",
+  "title": "What's New in Ruby 4.1",
+  "summary": "文章概述 Ruby 4.1 版本中的主要更新与特性变化，面向希望了解 Ruby 生态最新进展的开发者。由于输入仅包含标题、链接及社区讨论数据，未提供具体功能细节，因此无法确认版本中涉及的语法、运行时或标准库变更。",
+  "tech_stack": [
+    "Ruby"
+  ],
+  "problem_solved": "帮助 Ruby 开发者快速了解 4.1 版本带来的新功能、改进及可能影响。",
+  "why_valuable": "集中梳理版本更新可减少开发者查阅分散文档和发布说明的成本，并辅助评估升级影响。",
+  "tags": [
+    "Ruby",
+    "Release",
+    "Version Update",
+    "Programming"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-25T15:37:14.586501+00:00",
+  "updated_at": "2026-12-25T15:37:21.854337+00:00",
+  "published_to": []
+}

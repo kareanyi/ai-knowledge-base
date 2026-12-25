@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261225-002",
+  "source": "rss",
+  "source_url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+  "title": "Coinbase Hack – $80M+ Stolen",
+  "summary": "Coinbase确认其公司资金遭遇黑客攻击，损失金额超过8000万美元。该事件反映了加密货币交易平台在资金安全、权限控制和攻击防护方面面临的高风险。",
+  "tech_stack": [
+    "Cryptocurrency",
+    "Blockchain",
+    "Cybersecurity",
+    "Crypto Wallet"
+  ],
+  "problem_solved": "揭示并分析Coinbase公司资金被盗事件及其对加密货币交易平台安全的影响。",
+  "why_valuable": "该事件为交易平台和机构强化资金安全、访问控制及事件响应机制提供了重要警示。",
+  "tags": [
+    "Coinbase",
+    "Crypto Hack",
+    "Cybersecurity",
+    "Blockchain Security",
+    "Theft"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-25T15:35:11.829628+00:00",
+  "updated_at": "2026-12-25T15:37:21.845942+00:00",
+  "published_to": []
+}

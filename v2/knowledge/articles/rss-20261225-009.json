@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261225-009",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51048950",
+  "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+  "summary": "一位开发者发现 Bitbucket 在未发送邮件预警的情况下，删除了其多年未登录的个人项目仓库。Bitbucket 支持团队未能提供有效说明或帮助，凸显了长期未使用账户在云端代码托管服务上的数据丢失风险。",
+  "tech_stack": [
+    "Bitbucket",
+    "Git",
+    "Email"
+  ],
+  "problem_solved": "反映云端代码托管平台在账户长期闲置时删除仓库且缺乏通知与支持的问题。",
+  "why_valuable": "提醒开发者定期备份和迁移代码仓库，并审查托管服务的账户停用、数据保留及删除政策。",
+  "tags": [
+    "Bitbucket",
+    "Repository",
+    "DataLoss",
+    "CloudStorage",
+    "DeveloperTools"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-25T15:36:13.560974+00:00",
+  "updated_at": "2026-12-25T15:37:21.853171+00:00",
+  "published_to": []
+}

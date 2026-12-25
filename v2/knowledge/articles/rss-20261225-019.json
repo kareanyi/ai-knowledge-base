@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261225-019",
+  "source": "rss",
+  "source_url": "https://status.zerotier.com/posts/details/PEAUZTB",
+  "title": "Zerotier Data Security Incident",
+  "summary": "该内容涉及 ZeroTier 官方发布的一起数据安全事件公告，但提供的信息仅包含标题、状态页链接及 Hacker News 讨论数据。由于缺少事件正文，无法确认受影响的数据类型、攻击方式、影响范围和处置进展；相关社区讨论获得了一定关注。",
+  "tech_stack": [
+    "ZeroTier",
+    "Virtual Private Network",
+    "Overlay Networking",
+    "Network Security"
+  ],
+  "problem_solved": "ZeroTier 通过软件定义广域网和虚拟专网技术，在分布式节点之间建立加密通信连接。",
+  "why_valuable": "该事件具有参考价值，可帮助用户评估 ZeroTier 相关安全风险，并推动对集中式基础设施、访问控制和供应链安全的审查。",
+  "tags": [
+    "Security Incident",
+    "ZeroTier",
+    "Networking",
+    "VPN",
+    "Data Security"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-25T15:37:20.711484+00:00",
+  "updated_at": "2026-12-25T15:37:21.854421+00:00",
+  "published_to": []
+}

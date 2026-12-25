@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261225-015",
+  "source": "rss",
+  "source_url": "https://meetevenlab.vercel.app/",
+  "title": "Evenlab, a new color space",
+  "summary": "Evenlab 是一种新的颜色空间，旨在为数字设计、图像处理和显示应用提供更均匀、直观的色彩表示方式。项目通过在线文章和交互式网页介绍该颜色空间的概念、特性及潜在应用。",
+  "tech_stack": [
+    "Web",
+    "Color Science"
+  ],
+  "problem_solved": "解决现有颜色空间感知不均匀、渐变表现不自然以及颜色操作不够直观的问题。",
+  "why_valuable": "更均匀的颜色空间有助于提升色彩渐变、插值、调色和可视化的一致性，使设计师更容易预测颜色变化。",
+  "tags": [
+    "Color Space",
+    "Color Science",
+    "Digital Design",
+    "Visualization"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-25T15:36:55.792638+00:00",
+  "updated_at": "2026-12-25T15:37:21.854016+00:00",
+  "published_to": []
+}

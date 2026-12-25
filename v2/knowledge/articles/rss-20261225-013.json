@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261225-013",
+  "source": "rss",
+  "source_url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+  "title": "Trying Nuance Audio's Glasses",
+  "summary": "本文记录了作者体验 Nuance Audio 智能眼镜的过程，重点可能是其音频增强、声音处理与日常佩戴体验。现有材料仅包含标题、链接及 Hacker News 的互动数据，未提供文章正文，因此无法对具体功能表现或技术实现作出更深入判断。",
+  "tech_stack": [
+    "Smart Glasses",
+    "Beamforming Microphones",
+    "Noise Reduction",
+    "Open-ear Audio"
+  ],
+  "problem_solved": "通过将定向拾音、声音增强和开放式音频功能集成到眼镜中，帮助用户在嘈杂环境中更清晰地听到重要声音。",
+  "why_valuable": "它将助听与音频增强能力融入日常眼镜，可能为听力较弱或需要改善环境收音体验的用户提供更隐蔽、便捷的解决方案。",
+  "tags": [
+    "Smart Glasses",
+    "Audio",
+    "Hearing Aid",
+    "Assistive Technology",
+    "Hardware"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-25T15:36:38.855560+00:00",
+  "updated_at": "2026-12-25T15:37:21.853748+00:00",
+  "published_to": []
+}

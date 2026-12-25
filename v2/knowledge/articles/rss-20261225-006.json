@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261225-006",
+  "source": "rss",
+  "source_url": "https://grugbrain.dev/",
+  "title": "The Grug Brained Developer",
+  "summary": "《The Grug Brained Developer》倡导一种简单、务实、以理解问题本质为中心的软件工程观。作者强调开发者应减少对复杂框架、过度抽象和自动化工具的依赖，通过小型设计、清晰代码与持续判断来控制复杂度。",
+  "tech_stack": [
+    "JavaScript",
+    "TypeScript",
+    "Web Development",
+    "AI-assisted Coding",
+    "Software Architecture"
+  ],
+  "problem_solved": "针对软件工程中过度设计、工具依赖和代码复杂度不断膨胀的问题，提出以简单性与开发者基本功为核心的应对方法。",
+  "why_valuable": "它提醒开发者在追求开发速度和技术新颖性的同时，保留对系统行为、代码质量和长期维护成本的深入理解。",
+  "tags": [
+    "Software Engineering",
+    "Simplicity",
+    "AI Coding",
+    "Developer Experience",
+    "Complexity Management"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-25T15:35:53.575547+00:00",
+  "updated_at": "2026-12-25T15:37:21.852762+00:00",
+  "published_to": []
+}

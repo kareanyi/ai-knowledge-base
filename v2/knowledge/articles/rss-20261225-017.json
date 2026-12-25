@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261225-017",
+  "source": "rss",
+  "source_url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+  "title": "Anacron was backdoored, what now",
+  "summary": "文章分析了 Debian 的 anacron 软件包遭植入后门事件及其影响，讨论恶意代码的传播方式、发现过程和系统清理方案。文章进一步反思了软件供应链安全、官方软件包签名以及发布流程在此次事件中的有效性，并给出后续应对建议。",
+  "tech_stack": [
+    "Debian",
+    "Anacron",
+    "APT",
+    "dpkg",
+    "Cron"
+  ],
+  "problem_solved": "该事件暴露了受信任 Linux 软件包供应链可能通过恶意代码植入而被攻陷的风险，并推动开发者加强包验证、事件响应和系统加固措施。",
+  "why_valuable": "对软件维护者和系统管理员而言，文章提供了理解官方软件包后门事件、评估受影响系统并改进供应链安全实践的重要参考。",
+  "tags": [
+    "Security",
+    "Supply Chain",
+    "Backdoor",
+    "Debian",
+    "Linux"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-25T15:37:08.469838+00:00",
+  "updated_at": "2026-12-25T15:37:21.854245+00:00",
+  "published_to": []
+}

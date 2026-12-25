@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261225-014",
+  "source": "rss",
+  "source_url": "https://japan.kfc.co.jp/news_release/8208",
+  "title": "KFC Japan breach exposes up to 17.45M app accounts",
+  "summary": "肯德基日本宣布发生安全事件，泄露范围可能涉及最多约 1745 万个应用账户。现有内容仅提供官方公告、新闻讨论链接及社区互动数据，未披露具体攻击方式、受影响字段或修复细节。",
+  "tech_stack": [
+    "Mobile App",
+    "Account Database",
+    "Security Monitoring"
+  ],
+  "problem_solved": "识别并披露肯德基日本应用账户可能因安全入侵而大规模暴露的风险，以便受影响用户及时采取防护措施。",
+  "why_valuable": "事件凸显了大型消费品牌移动应用和账户系统的安全风险，并为类似平台的数据泄露防护与用户响应提供案例。",
+  "tags": [
+    "Security Breach",
+    "Mobile App",
+    "Data Exposure",
+    "Incident Response",
+    "Cybersecurity"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-25T15:36:43.863353+00:00",
+  "updated_at": "2026-12-25T15:37:21.853885+00:00",
+  "published_to": []
+}

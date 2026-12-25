@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261225-005",
+  "source": "rss",
+  "source_url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+  "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+  "summary": "该文章介绍 Ruby 4.1 的新特性与变化，并与 Ruby 4.0 和 Ruby 3.4 进行对比，旨在帮助开发者了解版本升级带来的差异。当前提供的内容仅包含标题、链接及基础元数据，未包含文章正文或具体技术变更。",
+  "tech_stack": [
+    "Ruby"
+  ],
+  "problem_solved": "帮助 Ruby 开发者快速了解不同版本之间的功能差异，并为升级和迁移决策提供参考。",
+  "why_valuable": "版本对比能够降低升级成本，并帮助开发者识别新功能、兼容性变化及潜在风险。",
+  "tags": [
+    "Ruby",
+    "Version-Upgrade",
+    "Release-Notes",
+    "Programming"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-25T15:35:29.411527+00:00",
+  "updated_at": "2026-12-25T15:37:21.852600+00:00",
+  "published_to": []
+}

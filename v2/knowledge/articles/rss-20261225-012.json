@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261225-012",
+  "source": "rss",
+  "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+  "title": "How Perplexity made sessions faster",
+  "summary": "该文章介绍 Perplexity 如何优化用户会话速度，重点可能涉及会话管理、请求处理与系统性能提升。提供的材料仅包含标题、链接及社区讨论元数据，未包含文章正文，因此无法准确判断其具体技术方案与实现细节。",
+  "tech_stack": [
+    "Perplexity"
+  ],
+  "problem_solved": "解决 Perplexity 会话响应延迟和整体使用体验较慢的问题。",
+  "why_valuable": "通过优化会话性能，可以提升用户交互效率、产品流畅度以及平台的可靠性。",
+  "tags": [
+    "Performance",
+    "Sessions",
+    "Optimization",
+    "Web",
+    "Engineering"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-25T15:36:29.874278+00:00",
+  "updated_at": "2026-12-25T15:37:21.853597+00:00",
+  "published_to": []
+}

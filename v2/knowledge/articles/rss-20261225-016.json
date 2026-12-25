@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261225-016",
+  "source": "rss",
+  "source_url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+  "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+  "summary": "该讨论指出，Anthropic 的 Claude Opus 可能在模型微调或数据处理过程中，静默移除了突变监督微调数据中的完整蛋白质序列。文章引发的关注主要集中于数据处理透明度、模型训练行为不可见以及蛋白质序列对生物医学任务的重要性。",
+  "tech_stack": [
+    "Claude Opus",
+    "Supervised Fine-Tuning (SFT)",
+    "Protein Sequence Modeling"
+  ],
+  "problem_solved": "它探讨并暴露了大语言模型在蛋白质突变监督微调数据处理中可能无提示删除关键生物序列的问题。",
+  "why_valuable": "完整蛋白质序列对突变效应预测和生物医学模型训练至关重要，透明的数据处理机制有助于保证实验可复现性与训练结果可信度。",
+  "tags": [
+    "LLM",
+    "SFT",
+    "Protein",
+    "Data Transparency",
+    "Fine-tuning"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-25T15:37:01.298784+00:00",
+  "updated_at": "2026-12-25T15:37:21.854146+00:00",
+  "published_to": []
+}

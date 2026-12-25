@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261225-011",
+  "source": "rss",
+  "source_url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+  "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+  "summary": "这篇《科学新闻》报道分析了孟加拉国麻疹疫情及超过1400名儿童死亡的背景，指出疫情的扩散与一系列公共卫生和治理失误有关。文章属于社会医学与公共卫生调查，重点在于疫苗接种、健康服务体系和政策执行方面的失败。",
+  "tech_stack": [],
+  "problem_solved": "揭示并解释孟加拉国麻疹疫情失控并造成大量儿童死亡的制度性与公共卫生原因。",
+  "why_valuable": "通过复盘疫情应对中的关键失误，为疫苗接种、疾病监测和公共卫生危机治理提供警示与经验。",
+  "tags": [
+    "Public Health",
+    "Measles",
+    "Epidemic",
+    "Vaccination",
+    "Bangladesh"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-25T15:36:24.916026+00:00",
+  "updated_at": "2026-12-25T15:37:21.853460+00:00",
+  "published_to": []
+}
