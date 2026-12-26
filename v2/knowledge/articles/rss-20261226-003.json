@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261226-003",
+  "source": "rss",
+  "source_url": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
+  "title": "How lab-made lightning is creating cleaner fertiliser",
+  "summary": "文章介绍了一种利用实验室制造的“闪电”生产肥料的新方法，以减少传统化肥生产对化石燃料的依赖。该技术通过人工等离子体将空气中的氮转化为可用于制造氮肥的化合物，从而提供更清洁的化肥生产路径。",
+  "tech_stack": [
+    "Plasma Technology",
+    "Artificial Lightning",
+    "Nitrogen Fixation",
+    "Clean Energy",
+    "Electrochemistry"
+  ],
+  "problem_solved": "它旨在降低氮肥生产对化石燃料的依赖及温室气体排放，同时提高清洁化肥的可持续生产可行性。",
+  "why_valuable": "如果技术能够规模化应用，将有助于满足全球粮食需求，并推动更低碳、更具韧性的化肥供应链。",
+  "tags": [
+    "Fertilizer",
+    "CleanEnergy",
+    "Plasma",
+    "Nitrogen",
+    "Sustainability"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-26T14:48:17.728644+00:00",
+  "updated_at": "2026-12-26T14:50:35.249131+00:00",
+  "published_to": []
+}

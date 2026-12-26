@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261226-004",
+  "source": "rss",
+  "source_url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+  "title": "Sale of Meta smart glasses banned in Netherlands",
+  "summary": "荷兰禁止销售 Meta 智能眼镜，核心争议集中在增强现实设备与人工智能带来的隐私、数据采集及监管风险。此次事件凸显了智能硬件进入欧洲市场时必须面对的合规要求，也反映出公众对可穿戴设备持续记录和识别环境信息的高度关注。",
+  "tech_stack": [
+    "Meta Smart Glasses",
+    "Artificial Intelligence",
+    "Augmented Reality",
+    "Computer Vision",
+    "Privacy Technology"
+  ],
+  "problem_solved": "该事件揭示并回应了智能眼镜在隐私保护、信息安全和市场监管方面面临的问题，通过销售禁令限制相关风险。",
+  "why_valuable": "它为 AI 可穿戴设备的隐私边界和欧洲技术监管提供了重要案例，有助于理解智能眼镜商业化所面临的合规挑战。",
+  "tags": [
+    "Smart Glasses",
+    "AI",
+    "Privacy",
+    "AR",
+    "Regulation"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-26T14:48:24.373474+00:00",
+  "updated_at": "2026-12-26T14:50:35.256008+00:00",
+  "published_to": []
+}

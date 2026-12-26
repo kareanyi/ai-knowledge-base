@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261226-013",
+  "source": "rss",
+  "source_url": "https://github.com/resarytrew/bookworm",
+  "title": "Bookworm is a 3D PDF reader",
+  "summary": "Bookworm 是一款开源的 3D PDF 阅读器，GitHub 仓库展示了其项目实现，并可通过 Hacker News 讨论页获取社区反馈。该项目主要探索将 PDF 文档以三维方式呈现和浏览。",
+  "tech_stack": [
+    "3D",
+    "PDF",
+    "GitHub"
+  ],
+  "problem_solved": "它解决了传统 PDF 阅读器仅支持二维页面显示、难以提供空间化沉浸式阅读体验的问题。",
+  "why_valuable": "3D 展示可为技术文档、工程图纸和空间化教育内容提供比传统二维 PDF 阅读器更直观且更具沉浸感的交互方式。",
+  "tags": [
+    "3D",
+    "PDF",
+    "Reader",
+    "Open Source",
+    "Visualization"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-26T14:49:49.066707+00:00",
+  "updated_at": "2026-12-26T14:50:35.257644+00:00",
+  "published_to": []
+}

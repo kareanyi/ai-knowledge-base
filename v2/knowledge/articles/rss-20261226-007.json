@@ -1,0 +1,24 @@
+{
+  "id": "rss-20261226-007",
+  "source": "rss",
+  "source_url": "https://namios.dev/#",
+  "title": "Simpler, Faster, Alternative to Nix",
+  "summary": "Namios 是一个定位为 Nix 替代方案的项目，主张以更简单、更快速的体验管理软件包、构建流程与开发环境。文章通过项目主页介绍其核心定位，并邀请读者参与讨论和反馈。",
+  "tech_stack": [
+    "Nix",
+    "Linux"
+  ],
+  "problem_solved": "它试图解决 Nix 配置复杂、学习成本高以及部分操作速度较慢的问题。",
+  "why_valuable": "如果能兑现简单与高效的设计目标，它可以降低可复现环境和软件包管理的使用门槛，并改善开发工作流效率。",
+  "tags": [
+    "Nix",
+    "Package Manager",
+    "DevOps",
+    "Developer Tools"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-26T14:48:43.767609+00:00",
+  "updated_at": "2026-12-26T14:50:35.256572+00:00",
+  "published_to": []
+}

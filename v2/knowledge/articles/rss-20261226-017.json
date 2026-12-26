@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261226-017",
+  "source": "rss",
+  "source_url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+  "title": "150 Years of the Telephone",
+  "summary": "该文章回顾电话技术诞生以来的 150 年发展历程，并结合 IEEE 的相关历史视角，探讨通信技术从早期有线电话到现代移动通信的演进。现有内容仅提供文章链接及 Hacker News 讨论数据，未包含正文细节。",
+  "tech_stack": [],
+  "problem_solved": "梳理电话与通信技术数百年的关键演进，帮助读者理解现代电信网络的形成背景。",
+  "why_valuable": "为学习通信工程史和了解 IEEE 贡献提供历史脉络，并有助于把握技术发展的长期脉络。",
+  "tags": [
+    "Telecommunications",
+    "History",
+    "IEEE",
+    "Telephone",
+    "Technology"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-26T14:50:20.188248+00:00",
+  "updated_at": "2026-12-26T14:50:35.258343+00:00",
+  "published_to": []
+}

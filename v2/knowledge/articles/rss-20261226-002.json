@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261226-002",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51061126",
+  "title": "Ask HN: Why are phone networks not compromised yet?",
+  "summary": "这是一则 Hacker News 上的提问帖（Ask HN），作者困惑于既然近年各类系统频繁被入侵，为什么传统的移动/固定电话网络却似乎仍未发生大规模安全事件。该帖引发了 13 条评论、18 点的社区讨论，内容主要涉及 SS7、 Diameter 等电信信令协议的脆弱性、SIM 卡劫持、运营商内部攻击以及电信网络相对封闭且受监管的特性。",
+  "tech_stack": [
+    "SS7",
+    "Diameter",
+    "SIP",
+    "SIM Card",
+    "Hacker News"
+  ],
+  "problem_solved": "试图解释在普遍黑客攻击浪潮下电信运营商网络为何较少被公开报道的重大安全入侵事件，并引发关于电信基础设施安全现状的讨论。",
+  "why_valuable": "揭示了公众对电信网络安全的认知盲区，提示旧式信令协议、SIM 交换与漫游互连等长期存在的结构性风险尚未转化为大规模公开事故。",
+  "tags": [
+    "Telecom Security",
+    "SS7",
+    "Hacker News",
+    "Discussion",
+    "Infrastructure"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-26T14:48:12.111249+00:00",
+  "updated_at": "2026-12-26T14:50:35.248952+00:00",
+  "published_to": []
+}

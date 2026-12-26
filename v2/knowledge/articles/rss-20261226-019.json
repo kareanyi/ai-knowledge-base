@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261226-019",
+  "source": "rss",
+  "source_url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+  "title": "I Built a Ruby Compiler",
+  "summary": "这是一篇关于从零实现 Ruby 编译器的系列文章，本次内容为第二部分，重点应包括编译器实现的设计思路、关键技术细节与阶段性成果。文章通过记录开发过程，展示 Ruby 语言如何被解析并转换为可执行代码，同时可能涉及性能、兼容性及后续优化等问题。",
+  "tech_stack": [
+    "Ruby",
+    "Compiler",
+    "Parser",
+    "Intermediate Representation",
+    "LLVM"
+  ],
+  "problem_solved": "探索如何实现一个能够解析并编译 Ruby 程序、从而深入理解语言执行机制和编译器工具链的自制编译器。",
+  "why_valuable": "自制编译器项目兼具语言研究与工程实践价值，能够帮助开发者理解 Ruby 的语义、编译流程以及实现高级语言工具链的挑战。",
+  "tags": [
+    "Ruby",
+    "Compiler",
+    "Language Implementation",
+    "Parsing",
+    "LLVM"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-26T14:50:33.794909+00:00",
+  "updated_at": "2026-12-26T14:50:35.258745+00:00",
+  "published_to": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261226-018",
+  "source": "rss",
+  "source_url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+  "title": "End of an Era",
+  "summary": "这是一篇发布于 High Caffeine Content 博客的评论性文章《End of an Era》，在 Hacker News 上获得了 676 分与 578 条评论的热度，表明其对某个正在终结的「时代」做出了有争议的判断。文章大概率围绕当前技术/AI 产业格局的重大转折点展开讨论，并因此引发社区激烈争论。",
+  "tech_stack": [
+    "Markdown",
+    "Static Blog",
+    "Hacker News"
+  ],
+  "problem_solved": "针对行业正在发生的重大范式转变（如生成式 AI 取代既有软件范式）给出作者个人的判断与论述，帮助读者梳理变化脉络并形成自己的立场。",
+  "why_valuable": "高热度与高评论量说明文章提供了有参考价值且非共识的观点，能促使从业者重新审视既有假设与战略选择。",
+  "tags": [
+    "AI",
+    "Industry Analysis",
+    "Opinion",
+    "Tech Shift",
+    "Hacker News"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-26T14:50:26.988148+00:00",
+  "updated_at": "2026-12-26T14:50:35.258538+00:00",
+  "published_to": []
+}

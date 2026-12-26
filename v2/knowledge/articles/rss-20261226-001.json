@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261226-001",
+  "source": "rss",
+  "source_url": "https://100toolkit.com/blog/kh101-finland/",
+  "title": "One Flipped Bit Sent Russian Missile into Finland",
+  "summary": "文章讲述了一起因单个位翻转而可能误导导弹飞向芬兰的案例，重点分析软硬件错误、系统可靠性与核威慑体系中的连锁风险。内容旨在说明看似微小的数字故障也可能造成严重的军事和地缘政治后果。",
+  "tech_stack": [
+    "Embedded Systems",
+    "Digital Electronics",
+    "Computer Architecture",
+    "Missile Guidance"
+  ],
+  "problem_solved": "揭示数字系统中的单比特错误如何触发严重故障，并借此说明复杂安全关键系统对冗余、容错和验证机制的迫切需求。",
+  "why_valuable": "该案例为航空航天、军工及其他高可靠性系统提供了直观的容错设计警示，也展示了技术故障可能演变为国际事件。",
+  "tags": [
+    "Bit Flip",
+    "Embedded Systems",
+    "Fault Tolerance",
+    "Missile Guidance",
+    "System Reliability"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-26T14:48:05.638578+00:00",
+  "updated_at": "2026-12-26T14:50:35.248677+00:00",
+  "published_to": []
+}

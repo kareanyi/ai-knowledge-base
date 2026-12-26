@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261226-011",
+  "source": "rss",
+  "source_url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+  "title": "Glibc cbrt is not monotonic",
+  "summary": "文章探讨 glibc 中 cbrt（立方根）函数出现非单调行为的问题，即某些相邻输入的输出可能反而随输入增大而减小。该缺陷可能影响依赖数学库进行数值计算和边界判断的程序。",
+  "tech_stack": [
+    "C",
+    "glibc",
+    "POSIX Math Library",
+    "IEEE 754"
+  ],
+  "problem_solved": "揭示并分析了 glibc cbrt 函数违反数学上立方根应随输入单调递增这一性质的问题及其潜在影响。",
+  "why_valuable": "它暴露了广泛使用的 C 数学库中的数值正确性缺陷，对依赖 cbrt 结果进行算法决策和边界处理的开发者尤其重要。",
+  "tags": [
+    "glibc",
+    "cbrt",
+    "Floating-Point",
+    "Numerical-Analysis",
+    "Bug"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-26T14:49:23.729516+00:00",
+  "updated_at": "2026-12-26T14:50:35.257295+00:00",
+  "published_to": []
+}

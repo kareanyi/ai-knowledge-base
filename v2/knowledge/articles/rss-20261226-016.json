@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261226-016",
+  "source": "rss",
+  "source_url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+  "title": "Thin NbP wires outperform copper in computer chips",
+  "summary": "文章介绍了超薄 NbP（磷化铌）互连线在计算机芯片中相较于铜导线的性能优势。更薄的线宽有助于降低互连电阻和功耗，同时提升芯片集成密度与信号传输效率；不过，所给内容未包含具体实验数据、制程兼容性和量产可行性分析。",
+  "tech_stack": [
+    "NbP",
+    "Semiconductors",
+    "Thin-film Interconnects",
+    "Chip Fabrication"
+  ],
+  "problem_solved": "解决先进芯片中铜互连线在尺寸微缩后电阻升高、可靠性下降及功耗增加的问题。",
+  "why_valuable": "如果超薄 NbP 导线能在现有半导体制造流程中实现稳定量产，将有助于降低芯片互连损耗并支持更小尺寸、更高性能的器件。",
+  "tags": [
+    "Semiconductor",
+    "NbP",
+    "Interconnect",
+    "Chip Scaling",
+    "Materials"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-26T14:50:13.765365+00:00",
+  "updated_at": "2026-12-26T14:50:35.258179+00:00",
+  "published_to": []
+}

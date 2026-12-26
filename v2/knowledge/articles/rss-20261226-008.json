@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261226-008",
+  "source": "rss",
+  "source_url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+  "title": "Lost our home in Georgia to eminent domain for a data center",
+  "summary": "文章讲述房主在佐治亚州因数据中心建设而被征收房屋的遭遇，揭示大型基础设施项目如何使用征收权并对社区居民造成重大影响。相关 Hacker News 讨论聚焦数据中心的土地需求、地方政府决策以及居民权益争议。",
+  "tech_stack": [
+    "Data Centers",
+    "Cloud Infrastructure"
+  ],
+  "problem_solved": "该内容探讨数据中心扩张与土地征收之间的冲突，并引发对基础设施项目审批和社区利益的讨论。",
+  "why_valuable": "它让读者直观看到数据中心快速建设背后鲜为人知的土地征收、社区影响与治理代价。",
+  "tags": [
+    "Data Center",
+    "Eminent Domain",
+    "Infrastructure",
+    "Housing",
+    "Georgia"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-26T14:48:53.067504+00:00",
+  "updated_at": "2026-12-26T14:50:35.256747+00:00",
+  "published_to": []
+}

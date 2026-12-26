@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261226-009",
+  "source": "rss",
+  "source_url": "https://mossward.li/articles/a-year-of-grapheneos/",
+  "title": "A Year of GrapheneOS",
+  "summary": "文章回顾了 GrapheneOS 投入使用一年以来的发展与体验，重点可能涵盖其移动端安全加固、隐私保护、系统更新及实际可用性。它展示了这款以 Android 安全和去 Google 化为核心的操作系统如何应对主流移动平台中的隐私与供应链风险。",
+  "tech_stack": [
+    "GrapheneOS",
+    "Android",
+    "Linux",
+    "Pixel",
+    "SELinux"
+  ],
+  "problem_solved": "GrapheneOS 通过强化系统隔离、减少预装追踪组件并提供更透明的隐私控制，降低 Android 设备面临的隐私泄露与安全攻击风险。",
+  "why_valuable": "它为重视安全、隐私和用户自主权，同时仍需要现代 Android 应用生态的用户提供了可信且可日常使用的替代方案。",
+  "tags": [
+    "GrapheneOS",
+    "Android",
+    "Privacy",
+    "Security",
+    "Mobile"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-26T14:49:05.362912+00:00",
+  "updated_at": "2026-12-26T14:50:35.256942+00:00",
+  "published_to": []
+}

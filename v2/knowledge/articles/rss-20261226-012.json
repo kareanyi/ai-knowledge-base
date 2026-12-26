@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261226-012",
+  "source": "rss",
+  "source_url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+  "title": "Happy Eyeballs v3 in Firefox",
+  "summary": "该 IETF 演讲介绍了 Happy Eyeballs v3 在 Firefox 中的实现与相关设计。该机制通过并行尝试不同网络地址族或连接路径，减少双栈环境下建立连接时的等待时间，并提升网页访问速度和可用性。",
+  "tech_stack": [
+    "Firefox",
+    "TCP/IP",
+    "QUIC",
+    "DNS",
+    "IETF"
+  ],
+  "problem_solved": "解决 IPv4 与 IPv6 双栈环境中因串行回退或地址排序不当导致连接建立延迟高、偶发连接失败的问题。",
+  "why_valuable": "它能显著缩短浏览器初始化连接的耗时，并改善复杂网络、IPv6 部署不完整及跨运营商场景下的用户体验。",
+  "tags": [
+    "Networking",
+    "Happy Eyeballs",
+    "IPv6",
+    "Firefox",
+    "QUIC"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-26T14:49:42.838210+00:00",
+  "updated_at": "2026-12-26T14:50:35.257479+00:00",
+  "published_to": []
+}
