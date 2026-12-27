@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261227-001",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51073954",
+  "title": "Ask HN: What software is made by humans?",
+  "summary": "该 Hacker News 讨论试图寻找完全未受 AI 辅助开发的软件。作者指出，现有清单通常只关注产品是否集成 AI 功能，却忽略了其 GitHub 仓库中可能存在 AGENTS.md、AI 生成提交或其他 LLM 协作痕迹。",
+  "tech_stack": [
+    "GitHub",
+    "LLM",
+    "AI-assisted Development"
+  ],
+  "problem_solved": "探讨如何识别和区分完全由人类开发与实际使用 AI 辅助开发的软件项目。",
+  "why_valuable": "它揭示了软件项目中 AI 使用披露不足的问题，并为评估代码来源、开发者实践及项目透明度提供参考。",
+  "tags": [
+    "AI",
+    "Software Development",
+    "LLM",
+    "GitHub",
+    "Provenance"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-27T15:12:54.132745+00:00",
+  "updated_at": "2026-12-27T15:14:50.630772+00:00",
+  "published_to": []
+}

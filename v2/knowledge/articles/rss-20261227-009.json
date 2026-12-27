@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261227-009",
+  "source": "rss",
+  "source_url": "https://www.nippon.com/en/articles/-/58275",
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "summary": "日本将“gyurareru”选为年度词汇，用来描述因人工智能普及而失去工作的现象。这个词反映了 AI 引发就业替代和职业焦虑的社会讨论，也折射出自动化转型对劳动力市场的深远影响。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Workforce Automation",
+    "Generative AI"
+  ],
+  "problem_solved": "文章通过一个年度流行词揭示 AI 导致的就业替代风险，并引发公众对技术冲击下职业安全与转型问题的关注。",
+  "why_valuable": "它以简洁、直观的语言呈现 AI 普及正在成为现实社会议题，推动人们思考就业保障、技能升级和负责任的技术应用。",
+  "tags": [
+    "AI",
+    "Automation",
+    "Employment",
+    "Society",
+    "Japan"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-27T15:13:47.909895+00:00",
+  "updated_at": "2026-12-27T15:14:50.638845+00:00",
+  "published_to": []
+}

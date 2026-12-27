@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261227-005",
+  "source": "rss",
+  "source_url": "https://eprint.iacr.org/2026/3595",
+  "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+  "summary": "该论文提出针对 SHA-512 的新型碰撞攻击，并展示了可在 37 步和 38 步内构造实际碰撞的新方法。它代表了对 SHA-512 抗碰撞安全性的进一步分析，但具体实现细节、性能表现与攻击影响仍需结合论文全文评估。",
+  "tech_stack": [
+    "SHA-512",
+    "Collision Attack",
+    "Differential Cryptanalysis",
+    "Cryptographic Hash Functions"
+  ],
+  "problem_solved": "研究如何以更少计算步骤构造 SHA-512 碰撞，从而评估该哈希函数在现实攻击下的抗碰撞安全性。",
+  "why_valuable": "更高效的 SHA-512 碰撞攻击可用于评估数字签名、证书、完整性校验及区块链等依赖其抗碰撞能力的系统安全风险。",
+  "tags": [
+    "Cryptography",
+    "SHA-512",
+    "Collision Attack",
+    "Hash Security",
+    "Cryptanalysis"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-27T15:13:18.716906+00:00",
+  "updated_at": "2026-12-27T15:14:50.638067+00:00",
+  "published_to": []
+}

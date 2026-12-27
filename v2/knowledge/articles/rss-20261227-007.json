@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261227-007",
+  "source": "rss",
+  "source_url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "title": "Asahi Linux Progress Linux 7.4",
+  "summary": "这是一份关于 Asahi Linux 推进 Linux 7.4 内核适配工作的阶段性进展报告。文章重点展示该项目在 Apple Silicon 设备支持、底层驱动与内核兼容性方面取得的进展，并汇总了社区反馈。",
+  "tech_stack": [
+    "Linux Kernel",
+    "Asahi Linux",
+    "ARM64",
+    "Linux 7.4"
+  ],
+  "problem_solved": "推动 Linux 7.4 对 Apple Silicon 硬件及相关设备特性的支持，缩小其与主流桌面 Linux 内核之间的兼容性差距。",
+  "why_valuable": "持续的内核适配工作能够提升 Apple Silicon 设备运行 Linux 的稳定性与硬件利用率，并推动开源社区对现代 ARM 平台的支持。",
+  "tags": [
+    "Linux",
+    "Apple Silicon",
+    "Kernel",
+    "ARM64",
+    "Open Source"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-27T15:13:38.032667+00:00",
+  "updated_at": "2026-12-27T15:14:50.638466+00:00",
+  "published_to": []
+}

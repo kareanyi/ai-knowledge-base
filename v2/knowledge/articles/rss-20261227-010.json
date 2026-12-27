@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261227-010",
+  "source": "rss",
+  "source_url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+  "title": "Dav1d 1.6.0 Concorde",
+  "summary": "Dav1d 1.6.0“Concorde”是一次面向 AV1 解码器的版本发布公告。该项目专注于高效解码 AV1 视频，而文章还汇集了 Hacker News 上开发者社区的讨论与反馈。",
+  "tech_stack": [
+    "Rust",
+    "AV1",
+    "FFmpeg",
+    "VideoLAN"
+  ],
+  "problem_solved": "通过高效实现 AV1 视频解码，帮助播放器和媒体工具链处理采用 AV1 标准编码的视频内容。",
+  "why_valuable": "Dav1d 的性能与兼容性直接影响 AV1 内容的播放效率、媒体处理速度和跨平台体验。",
+  "tags": [
+    "AV1",
+    "Video Decoding",
+    "Rust",
+    "Open Source",
+    "Codec"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-27T15:13:52.974044+00:00",
+  "updated_at": "2026-12-27T15:14:50.639046+00:00",
+  "published_to": []
+}

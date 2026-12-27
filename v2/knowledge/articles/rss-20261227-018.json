@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261227-018",
+  "source": "rss",
+  "source_url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+  "title": "Neural nets, fluids and splats on a 1988 console [video]",
+  "summary": "该项目展示了如何让神经网络、流体模拟与高斯泼溅（splatting）等现代图形与 AI 技术运行在 1988 年的游戏主机上，重点应是极限性能优化与软硬件兼容性探索。现有信息仅包含视频标题及链接，未提供具体实现细节、硬件型号或源码说明。",
+  "tech_stack": [
+    "Neural Networks",
+    "Fluid Simulation",
+    "Splatting",
+    "1988 Game Console",
+    "Performance Optimization"
+  ],
+  "problem_solved": "它探索了在资源极其有限的复古游戏主机上实现现代神经网络与实时视觉模拟的方法。",
+  "why_valuable": "该实验体现了对算力、内存和图形管线约束的深度优化，对复古硬件编程、端侧推理和实时图形研究都有参考价值。",
+  "tags": [
+    "Retro Computing",
+    "Neural Networks",
+    "Fluid Simulation",
+    "Graphics",
+    "Optimization"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-27T15:14:38.572832+00:00",
+  "updated_at": "2026-12-27T15:14:50.640637+00:00",
+  "published_to": []
+}

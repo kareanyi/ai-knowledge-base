@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261227-013",
+  "source": "rss",
+  "source_url": "https://tianxingwu.github.io/pages/WorldFlow/",
+  "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+  "summary": "WorldFlow 是一个面向大规模文本到视频生成的研究项目，核心是在学习到的视频表示空间中完成生成，而非直接预测原始视频像素。该方法旨在提升视频生成的可扩展性、训练效率与输出质量，项目页面同时提供了论文内容和社区讨论入口。",
+  "tech_stack": [
+    "Flow Matching",
+    "Text-to-Video",
+    "Latent Video Representation",
+    "Diffusion Models",
+    "Deep Learning"
+  ],
+  "problem_solved": "它通过在紧凑的视频表示空间中生成内容，降低大规模文本到视频模型的计算与训练成本，同时改善视频质量和生成效率。",
+  "why_valuable": "表示空间生成有望让文本到视频系统具备更高的可扩展性，使更大规模、更高质量的视频模型成为可能。",
+  "tags": [
+    "Text-to-Video",
+    "Video Generation",
+    "Flow Matching",
+    "Representation Learning",
+    "Generative AI"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-27T15:14:09.303795+00:00",
+  "updated_at": "2026-12-27T15:14:50.639660+00:00",
+  "published_to": []
+}

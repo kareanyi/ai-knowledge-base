@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261227-019",
+  "source": "rss",
+  "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "summary": "Epoch AI 分析了高性能开放模型与前沿闭源模型之间能力差距的变化，指出前沿级 AI 能力约在 11 个月后便可在笔记本电脑-sized 的开放模型中实现。内容侧重于追踪开放权重模型在能力扩散和前沿 AI 普及速度上的进展。",
+  "tech_stack": [
+    "Open-weight Models",
+    "Frontier AI",
+    "AI Performance Benchmarks",
+    "Local Inference"
+  ],
+  "problem_solved": "衡量并揭示前沿 AI 能力从闭源前沿模型向可由笔记本运行的开放模型扩散所需的时间。",
+  "why_valuable": "这一时间差为判断开放模型的追赶速度、算力与部署门槛变化，以及 AI 能力商品化和普及趋势提供了重要参考。",
+  "tags": [
+    "Open Models",
+    "Frontier AI",
+    "Benchmarking",
+    "Local AI",
+    "AI Trends"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-27T15:14:44.272124+00:00",
+  "updated_at": "2026-12-27T15:14:50.640820+00:00",
+  "published_to": []
+}

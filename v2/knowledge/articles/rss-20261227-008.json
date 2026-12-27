@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261227-008",
+  "source": "rss",
+  "source_url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+  "title": "Full Birch and Swinnerton-Dyer Conjecture",
+  "summary": "该内容指向 OpenAI 数学仓库中的一篇关于有理数域上椭圆曲线强 Birch 和 Swinnerton-Dyer（BSD）猜想的预印本。强 BSD 猜想试图统一描述椭圆曲线的多个核心不变量，包括其有理点群、解析秩、导数值以及 L 函数行为，并寻求相关数学工具之间的精确对应关系。",
+  "tech_stack": [
+    "Mathematics",
+    "Elliptic Curves",
+    "Number Theory",
+    "Algebraic Geometry",
+    "LaTeX"
+  ],
+  "problem_solved": "该研究旨在推进并形式化有理数域上椭圆曲线强 BSD 猜想的证明，连接其算术性质与 L 函数等解析性质。",
+  "why_valuable": "强 BSD 猜想是现代数论中的核心问题，其进展可为理解椭圆曲线的有理点、L 函数以及算术与几何之间的深刻联系提供重要依据。",
+  "tags": [
+    "Mathematics",
+    "Elliptic Curves",
+    "BSD Conjecture",
+    "Number Theory",
+    "OpenAI Math"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-27T15:13:43.317477+00:00",
+  "updated_at": "2026-12-27T15:14:50.638658+00:00",
+  "published_to": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261227-011",
+  "source": "rss",
+  "source_url": "https://stryker-mutator.io/docs/",
+  "title": "Stryker – What is mutation testing?",
+  "summary": "Stryker 是一个用于 JavaScript 和 TypeScript 项目的变异测试工具，通过向源代码注入微小的逻辑错误，检查现有测试能否有效发现这些缺陷。文章介绍了变异测试的概念、Stryker 的使用方法及相关文档，帮助开发者评估测试套件的质量与覆盖率。",
+  "tech_stack": [
+    "Stryker",
+    "JavaScript",
+    "TypeScript",
+    "Node.js"
+  ],
+  "problem_solved": "解决传统代码覆盖率无法准确衡量测试套件质量、难以发现测试断言薄弱或无效的问题。",
+  "why_valuable": "通过模拟实际代码变更并验证测试是否能捕获问题，Stryker 能帮助团队识别测试盲区并提升软件可靠性。",
+  "tags": [
+    "Mutation Testing",
+    "Testing",
+    "JavaScript",
+    "TypeScript",
+    "Code Quality"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-27T15:13:56.759152+00:00",
+  "updated_at": "2026-12-27T15:14:50.639237+00:00",
+  "published_to": []
+}

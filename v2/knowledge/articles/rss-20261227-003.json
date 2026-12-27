@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261227-003",
+  "source": "rss",
+  "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "summary": "文章分析了英伟达 AI 芯片制造对全球 EUV 光刻产能的占用情况，指出其占比已从 2023 年的约 1% 上升至 6%–9%。这表明生成式 AI 与高性能计算芯片的快速扩张正显著影响先进半导体制造资源的供需关系。",
+  "tech_stack": [
+    "NVIDIA AI Chips",
+    "EUV Lithography",
+    "Semiconductor Manufacturing",
+    "Advanced Packaging"
+  ],
+  "problem_solved": "量化英伟达 AI 芯片需求对全球极紫外光刻产能的影响，揭示 AI 产业扩张带来的制造资源约束。",
+  "why_valuable": "该指标可用于评估 AI 硬件供应链瓶颈、晶圆制造产能压力以及英伟达扩产对全球半导体产业格局的影响。",
+  "tags": [
+    "AI Chips",
+    "EUV",
+    "Semiconductors",
+    "Manufacturing",
+    "Supply Chain"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-27T15:13:06.302968+00:00",
+  "updated_at": "2026-12-27T15:14:50.631169+00:00",
+  "published_to": []
+}

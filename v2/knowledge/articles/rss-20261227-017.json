@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261227-017",
+  "source": "rss",
+  "source_url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+  "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+  "summary": "该 MIT Media Lab 项目研究如何在任意形状区域内生成互不重叠的程序化花卉图案。它将图案造型、空间布局与边界约束结合，以实现复杂且自然的装饰性填充效果。",
+  "tech_stack": [
+    "Procedural Generation",
+    "Computational Geometry",
+    "Constraint Solving",
+    "Non-Overlapping Layout",
+    "Shape Filling"
+  ],
+  "problem_solved": "解决在任意轮廓内自动生成无重叠、尺度协调且符合边界约束的花卉装饰图案的问题。",
+  "why_valuable": "该方法可简化复杂装饰图案的自动化设计，并应用于艺术创作、纹理生成、界面美化和个性化视觉设计。",
+  "tags": [
+    "Procedural Art",
+    "Computational Geometry",
+    "Floral Patterns",
+    "Shape Filling",
+    "Creative Computing"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-27T15:14:34.036510+00:00",
+  "updated_at": "2026-12-27T15:14:50.640446+00:00",
+  "published_to": []
+}

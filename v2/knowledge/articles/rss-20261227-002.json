@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261227-002",
+  "source": "rss",
+  "source_url": "https://tinyapps.org/",
+  "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+  "summary": "Tinyapps.org 是一个收集整理体积小于 1.44MB（即一张软盘容量）的微型软件目录，涵盖适用于 Windows 和 macOS 的各类轻量级实用工具。其核心价值在于用极小的磁盘占用空间提供日常所需的基本功能，呼应了软盘时代「软件必须小巧」的设计传统。",
+  "tech_stack": [
+    "HTML",
+    "JavaScript",
+    "Static Site",
+    "Windows",
+    "macOS"
+  ],
+  "problem_solved": "为需要极小体积、免安装、可通过 U 盘或软盘随身携带的基础工具的用户提供发现与下载渠道。",
+  "why_valuable": "在软件体积膨胀、隐私追踪与依赖繁多的今天，这类轻量级、便携、无追踪的替代品对重视隐私和磁盘空间的用户特别有吸引力。",
+  "tags": [
+    "Tiny Software",
+    "Portable Apps",
+    "Retro Computing",
+    "Privacy",
+    "Utilities"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-27T15:13:01.626147+00:00",
+  "updated_at": "2026-12-27T15:14:50.631025+00:00",
+  "published_to": []
+}

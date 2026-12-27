@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261227-020",
+  "source": "rss",
+  "source_url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+  "title": "The bitter lesson of biology: Compute doesn’t always win",
+  "summary": "文章讨论生物学研究中“算力并不总能解决一切”的观点，提示研究者不能仅依赖计算规模的增长，而应重视问题本身的机制与建模方法。当前输入仅包含标题、链接及 Hacker News 讨论数据，未提供正文，因此无法进一步判断作者提出的具体论据和结论。",
+  "tech_stack": [],
+  "problem_solved": "纠正将研究进展简单归因于算力增长的倾向，并引导关注生物学问题中机制、算法与数据质量的重要性。",
+  "why_valuable": "它促使读者重新审视计算资源与科学洞察之间的关系，避免把更庞大的计算规模误认为更可靠的生物学发现。",
+  "tags": [
+    "Biology",
+    "Computing",
+    "Scientific Discovery",
+    "Research Methods"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-27T15:14:49.762129+00:00",
+  "updated_at": "2026-12-27T15:14:50.641005+00:00",
+  "published_to": []
+}

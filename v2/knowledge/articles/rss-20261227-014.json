@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261227-014",
+  "source": "rss",
+  "source_url": "https://dither-lang.netlify.app/",
+  "title": "Dither is a programming language for creative coding",
+  "summary": "Dither 是一门面向创意编程的编程语言，旨在为数字艺术、视觉实验和交互式图形创作提供更专门的开发方式。该项目通过网页提供语言及相关工具，使创作者能够以编程方式探索视觉表现与生成式效果。",
+  "tech_stack": [
+    "Dither",
+    "Creative Coding",
+    "Web"
+  ],
+  "problem_solved": "降低视觉艺术与创意图形编程的表达门槛，让开发者能够通过代码更直接地创建数字视觉作品。",
+  "why_valuable": "它将传统编程能力与视觉创作场景结合，可用于快速制作艺术效果、交互项目和可复用的图形程序。",
+  "tags": [
+    "Creative Coding",
+    "Programming Language",
+    "Generative Art",
+    "Visual Programming",
+    "Digital Art"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-27T15:14:15.428925+00:00",
+  "updated_at": "2026-12-27T15:14:50.639854+00:00",
+  "published_to": []
+}
