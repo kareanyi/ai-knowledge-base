@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261228-014",
+  "source": "rss",
+  "source_url": "https://www.nethack.org/common/index.html",
+  "title": "NetHack 5.0.1",
+  "summary": "NetHack 5.0.1 版本发布公告，介绍了游戏相关更新，并提供官方文章及 Hacker News 讨论链接。该版本更新自 NetHack 长期维护的经典文字地牢角色扮演与 roguelike 游戏项目。",
+  "tech_stack": [
+    "C",
+    "Text-based Interface",
+    "Rogue-like Game Engine"
+  ],
+  "problem_solved": "通过发布 NetHack 5.0.1 修复和更新经典 roguelike 游戏，为玩家提供更稳定、可持续维护的游戏体验。",
+  "why_valuable": "它推动经典开源 roguelike 游戏的维护与演进，同时为深度游戏玩家和开发者提供重要的版本变化参考。",
+  "tags": [
+    "NetHack",
+    "Roguelike",
+    "Game",
+    "Open Source",
+    "Release"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-28T18:48:17.706290+00:00",
+  "updated_at": "2026-12-28T18:48:46.495416+00:00",
+  "published_to": []
+}

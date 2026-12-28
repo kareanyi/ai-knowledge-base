@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261228-006",
+  "source": "rss",
+  "source_url": "https://www.openssh.org/releasenotes.html",
+  "title": "OpenSSH 10.7",
+  "summary": "该内容指向 OpenSSH 10.7 的官方发行说明页面，用于发布该版本的变更与修复信息。当前输入仅包含版本标题、官方链接及 Hacker News 讨论元数据，未提供具体更新内容，因此无法确认新功能、安全修复或兼容性变化。",
+  "tech_stack": [
+    "OpenSSH",
+    "SSH",
+    "C",
+    "Unix/Linux"
+  ],
+  "problem_solved": "维护并发布 OpenSSH 10.7 版本的更新说明，帮助用户了解软件变更、修复情况与升级影响。",
+  "why_valuable": "官方发行说明是评估 OpenSSH 升级安全性、稳定性与兼容性的重要依据。",
+  "tags": [
+    "OpenSSH",
+    "SSH",
+    "Security",
+    "Release Notes"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:36.772242+00:00",
+  "updated_at": "2026-12-28T18:48:46.494497+00:00",
+  "published_to": []
+}

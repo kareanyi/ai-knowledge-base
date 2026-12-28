@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261228-011",
+  "source": "rss",
+  "source_url": "https://twitter.com/centendwiz/status/2137249654743941211",
+  "title": "Anthropic is stealing researchers' work and banning their accounts?",
+  "summary": "该内容围绕一项针对 Anthropic 的指控展开，声称该公司可能不当使用研究人员的成果，并通过封禁账号压制相关讨论。原始信息仅包含推文链接及 Hacker News 的讨论数据，具体证据、事件背景和 Anthropic 的回应尚未提供，因此目前只能视为尚未证实的公开争议。",
+  "tech_stack": [
+    "Anthropic Claude",
+    "Twitter",
+    "Hacker News"
+  ],
+  "problem_solved": "文章讨论 AI 企业在研究成果归属、学术诚信、账号治理和研究者表达权方面可能产生的问题。",
+  "why_valuable": "该争议有助于审视大型 AI 公司与外部研究者之间的利益分配、贡献署名及平台审查机制，并推动建立更透明的研究合作与申诉制度。",
+  "tags": [
+    "AI",
+    "Anthropic",
+    "Research Ethics",
+    "Account Moderation",
+    "Intellectual Property"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-28T18:48:01.529949+00:00",
+  "updated_at": "2026-12-28T18:48:46.495085+00:00",
+  "published_to": []
+}

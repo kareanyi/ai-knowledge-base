@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261228-018",
+  "source": "rss",
+  "source_url": "https://it.arizona.edu/incident",
+  "title": "University of Arizona Systems Down After Cybersecurity Incident",
+  "summary": "亚利桑那大学因网络安全事件导致其信息系统不可用，官方案-incident页面用于发布事件进展和恢复信息。该内容提供了事件链接及社区讨论入口，但未披露具体的攻击方式、受影响系统或数据情况。",
+  "tech_stack": [
+    "University IT Systems",
+    "Cybersecurity Incident Response",
+    "Web Portal"
+  ],
+  "problem_solved": "通过事件响应和公开通知机制，协调系统停机后的调查、恢复及面向师生的信息发布。",
+  "why_valuable": "高校承载教学、科研和行政服务，系统中断可能影响大量用户，及时披露有助于降低不确定性和安全风险。",
+  "tags": [
+    "Cybersecurity",
+    "Incident Response",
+    "Higher Education",
+    "System Outage",
+    "University IT"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-28T18:48:40.178867+00:00",
+  "updated_at": "2026-12-28T18:48:46.495827+00:00",
+  "published_to": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261228-001",
+  "source": "rss",
+  "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "summary": "Mistral AI 披露其 Vibe 沙箱环境发生安全事件，并建议受影响用户立即轮换凭据，以降低凭据泄露或被滥用的风险。此次事件凸显了 AI 开发与测试沙箱中的密钥管理和凭证轮换机制的重要性。",
+  "tech_stack": [
+    "Mistral AI",
+    "Vibe Sandbox",
+    "Credential Rotation"
+  ],
+  "problem_solved": "通过披露安全事件并推动凭据轮换，降低用户在受影响沙箱环境中遭遇未授权访问或账户接管的风险。",
+  "why_valuable": "及时轮换凭据可显著缩小攻击者利用泄露凭证持续访问系统的影响范围。",
+  "tags": [
+    "Cybersecurity",
+    "Credential Breach",
+    "AI Security",
+    "Credential Rotation",
+    "Sandbox"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:01.966227+00:00",
+  "updated_at": "2026-12-28T18:48:46.487111+00:00",
+  "published_to": []
+}

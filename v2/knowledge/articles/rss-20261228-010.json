@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261228-010",
+  "source": "rss",
+  "source_url": "https://somebodygpt.com/",
+  "title": "SomebodyGPT – Humans Replace AI",
+  "summary": "《SomebodyGPT – Humans Replace AI》探讨了以真人参与替代或补充 AI 能力的思路，强调人类智能在某些任务中的不可替代性。当前输入仅包含标题、网址和讨论数据，未提供文章正文，因此无法确认该项目的具体实现方式与应用场景。",
+  "tech_stack": [],
+  "problem_solved": "探索在 AI 无法可靠完成任务或需要人类判断时，通过接入真人来补充自动化系统的能力。",
+  "why_valuable": "它促使开发者重新评估纯 AI 自动化与人类参与式工作流之间的取舍，并在准确性、可靠性与成本之间寻找更优平衡。",
+  "tags": [
+    "Human-in-the-Loop",
+    "AI",
+    "GPT",
+    "Crowdsourcing",
+    "Automation"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:56.082176+00:00",
+  "updated_at": "2026-12-28T18:48:46.494969+00:00",
+  "published_to": []
+}

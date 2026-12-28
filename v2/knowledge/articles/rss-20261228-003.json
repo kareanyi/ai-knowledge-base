@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261228-003",
+  "source": "rss",
+  "source_url": "https://lava.security/blog/ansible-galaxy-compromise",
+  "title": "Major breach of Ansible's official registry",
+  "summary": "文章分析了 Ansible 官方 Galaxy 软件包注册库的重大安全事件，重点关注官方来源被入侵所造成的软件供应链风险。该事件提醒开发者和运维团队加强依赖审查、凭证保护与包来源验证。",
+  "tech_stack": [
+    "Ansible",
+    "Ansible Galaxy",
+    "Python",
+    "Supply Chain Security"
+  ],
+  "problem_solved": "揭示并分析 Ansible Galaxy 官方注册库遭入侵后对开发者和自动化部署流程造成的安全与供应链风险。",
+  "why_valuable": "该事件为识别官方包源也可能被攻陷、评估依赖投毒风险以及改进 CI/CD 安全防护提供了重要参考。",
+  "tags": [
+    "Security",
+    "Supply Chain",
+    "Ansible",
+    "Package Registry",
+    "Incident Analysis"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:15.223958+00:00",
+  "updated_at": "2026-12-28T18:48:46.487575+00:00",
+  "published_to": []
+}

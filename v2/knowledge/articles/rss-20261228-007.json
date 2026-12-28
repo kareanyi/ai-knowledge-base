@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261228-007",
+  "source": "rss",
+  "source_url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+  "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+  "summary": "Cacti 存在一个 CVSS 9.8 的严重身份验证漏洞，未经身份验证的访问者可以创建管理员账户并获得系统的高权限控制。该漏洞可能造成后台接管、敏感配置泄露及数据篡改，需立即升级到修复版本并审计现有账户。",
+  "tech_stack": [
+    "Cacti",
+    "PHP",
+    "MySQL",
+    "Web Security"
+  ],
+  "problem_solved": "该安全公告披露并帮助修复 Cacti 中未授权用户可创建管理员账户的权限绕过漏洞。",
+  "why_valuable": "阻止攻击者无需认证即可获取管理员权限，从而显著降低 Cacti 部署环境被接管和进一步入侵的风险。",
+  "tags": [
+    "CVE",
+    "Cacti",
+    "Authentication Bypass",
+    "Privilege Escalation",
+    "Web Security"
+  ],
+  "score": 9,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:41.278734+00:00",
+  "updated_at": "2026-12-28T18:48:46.494607+00:00",
+  "published_to": []
+}

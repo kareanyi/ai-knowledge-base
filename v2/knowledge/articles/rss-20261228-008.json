@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261228-008",
+  "source": "rss",
+  "source_url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+  "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+  "summary": "该项目是一场关于 SpaceX Starlink 用户终端安全研究的会议演讲，重点探索卫星互联网终端的可攻击面与硬件逆向方法。内容聚焦 Starlink 用户终端的技术实现、漏洞发现及潜在安全影响，但现有摘要未提供具体漏洞、工具或攻击流程。",
+  "tech_stack": [
+    "Starlink",
+    "Satellite Internet",
+    "Hardware Reverse Engineering",
+    "Embedded Systems",
+    "Cybersecurity"
+  ],
+  "problem_solved": "研究 Starlink 用户终端的安全弱点，揭示卫星互联网设备可能遭受的未授权访问与硬件攻击风险。",
+  "why_valuable": "Starlink 终端广泛用于个人通信和关键基础设施，其安全研究有助于推动厂商修复漏洞并提升卫星通信设备的安全防护能力。",
+  "tags": [
+    "Cybersecurity",
+    "Starlink",
+    "Hardware Hacking",
+    "Reverse Engineering",
+    "Satellite Internet"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:45.529901+00:00",
+  "updated_at": "2026-12-28T18:48:46.494743+00:00",
+  "published_to": []
+}

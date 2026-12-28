@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261228-013",
+  "source": "rss",
+  "source_url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+  "title": "Exploring CPU Caches",
+  "summary": "文章探讨 CPU 缓存的工作原理与性能影响，帮助读者理解缓存层级、命中机制以及局部性原则在实际程序优化中的作用。通过分析 CPU 缓存，可以更深入地解释现代处理器为何在访问内存时表现出显著的性能差异。",
+  "tech_stack": [
+    "CPU Architecture",
+    "Caching",
+    "Assembly",
+    "Performance Optimization"
+  ],
+  "problem_solved": "帮助开发者理解 CPU 缓存行为，并识别影响程序性能和执行效率的缓存访问模式。",
+  "why_valuable": "掌握缓存原理有助于开发者进行有依据的性能优化，并更好地理解程序的底层执行过程。",
+  "tags": [
+    "CPU",
+    "Caching",
+    "Performance",
+    "Computer Architecture",
+    "Low-Level Programming"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-28T18:48:11.515506+00:00",
+  "updated_at": "2026-12-28T18:48:46.495304+00:00",
+  "published_to": []
+}

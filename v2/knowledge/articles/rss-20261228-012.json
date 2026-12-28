@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261228-012",
+  "source": "rss",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+  "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+  "summary": "科学家找到了蜜蜂维持生长与群体发展所缺失的关键营养素，并通过针对性补充方案将蜂群规模提升至原来的 15 倍。该研究展示了营养强化在提升蜜蜂健康、繁殖能力和授粉能力方面的巨大潜力。",
+  "tech_stack": [
+    "Apiculture",
+    "Nutritional Science",
+    "Bee Colony Management",
+    "Dietary Supplementation"
+  ],
+  "problem_solved": "解决蜜蜂营养不均衡导致蜂群发育受限、繁殖与生存能力不足的问题。",
+  "why_valuable": "通过改善蜂群营养状况，可增强授粉昆虫种群稳定性，并对农业生产和生态系统健康产生积极影响。",
+  "tags": [
+    "Bees",
+    "Nutrition",
+    "Apiculture",
+    "Pollination",
+    "Colony Health"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-28T18:48:07.245167+00:00",
+  "updated_at": "2026-12-28T18:48:46.495193+00:00",
+  "published_to": []
+}

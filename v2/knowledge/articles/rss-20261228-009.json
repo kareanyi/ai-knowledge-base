@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261228-009",
+  "source": "rss",
+  "source_url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+  "title": "FastAPI now supports MCP (powered by FastMCP)",
+  "summary": "FastAPI 现已原生支持 Model Context Protocol（MCP），底层由 FastMCP 提供支持。开发者可以按照 FastAPI 现有的应用与路由模式构建 MCP 服务，从而将 AI 工具和上下文能力集成到 FastAPI 应用中。",
+  "tech_stack": [
+    "FastAPI",
+    "MCP",
+    "FastMCP",
+    "Python",
+    "Pydantic"
+  ],
+  "problem_solved": "解决 FastAPI 应用如何标准化地向 AI 客户端或 Agent 暴露工具、资源与上下文能力的问题。",
+  "why_valuable": "它让开发者能够利用 FastAPI 成熟的类型验证、异步支持和易用性快速构建 MCP 服务，降低 AI 工具集成的开发成本。",
+  "tags": [
+    "FastAPI",
+    "MCP",
+    "FastMCP",
+    "AI Agent",
+    "Python"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:50.383751+00:00",
+  "updated_at": "2026-12-28T18:48:46.494855+00:00",
+  "published_to": []
+}

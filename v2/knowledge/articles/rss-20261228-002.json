@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261228-002",
+  "source": "rss",
+  "source_url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+  "title": "File descriptors with strings attached",
+  "summary": "文章探讨 Linux 文件描述符与附加字符串关联的机制，使进程能够在描述符中携带额外的文本或元数据。该主题可能涉及内核接口、文件描述符信息以及进程间元数据传递。",
+  "tech_stack": [
+    "Linux",
+    "C",
+    "Linux Kernel",
+    "File Descriptors"
+  ],
+  "problem_solved": "解决文件描述符难以直接携带文本标识或额外上下文元数据的问题。",
+  "why_valuable": "这种能力可以增强文件描述符在进程间传递、日志诊断和系统编程中的可追踪性与表达能力。",
+  "tags": [
+    "Linux",
+    "File Descriptors",
+    "Kernel",
+    "Metadata",
+    "Systems Programming"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:09.980786+00:00",
+  "updated_at": "2026-12-28T18:48:46.487396+00:00",
+  "published_to": []
+}

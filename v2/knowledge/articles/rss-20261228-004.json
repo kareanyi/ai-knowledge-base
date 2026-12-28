@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261228-004",
+  "source": "rss",
+  "source_url": "https://github.com/fournarin/claymation",
+  "title": "Claymation with Three.js",
+  "summary": "Claymation with Three.js 是一个基于 Three.js 构建的 3D 图形项目，探索使用实时渲染技术创建具有黏土动画质感的视觉场景或动画。项目以开源代码形式发布，并通过 Hacker News 社区获得一定关注。",
+  "tech_stack": [
+    "Three.js",
+    "JavaScript",
+    "WebGL",
+    "HTML",
+    "CSS"
+  ],
+  "problem_solved": "解决如何在浏览器中利用 Three.js 实时构建并渲染具有黏土风格的三维动画与交互场景的问题。",
+  "why_valuable": "它为前端开发者提供了探索 3D 建模、材质表现、动画控制和浏览器端实时渲染的实践型参考。",
+  "tags": [
+    "Three.js",
+    "WebGL",
+    "3D Graphics",
+    "Animation",
+    "Creative Coding"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:20.980538+00:00",
+  "updated_at": "2026-12-28T18:48:46.494161+00:00",
+  "published_to": []
+}

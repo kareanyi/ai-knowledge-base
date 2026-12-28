@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261228-005",
+  "source": "rss",
+  "source_url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+  "title": "Geoffrey Hinton wants open weights banned",
+  "summary": "文章围绕 Geoffrey Hinton 提出的“禁止开放权重模型”主张展开，探讨开放模型在推动 AI 创新与扩散的同时可能带来的安全与滥用风险。标题以“AI 切尔诺贝利（2027）”作为警示性比喻，强调在缺乏有效治理的情况下，高风险 AI 能力可能造成严重社会后果。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Open-weight Models",
+    "AI Safety",
+    "AI Governance",
+    "Policy Regulation"
+  ],
+  "problem_solved": "文章试图回应开放权重 AI 模型可能失控、滥用或被用于制造大规模危害的问题，并讨论是否应通过限制性政策加以防范。",
+  "why_valuable": "它将前沿 AI 专家的安全主张与模型开放政策和监管选择联系起来，有助于评估创新自由与公共安全之间的权衡。",
+  "tags": [
+    "AI Safety",
+    "Open Weights",
+    "AI Governance",
+    "Regulation",
+    "Geoffrey Hinton"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-28T18:47:26.411463+00:00",
+  "updated_at": "2026-12-28T18:48:46.494369+00:00",
+  "published_to": []
+}

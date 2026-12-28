@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261228-016",
+  "source": "rss",
+  "source_url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+  "title": "Playing chess with Astra and Fable",
+  "summary": "文章探讨使用名为 Astra 和 Fable 的 AI 智能体进行国际象棋对弈，重点可能涉及代理决策、棋局交互及多智能体协作。当前提供的内容仅包含标题、链接和讨论数据，缺少正文，因此无法进一步确认具体实现方案。",
+  "tech_stack": [
+    "AI Agents",
+    "Large Language Models",
+    "Chess"
+  ],
+  "problem_solved": "通过让 AI 智能体自主执行国际象棋相关操作，探索代理在策略决策、工具调用和实时交互中的能力。",
+  "why_valuable": "该项目能够以可观察的游戏场景检验 AI 代理的规划、推理和行动执行能力，并为智能体应用提供直观案例。",
+  "tags": [
+    "AI",
+    "Agents",
+    "Chess",
+    "LLM"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-28T18:48:30.534199+00:00",
+  "updated_at": "2026-12-28T18:48:46.495602+00:00",
+  "published_to": []
+}
