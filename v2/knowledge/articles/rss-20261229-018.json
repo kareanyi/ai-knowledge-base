@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261229-018",
+  "source": "rss",
+  "source_url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "summary": "该 GitHub 项目用于检查用户的电脑上是否运行过 Claude Desktop 的隐藏检测程序，并帮助用户确认相关行为是否发生。项目因涉及 Claude Desktop 隐私与透明度问题而在 Hacker News 获得了较高关注。",
+  "tech_stack": [
+    "Claude Desktop",
+    "GitHub",
+    "Shell"
+  ],
+  "problem_solved": "帮助用户验证 Claude Desktop 是否在其电脑上执行了未公开或隐藏的检查操作。",
+  "why_valuable": "它让用户能够主动审计本地 AI 客户端的运行行为，从而提升隐私保障和软件透明度。",
+  "tags": [
+    "Claude",
+    "Privacy",
+    "Transparency",
+    "Desktop",
+    "Security"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-29T16:22:07.235641+00:00",
+  "updated_at": "2026-12-29T16:22:16.725443+00:00",
+  "published_to": []
+}

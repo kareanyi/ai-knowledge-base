@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261229-017",
+  "source": "rss",
+  "source_url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+  "title": "The recovery of the Morris Worm's original source code, after 38 years",
+  "summary": "文章讲述了研究人员经过长期搜寻与考证，在 Morris Worm 蠕虫发布约 38 年后恢复其原始源代码的过程。该项目不仅还原了早期恶意软件的实现细节，也展示了数字取证、软件考古和历史考证的价值。",
+  "tech_stack": [
+    "C",
+    "Assembly",
+    "x86",
+    "Unix",
+    "Reverse Engineering"
+  ],
+  "problem_solved": "恢复并验证 1988 年 Morris Worm 蠕虫的原始源代码，以填补其早期实现细节和历史记录中的缺失。",
+  "why_valuable": "它为研究早期网络蠕虫、恶意软件演化及计算机安全历史提供了更可靠的一手技术资料。",
+  "tags": [
+    "Malware",
+    "Reverse Engineering",
+    "Software Archaeology",
+    "Computer Security",
+    "Digital Forensics"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-29T16:22:00.534956+00:00",
+  "updated_at": "2026-12-29T16:22:16.725330+00:00",
+  "published_to": []
+}

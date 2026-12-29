@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261229-016",
+  "source": "rss",
+  "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "title": "Removing a fraud prevention test from Claude",
+  "summary": "Anthropic 宣布从 Claude 中移除一项欺诈防范测试，并同步更新了支持文档。该调整反映了 AI 产品在安全检测机制、误报率与用户体验之间进行策略优化的过程。",
+  "tech_stack": [
+    "Claude",
+    "Anthropic",
+    "AI Safety",
+    "Fraud Detection"
+  ],
+  "problem_solved": "通过调整欺诈防范测试，降低 Claude 正常交互中可能出现的误判或不必要拦截。",
+  "why_valuable": "优化安全检测的准确性与使用体验，有助于 Claude 在防范滥用和保持可用性之间取得更好的平衡。",
+  "tags": [
+    "Claude",
+    "Anthropic",
+    "AI Safety",
+    "Fraud Prevention",
+    "Product Update"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-29T16:21:50.342534+00:00",
+  "updated_at": "2026-12-29T16:22:16.725225+00:00",
+  "published_to": []
+}

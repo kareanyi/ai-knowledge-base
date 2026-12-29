@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261229-005",
+  "source": "rss",
+  "source_url": "https://kantiai.com/",
+  "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+  "summary": "Kanti TTS 是一系列专为常用词语设计的超小型、开源神经文本转语音模型，目标是生成干净且高质量的语音。其预览模型包括仅 254 KB 的 Kanti Tiny 和 5.4 MB、仍在训练中的 Kanti Small，均强调 CPU-only 运行，并计划以开放权重形式发布。模型体积包含推理引擎、词典和规则，适合在资源受限环境中部署。",
+  "tech_stack": [
+    "Neural TTS",
+    "CPU Inference",
+    "Open-Source Models",
+    "Open Weights"
+  ],
+  "problem_solved": "解决资源受限设备和边缘场景中高质量、开源且无需专用 GPU 的文本转语音部署需求。",
+  "why_valuable": "超小模型体积与纯 CPU 推理能力显著降低部署门槛，使开发者能够在嵌入式设备、离线环境或低成本服务器上快速集成语音合成功能。",
+  "tags": [
+    "TTS",
+    "Neural Speech",
+    "Open Source",
+    "Edge AI",
+    "CPU Optimization"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-29T16:20:45.282775+00:00",
+  "updated_at": "2026-12-29T16:22:16.718720+00:00",
+  "published_to": []
+}

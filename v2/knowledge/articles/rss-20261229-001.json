@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261229-001",
+  "source": "rss",
+  "source_url": "https://github.com/simeronAI/marlin",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "summary": "该项目推出名为 Marlin-4B 的超轻量量化大语言模型，模型体积仅约 2.6 GB，并在特定推理场景中以约 115 tokens/s 的吞吐量超越 Mistral 24B 和 Gemma 12B。其核心方向是通过模型压缩与高效推理优化，在有限显存和资源条件下提升生成式 AI 的运行速度。",
+  "tech_stack": [
+    "CUDA",
+    "PyTorch",
+    "LLM Quantization",
+    "Marlin Inference Kernel",
+    "Hugging Face"
+  ],
+  "problem_solved": "解决大语言模型在本地或边缘设备上显存占用高、推理速度慢而难以实际部署的问题。",
+  "why_valuable": "以更小的模型体积和显著更高的生成吞吐量，为资源受限环境中的低成本、高性能大模型推理提供可行方案。",
+  "tags": [
+    "LLM",
+    "Quantization",
+    "Inference",
+    "Model Compression",
+    "CUDA"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-29T16:20:25.577812+00:00",
+  "updated_at": "2026-12-29T16:22:16.718259+00:00",
+  "published_to": []
+}

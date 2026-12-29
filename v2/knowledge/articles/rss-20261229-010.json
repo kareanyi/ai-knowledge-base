@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261229-010",
+  "source": "rss",
+  "source_url": "https://github.com/constantterm/gln/tree/main",
+  "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+  "summary": "该 GitHub 项目整理了作者声称使用 Lean 形式化证明兰道夫—朗兰兹互反性、Grand Riemann 假设及相关数论命题的成果。项目试图借助 Lean 的严格类型检查与证明助手能力，验证这些高难度数学声明的证明；不过现有内容仅提供仓库和讨论链接，具体证明的完整性与正确性仍需独立审查。",
+  "tech_stack": [
+    "Lean 4",
+    "mathlib",
+    "GitHub"
+  ],
+  "problem_solved": "通过形式化证明系统对朗兰兹互反性和 Grand Riemann 假设等高级数论命题进行机器可验证的严格论证。",
+  "why_valuable": "若相关证明经独立核验，将提高这些数论结论的可信度、可复用性，并推动高阶数学研究的自动化形式化。",
+  "tags": [
+    "Lean",
+    "Formalization",
+    "Number Theory",
+    "Langlands Program",
+    "Riemann Hypothesis"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-29T16:21:12.444775+00:00",
+  "updated_at": "2026-12-29T16:22:16.724698+00:00",
+  "published_to": []
+}

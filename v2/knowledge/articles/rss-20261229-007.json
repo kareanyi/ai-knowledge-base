@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261229-007",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51104172",
+  "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+  "summary": "文章探讨廉价且经过越狱的本地或开源 LLM 是否会让绕过 Spotify、YouTube 等服务广告和订阅限制的“免费增值”滥用更加普遍。作者认为技术上可以利用模型进行反编译或广告规避，但这种方式存在违法、封号、诉讼、访问门槛及成果难以共享等实际阻力，并将其与早期 Limewire 的传播模式类比。",
+  "tech_stack": [
+    "LLM",
+    "OpenUncensored",
+    "Spotify",
+    "YouTube",
+    "Decompilation"
+  ],
+  "problem_solved": "讨论廉价越狱 LLM 对付费数字服务广告与订阅商业模式造成的潜在冲击，以及这种利用方式面临的现实障碍。",
+  "why_valuable": "它揭示了生成式 AI 能力扩散可能降低数字内容访问限制的规避成本，同时提醒平台和服务方关注安全、法律及商业模式风险。",
+  "tags": [
+    "LLM",
+    "Jailbreak",
+    "Freemium",
+    "Copyright",
+    "Business Model"
+  ],
+  "score": 4,
+  "status": "published",
+  "created_at": "2026-12-29T16:20:56.593794+00:00",
+  "updated_at": "2026-12-29T16:22:16.724459+00:00",
+  "published_to": []
+}

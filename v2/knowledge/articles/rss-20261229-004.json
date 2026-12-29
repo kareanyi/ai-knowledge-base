@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261229-004",
+  "source": "rss",
+  "source_url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+  "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+  "summary": "该内容讨论 Claude 平台中疑似存在更多用户指纹识别（fingerprinting）行为，并围绕“Glistening Summit”这一线索分析其含义。讨论结合 Reddit 帖子与 Hacker News 评论，关注 Claude 的隐私、用户追踪以及 AI 服务内部监控机制。",
+  "tech_stack": [
+    "Claude",
+    "AI",
+    "Fingerprinting",
+    "Privacy",
+    "Hacker News"
+  ],
+  "problem_solved": "分析 Claude 平台可能存在的用户指纹识别与隐式追踪行为，帮助用户理解 AI 产品的隐私风险。",
+  "why_valuable": "揭示 AI 服务可能收集和利用用户特征，提醒用户审视隐私设置、数据透明度与服务可信度。",
+  "tags": [
+    "AI",
+    "Privacy",
+    "Fingerprinting",
+    "Claude",
+    "Surveillance"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-29T16:20:40.157064+00:00",
+  "updated_at": "2026-12-29T16:22:16.718629+00:00",
+  "published_to": []
+}

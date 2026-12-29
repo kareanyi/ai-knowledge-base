@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261229-009",
+  "source": "rss",
+  "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+  "summary": "Google 表示，一名攻击者从其未经授权的数据外泄测试环境中复制了 Gemini 4 Hydrogen 和 Carbon 的代码。事件凸显了 AI 研发环境在访问控制、代码隔离和防数据外泄方面的安全风险。",
+  "tech_stack": [
+    "Gemini",
+    "Google AI",
+    "AI Security"
+  ],
+  "problem_solved": "通过分析和披露未经授权的代码复制事件，说明 AI 测试环境需要加强权限管理、代码隔离与数据外泄防护。",
+  "why_valuable": "该事件为企业保护模型代码、训练资料和内部测试资产，以及完善 AI 供应链安全策略提供重要参考。",
+  "tags": [
+    "AI Security",
+    "Gemini",
+    "Data Exfiltration",
+    "Code Theft",
+    "Access Control"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-29T16:21:07.063677+00:00",
+  "updated_at": "2026-12-29T16:22:16.724625+00:00",
+  "published_to": []
+}

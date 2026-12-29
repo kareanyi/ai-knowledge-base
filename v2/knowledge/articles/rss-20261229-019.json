@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261229-019",
+  "source": "rss",
+  "source_url": "https://de-claude.net/",
+  "title": "Time to DeClaude",
+  "summary": "DeClaude 是一个在线工具，用于移除 Claude 等大语言模型输出中嵌入的隐藏水印（即可通过特定 token 序列检测出的 AI 生成标记）。该文章在 Hacker News 上引发热议（1947 分、484 条评论），核心关注点是 AI 水印的可检测性、透明度问题以及用户隐私与厂商检测手段之间的博弈。提供的正文信息极为有限，主要是工具入口与讨论链接。",
+  "tech_stack": [
+    "Python",
+    "Claude API",
+    "LLM",
+    "Text Processing",
+    "Watermarking Detection"
+  ],
+  "problem_solved": "帮助用户清除大模型输出中的隐藏 AI 水印标记，避免内容被 AI 检测器或平台溯源识别为机器生成。",
+  "why_valuable": "揭示了主流商用 LLM 输出中存在可被逆向检测的水印机制，对 AI 内容溯源、检测工具可靠性以及用户内容控制权具有重要讨论价值。",
+  "tags": [
+    "AI",
+    "Watermarking",
+    "LLM",
+    "Privacy",
+    "Anthropic"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-29T16:22:15.867337+00:00",
+  "updated_at": "2026-12-29T16:22:16.725536+00:00",
+  "published_to": []
+}

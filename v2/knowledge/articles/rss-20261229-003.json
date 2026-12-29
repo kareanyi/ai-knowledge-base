@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261229-003",
+  "source": "rss",
+  "source_url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+  "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+  "summary": "文章讨论了“氛围编程”（vibe coding）生成项目的可靠性与安全隐患，强调即使项目开源，也不代表代码经过充分验证、符合安全标准或值得直接信任。开源透明度有助于审查，但不能替代专业的代码审计、测试和安全评估。",
+  "tech_stack": [
+    "AI-assisted Coding",
+    "Open Source",
+    "Code Review",
+    "Software Security"
+  ],
+  "problem_solved": "指出用户在使用 AI 生成的开源项目时容易因代码公开而忽略潜在的错误、恶意逻辑和安全漏洞。",
+  "why_valuable": "它提醒开发者和用户降低对 AI 生成代码的盲目信任，并在部署或依赖前采取测试、审计和权限隔离措施。",
+  "tags": [
+    "Vibe Coding",
+    "Open Source",
+    "Security",
+    "Code Quality",
+    "AI"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-29T16:20:35.620826+00:00",
+  "updated_at": "2026-12-29T16:22:16.718541+00:00",
+  "published_to": []
+}
