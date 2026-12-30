@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261230-015",
+  "source": "rss",
+  "source_url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+  "title": "We have forgotten that privacy is a means, not a goal [video]",
+  "summary": "该视频来自 40C3 大会，核心观点是隐私应被视为实现其他目标的手段，而不是需要孤立地追求的终点。文章可能从安全、自由表达、人际关系或社会信任等角度，探讨如何在数字生活中运用数据最小化等隐私保护方法，并警惕以隐私之名制造不必要的安全负担。",
+  "tech_stack": [
+    "Cryptography",
+    "Anonymity Networks",
+    "Data Minimization",
+    "Privacy-Enhancing Technologies",
+    "Zero-Knowledge Proofs"
+  ],
+  "problem_solved": "它试图纠正将隐私绝对化或工具化的常见认知，并说明如何以适度的隐私保护措施支持更安全、更自由的社会目标。",
+  "why_valuable": "这一视角有助于用户在安全、便利与隐私之间进行务实权衡，并将注意力从口号式隐私转向可验证的实际收益。",
+  "tags": [
+    "Privacy",
+    "Data Protection",
+    "Security",
+    "Digital Rights",
+    "Ethics"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-30T16:13:12.181455+00:00",
+  "updated_at": "2026-12-30T16:13:50.536071+00:00",
+  "published_to": []
+}

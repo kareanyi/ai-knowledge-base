@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261230-003",
+  "source": "rss",
+  "source_url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+  "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+  "summary": "文章报道加利福尼亚州即将赋予消费者\"与真人客服对话\"的权利，当企业使用 AI 聊天机器人或自动代理处理客户服务时，客户将有权要求转接至人工代表。此举被视为对客服 AI 化替代趋势的监管回应，涉及企业需公开 AI 代理身份并保留人工服务通道。文章在 Hacker News 社区引发少量讨论（30 分、21 条评论），反映该话题在 AI 落地与消费者权益之间的争议。",
+  "tech_stack": [
+    "Generative AI",
+    "Chatbots",
+    "Customer Service Automation",
+    "AI Regulation"
+  ],
+  "problem_solved": "为消费者提供在 AI 客服系统中的强制人工升级通道，防止企业用 AI 完全取代人工客服并规避责任。",
+  "why_valuable": "它标志着用 AI 代理替代人类交互从纯粹的私营商业决策转向受立法约束的公共政策问题，对客服软件厂商和企业运营合规具有直接指引意义。",
+  "tags": [
+    "AI",
+    "Regulation",
+    "Customer Service",
+    "Policy",
+    "Human Rights"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-30T16:11:51.978528+00:00",
+  "updated_at": "2026-12-30T16:13:50.528634+00:00",
+  "published_to": []
+}

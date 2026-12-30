@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261230-004",
+  "source": "rss",
+  "source_url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+  "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+  "summary": "该视频来自 40C3 大会，主题是通过终端环境变量、终端能力差异及行为特征对用户的终端配置进行指纹化。研究重点关注包括 TERM=xterm-256color 在内的终端标识如何被伪造或错误呈现，以及攻击者能否借此识别用户使用的终端、系统和自动化工具。",
+  "tech_stack": [
+    "Terminal Emulation",
+    "Unix Shell",
+    "Environment Variables",
+    "Browser Fingerprinting",
+    "JavaScript"
+  ],
+  "problem_solved": "它研究如何识别被终端标识和可观测行为所泄露的用户环境，并揭示仅依赖 TERM 等变量进行终端识别的不可靠性。",
+  "why_valuable": "理解终端指纹技术有助于改进隐私防护、恶意检测与软件兼容性判断，也能避免开发者盲信可被伪造的环境变量。",
+  "tags": [
+    "Terminal",
+    "Fingerprinting",
+    "Privacy",
+    "Security",
+    "Reverse Engineering"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-30T16:12:04.296666+00:00",
+  "updated_at": "2026-12-30T16:13:50.534838+00:00",
+  "published_to": []
+}

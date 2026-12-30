@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261230-017",
+  "source": "rss",
+  "source_url": "https://380kv.eu/",
+  "title": "Europe's Electricity, Live",
+  "summary": "Europe's Electricity, Live 是一个用于实时展示欧洲电力系统运行状况的交互式网站，聚焦跨国输电网络与电力流动。项目通过动态可视化帮助用户直观理解欧洲电网的实时状态、连接关系及能源分布。",
+  "tech_stack": [
+    "JavaScript",
+    "Web Visualization",
+    "Interactive Maps",
+    "Real-Time Data"
+  ],
+  "problem_solved": "将复杂且持续变化的欧洲电力网络转化为可交互的实时可视化，降低理解跨境电网运行状况的难度。",
+  "why_valuable": "它为能源研究者、电网从业者和关注欧洲能源安全的人群提供了直观了解实时电力基础设施与流动模式的有效入口。",
+  "tags": [
+    "Electricity",
+    "Energy Grid",
+    "Real-Time Visualization",
+    "Europe",
+    "Infrastructure"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-30T16:13:28.310344+00:00",
+  "updated_at": "2026-12-30T16:13:50.536241+00:00",
+  "published_to": []
+}

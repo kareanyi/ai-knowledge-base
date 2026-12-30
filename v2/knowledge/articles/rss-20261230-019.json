@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261230-019",
+  "source": "rss",
+  "source_url": "https://john-leitch.github.io/win31.html",
+  "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+  "summary": "该项目将 Windows 3.1 直接移植到 WebAssembly，使其无需传统模拟器或虚拟机即可在浏览器中运行。该移植版本使用 Opus 5.6 开发，已基本支持应用程序、声音、打印和串口通信等功能，但目前仍处于实验阶段，不适合生产环境。",
+  "tech_stack": [
+    "WebAssembly",
+    "Opus 5.6",
+    "Windows 3.1"
+  ],
+  "problem_solved": "它让用户能够直接在现代浏览器中运行 Windows 3.1 及其旧版软件，而无需安装专用模拟器、虚拟机或原始操作系统环境。",
+  "why_valuable": "该方案为经典 Windows 软件的保存、演示和快速体验提供了一种轻量、可移植且易于在线访问的方式。",
+  "tags": [
+    "WebAssembly",
+    "Windows",
+    "Retro Computing",
+    "Porting",
+    "Browser"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-30T16:13:49.310610+00:00",
+  "updated_at": "2026-12-30T16:13:50.536444+00:00",
+  "published_to": []
+}

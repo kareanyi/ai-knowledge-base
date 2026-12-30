@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261230-010",
+  "source": "rss",
+  "source_url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "title": "Happy 17th Birthday to Krebsonsecurity.com",
+  "summary": "本文纪念 Krebs on Security 网站成立 17 周年，回顾该安全研究博客的长期影响力及其在网络安全领域的持续贡献。文章还分享了相关 Hacker News 讨论，获得 346 分和 30 条评论，体现了读者对网络取证、安全报道和独立安全研究的广泛关注。",
+  "tech_stack": [
+    "WordPress",
+    "Hacker News",
+    "Web Publishing"
+  ],
+  "problem_solved": "通过持续发布网络犯罪调查、数据泄露分析和企业安全事件报道，帮助公众理解并应对日益复杂的网络安全威胁。",
+  "why_valuable": "该网站汇集了大量基于调查和数据分析的安全信息，为安全从业者、媒体及普通用户提供了有价值的风险认知与事件背景。",
+  "tags": [
+    "Cybersecurity",
+    "Security Journalism",
+    "Investigative Reporting",
+    "Blogging",
+    "Anniversary"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-30T16:12:41.664430+00:00",
+  "updated_at": "2026-12-30T16:13:50.535574+00:00",
+  "published_to": []
+}

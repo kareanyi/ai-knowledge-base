@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261230-005",
+  "source": "rss",
+  "source_url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+  "title": "Show HN: Websites that closed for the holidays for security reasons",
+  "summary": "文章盘点了一批因安全风险而在节假日期间主动关闭网站的案例，展示了组织如何在假期维护人员有限时采取临时停机措施。文章通过汇总此类事件，揭示安全威胁与业务连续性之间的现实权衡。",
+  "tech_stack": [],
+  "problem_solved": "通过记录和汇总节假日期间因安全原因关闭网站的现象，提高读者对网络攻击风险及高风险时期运营策略的认识。",
+  "why_valuable": "这些案例有助于安全团队和网站管理者评估假期威胁、规划值守安排，并在安全风险与业务可用性之间做出更审慎的决策。",
+  "tags": [
+    "Cybersecurity",
+    "Risk Management",
+    "Business Continuity",
+    "Incident Response",
+    "Web Security"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-30T16:12:10.883768+00:00",
+  "updated_at": "2026-12-30T16:13:50.535041+00:00",
+  "published_to": []
+}

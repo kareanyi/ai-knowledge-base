@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261230-011",
+  "source": "rss",
+  "source_url": "https://boppreh.com/strings",
+  "title": "String operations are evil",
+  "summary": "文章聚焦字符串操作在软件开发中可能带来的复杂性、风险或性能问题。现有内容仅提供标题、链接和 Hacker News 讨论信息，未包含具体语言、案例或技术细节，因此无法进一步确认其核心论点。",
+  "tech_stack": [],
+  "problem_solved": "分析字符串操作可能引发的问题，并帮助开发者理解其正确性、性能或复杂度方面的潜在风险。",
+  "why_valuable": "字符串处理是软件开发中的常见任务，识别其隐患有助于减少错误并提升程序效率和可靠性。",
+  "tags": [
+    "Strings",
+    "Performance",
+    "Complexity",
+    "Software Engineering"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-30T16:12:50.094619+00:00",
+  "updated_at": "2026-12-30T16:13:50.535692+00:00",
+  "published_to": []
+}

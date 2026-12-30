@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261230-014",
+  "source": "rss",
+  "source_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "title": "A 26-year-old glibc bug that gives you root without a password",
+  "summary": "文章分析了一个潜伏长达 26 年的 glibc 漏洞，该漏洞可能允许本地低权限用户在无需密码的情况下获取 root 权限。文章将介绍漏洞的技术原理、影响范围、利用条件及修复方式。",
+  "tech_stack": [
+    "glibc",
+    "C",
+    "Linux",
+    "Unix",
+    "Memory Safety"
+  ],
+  "problem_solved": "揭示并分析 glibc 中可导致本地权限提升和 root 未经授权访问的长期漏洞，以促进风险排查与系统修复。",
+  "why_valuable": "该漏洞潜伏时间极长且可能影响广泛使用的系统组件，了解其机制有助于安全研究人员评估风险并推动有效缓解。",
+  "tags": [
+    "Security",
+    "glibc",
+    "Privilege Escalation",
+    "Vulnerability",
+    "Linux"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-30T16:13:06.677542+00:00",
+  "updated_at": "2026-12-30T16:13:50.535952+00:00",
+  "published_to": []
+}

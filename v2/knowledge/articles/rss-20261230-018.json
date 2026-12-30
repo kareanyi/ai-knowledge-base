@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261230-018",
+  "source": "rss",
+  "source_url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+  "title": "The next wave of software innovation will come from removing layers",
+  "summary": "文章提出，下一轮软件创新将来自移除系统中的抽象层与技术复杂度，而不是继续叠加新的功能或工具。核心方向是让软件栈更直接、透明，从而降低开发者的认知与维护负担。由于输入仅包含标题和讨论链接，缺少正文，具体实现与论证细节无法确认。",
+  "tech_stack": [
+    "Software Architecture",
+    "Abstraction Layers",
+    "Systems Design",
+    "Developer Experience"
+  ],
+  "problem_solved": "针对软件系统因抽象层不断累积而变得复杂、难理解且维护成本高的问题，探讨通过简化技术栈提升开发效率。",
+  "why_valuable": "移除不必要的中间层能够减少复杂度、调试难度和依赖负担，让系统更容易理解、构建与演进。",
+  "tags": [
+    "Software Architecture",
+    "Abstraction",
+    "Simplicity",
+    "Developer Experience",
+    "Innovation"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-30T16:13:43.363298+00:00",
+  "updated_at": "2026-12-30T16:13:50.536335+00:00",
+  "published_to": []
+}

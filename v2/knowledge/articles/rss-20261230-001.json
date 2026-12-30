@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261230-001",
+  "source": "rss",
+  "source_url": "https://spectrum.ieee.org/moon-radio-spectrum",
+  "title": "Who Gets the Moon's Radio Spectrum?",
+  "summary": "文章探讨月球无线电频谱应由谁分配和使用，以及随着多个航天器和商业任务进入月球附近，频谱资源协调与避免信号干扰的重要性。内容可能涉及国际电信规则、空间通信需求及月球通信基础设施的治理。",
+  "tech_stack": [
+    "Radio Spectrum",
+    "RF Communication",
+    "Space Communication",
+    "ITU Standards",
+    "Space Law"
+  ],
+  "problem_solved": "为月球及月球周边通信建立合理的无线电频谱分配与协调机制，以减少信号冲突并保障不同航天任务的通信需求。",
+  "why_valuable": "清晰且公平的频谱管理是实现可靠月球通信、支持科研探测和未来商业航天活动的基础。",
+  "tags": [
+    "Spectrum",
+    "Moon",
+    "Wireless Communication",
+    "Space Policy",
+    "Radio"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-30T16:11:33.628133+00:00",
+  "updated_at": "2026-12-30T16:13:50.528197+00:00",
+  "published_to": []
+}

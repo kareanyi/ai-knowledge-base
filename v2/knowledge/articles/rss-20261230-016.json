@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261230-016",
+  "source": "rss",
+  "source_url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+  "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+  "summary": "文章讲述日本工程师原昌宏如何从父亲教授的围棋中汲取灵感，并通过对棋盘编码和扫描方式的探索，最终构思出二维码。二维码如今广泛应用于支付、物流、身份识别和信息检索，体现出基础研究转化为通用技术的巨大影响力。",
+  "tech_stack": [
+    "QR Code",
+    "Optical Character Recognition",
+    "Error Correction Coding",
+    "Go"
+  ],
+  "problem_solved": "它解决了如何将文本、数字及其他数据快速编码为机器可读取的二维图像，并支持高效存储与扫描的问题。",
+  "why_valuable": "二维码以低成本、高容量和高可读性推动了信息数字化，并成为移动支付和现代信息管理的重要基础设施。",
+  "tags": [
+    "QR Code",
+    "Engineering",
+    "Innovation",
+    "Go",
+    "History"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-30T16:13:23.517992+00:00",
+  "updated_at": "2026-12-30T16:13:50.536155+00:00",
+  "published_to": []
+}

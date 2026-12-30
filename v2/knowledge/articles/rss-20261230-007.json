@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261230-007",
+  "source": "rss",
+  "source_url": "https://trinkle23897.github.io/beating-neural-nets/",
+  "title": "Beating Neural Nets with Code",
+  "summary": "文章探讨了如何利用传统代码或程序化方法在某些任务上超越神经网络。当前提供的内容仅包含标题、链接和 Hacker News 讨论数据，未包含正文，因此无法确认具体方法、实验设置或实现细节。",
+  "tech_stack": [
+    "Neural Networks",
+    "Program Synthesis",
+    "Code Generation"
+  ],
+  "problem_solved": "探索在特定任务中通过显式编写的代码或程序化策略替代神经网络并取得更好表现的方法。",
+  "why_valuable": "它可能为神经网络之外的自动化求解、规则建模和代码生成方案提供新的思路与实践依据。",
+  "tags": [
+    "AI",
+    "Neural Networks",
+    "Program Synthesis",
+    "Code Generation"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-30T16:12:21.573245+00:00",
+  "updated_at": "2026-12-30T16:13:50.535236+00:00",
+  "published_to": []
+}

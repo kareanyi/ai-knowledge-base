@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261230-013",
+  "source": "rss",
+  "source_url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+  "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+  "summary": "该内容介绍一项针对 Linux 默认配置的安全研究，标题表明 ConfusedTCP 可导致远程触发内核内存破坏，影响可能涉及 TCP 协议处理。当前提供的信息仅包含文章标题、来源链接和讨论热度，缺少具体漏洞原理、利用前提、影响版本及修复方案。",
+  "tech_stack": [
+    "Linux Kernel",
+    "C",
+    "TCP/IP",
+    "Network Security"
+  ],
+  "problem_solved": "揭示并研究 Linux TCP 默认配置下可能存在的远程内核内存破坏漏洞，以推动漏洞修复和系统加固。",
+  "why_valuable": "对于运行默认配置的 Linux 主机而言，这类无需特殊配置即可触发的高影响漏洞具有重要的安全评估和防御价值。",
+  "tags": [
+    "Linux",
+    "Kernel",
+    "TCP",
+    "Remote Exploit",
+    "Memory Corruption"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-30T16:13:01.137278+00:00",
+  "updated_at": "2026-12-30T16:13:50.535869+00:00",
+  "published_to": []
+}
