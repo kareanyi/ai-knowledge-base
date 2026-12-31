@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261231-007",
+  "source": "rss",
+  "source_url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+  "title": "\"Good Enough\" Local Inference on Mac",
+  "summary": "文章探讨在 Mac 设备上进行本地大模型推理的可行性，重点可能是评估消费级硬件能否以足够质量和性能运行实用级 AI 工作负载。标题中的“Good Enough”表明其核心观点是：无需追求最高规格，兼顾成本、速度、隐私与效果的本地模型已能满足许多日常需求。",
+  "tech_stack": [
+    "macOS",
+    "Apple Silicon",
+    "Local LLM",
+    "llama.cpp",
+    "Ollama"
+  ],
+  "problem_solved": "帮助 Mac 用户判断哪些 AI 任务可以通过本地模型完成，并理解本地推理在质量、性能、隐私和成本之间的权衡。",
+  "why_valuable": "本地推理能够减少云端 API 成本与数据外传风险，并为离线、隐私敏感或低延迟场景提供可用的 AI 能力。",
+  "tags": [
+    "Local AI",
+    "LLM",
+    "macOS",
+    "Inference",
+    "Privacy"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-31T16:08:48.299390+00:00",
+  "updated_at": "2026-12-31T16:10:08.975363+00:00",
+  "published_to": []
+}

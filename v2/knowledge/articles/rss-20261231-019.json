@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261231-019",
+  "source": "rss",
+  "source_url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+  "summary": "该条目介绍了 Chromium 浏览器正式入驻 F-Droid 开源软件仓库（包名 org.chromium.chrome.fdroid），意味着用户可以通过 F-Droid 这一注重隐私的开源应用商店获取由 Chromium 开源项目构建的浏览器。Chromium 是 Google Chrome 的上游开源基础，F-Droid 版本通常提供可复现构建、去除专有组件与不透明追踪的发行方式。该内容源自 Hacker News 讨论（170 分、55 条评论），反映了社区对开源浏览器替代方案的高度关注。",
+  "tech_stack": [
+    "Chromium",
+    "F-Droid",
+    "Android",
+    "C++",
+    "Open Source Build System"
+  ],
+  "problem_solved": "为 Android 用户提供一个不含专有代码、可自由审计与复现构建的开源浏览器发行渠道，降低使用 Google 官方 Chrome 时被数据追踪的隐私风险。",
+  "why_valuable": "将主流浏览器内核纳入 F-Droid 生态，提升了隐私友好型浏览器的可发现性与可信度，为注重数据自主的用户提供了区别于闭源 Google Play 版本的选择。",
+  "tags": [
+    "Chromium",
+    "F-Droid",
+    "Privacy",
+    "OpenSource",
+    "Android"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-31T16:10:08.231830+00:00",
+  "updated_at": "2026-12-31T16:10:08.977319+00:00",
+  "published_to": []
+}

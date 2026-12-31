@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261231-016",
+  "source": "rss",
+  "source_url": "https://stopartex.com/ttps",
+  "title": "ARTEX attacks and how to stop them",
+  "summary": "文章探讨 ARTEX 攻击的原理与防御方法，重点关注 AI 代理系统中可能出现的工具滥用和安全风险。文章还讨论了相关攻击技术（TTPs），旨在帮助开发者识别并阻断这类攻击链。",
+  "tech_stack": [
+    "LLM Agents",
+    "MCP",
+    "Tool Calling",
+    "Prompt Injection"
+  ],
+  "problem_solved": "识别并缓解 AI 代理因恶意工具输出或外部内容而遭到操纵的攻击风险。",
+  "why_valuable": "随着 AI 代理获得更多工具调用和数据访问权限，及时理解 ARTEX 等攻击模式有助于降低提示注入、越权操作和数据泄露风险。",
+  "tags": [
+    "AI Security",
+    "Prompt Injection",
+    "AI Agents",
+    "Attack Prevention",
+    "MCP"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-31T16:09:43.681551+00:00",
+  "updated_at": "2026-12-31T16:10:08.976838+00:00",
+  "published_to": []
+}

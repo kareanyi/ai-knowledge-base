@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261231-017",
+  "source": "rss",
+  "source_url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+  "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+  "summary": "报道称，斯里兰卡一个以\"学院\"名义运作的机构持续培训数百人，利用 AI 生成大量种族主义与仇恨内容并向英国网络传播。文章讨论该机构在争议曝光后仍继续运作，反映出 AI 生成内容被武器化带来的舆论与监管风险，并引发 HN 社区对内容审核、生成式 AI 滥用和平台治理的激烈讨论。",
+  "tech_stack": [
+    "Generative AI",
+    "LLM",
+    "Content Automation",
+    "Social Media Platforms",
+    "Python"
+  ],
+  "problem_solved": "揭示并试图遏制由组织化 AI 内容农场对目标国家进行的规模化舆论操纵与仇恨信息投放，同时暴露平台审核与 AI 生成内容标识不足的治理漏洞。",
+  "why_valuable": "它为 AI 滥用、认知战与内容审核失效提供了一个具体可查的真实案例，有助于研究者、政策制定者与平台方理解生成式 AI 在极权宣传与信息污染中的新型风险。",
+  "tags": [
+    "AI",
+    "Misinformation",
+    "Hate Speech",
+    "Content Moderation",
+    "Generative AI"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-31T16:09:49.633303+00:00",
+  "updated_at": "2026-12-31T16:10:08.976993+00:00",
+  "published_to": []
+}

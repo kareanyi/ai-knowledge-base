@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261231-013",
+  "source": "rss",
+  "source_url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "title": "Performance Prompts",
+  "summary": "文章探讨如何利用结构化的性能提示词（Performance Prompts）来辅助性能分析与优化。根据现有标题和链接信息，其核心方向可能是通过明确的性能目标、上下文和诊断步骤，引导 AI 或工程人员更高效地定位系统瓶颈；由于未提供正文，无法确认具体方法和案例。",
+  "tech_stack": [
+    "AI",
+    "Prompt Engineering",
+    "Performance Engineering",
+    "System Optimization"
+  ],
+  "problem_solved": "解决性能分析中提示词不够明确、上下文不足以及难以系统化定位性能瓶颈的问题。",
+  "why_valuable": "结构化提示词可以提升性能诊断效率，并帮助团队以更一致、可复用的方式发现和解决系统性能问题。",
+  "tags": [
+    "Performance",
+    "Prompt Engineering",
+    "AI",
+    "Optimization",
+    "Diagnostics"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-31T16:09:23.035235+00:00",
+  "updated_at": "2026-12-31T16:10:08.976388+00:00",
+  "published_to": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rss-20261231-015",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51130763",
+  "title": "Tell HN: Happy New Year",
+  "summary": "这是一个发布于 Hacker News 的简短 Python 演示，通过 SymPy 的 nextprime 函数找到 2017 年之后的下一个素数。项目内容极简，重点在于展示 Python 数学计算库的基本用法以及社区对新年的庆祝。",
+  "tech_stack": [
+    "Python",
+    "SymPy",
+    "Hacker News"
+  ],
+  "problem_solved": "使用简单的 Python 调用快速计算并输出大于 2017 的下一个素数。",
+  "why_valuable": "它以极低门槛展示了 SymPy 与 Python 在数学计算和数论实验中的直观用法。",
+  "tags": [
+    "Python",
+    "SymPy",
+    "Mathematics",
+    "Prime Number"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-31T16:09:36.368030+00:00",
+  "updated_at": "2026-12-31T16:10:08.976693+00:00",
+  "published_to": []
+}

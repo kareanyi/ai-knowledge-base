@@ -1,0 +1,22 @@
+{
+  "id": "rss-20261231-012",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51131916",
+  "title": "4chan has now banned real pornography site-wide",
+  "summary": "4chan 更新了全站第 5 条规则，全面禁止发布包含可识别真实人物的色情图像或视频。政策同样适用于基于真人制作的 AI 深度伪造内容，但 2D 动漫和插画内容仍可在相应的 NSFW 版块发布。",
+  "tech_stack": [],
+  "problem_solved": "通过禁止未经同意传播真人色情内容及深度伪造，降低隐私侵犯、欺诈和潜在法律风险。",
+  "why_valuable": "这一政策明确了平台对真人色情内容和 AI 深度伪造的治理边界，并保留合法创作内容的发布空间。",
+  "tags": [
+    "Content Moderation",
+    "Deepfake",
+    "NSFW",
+    "Policy",
+    "AI Ethics"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-31T16:09:17.150728+00:00",
+  "updated_at": "2026-12-31T16:10:08.976236+00:00",
+  "published_to": []
+}

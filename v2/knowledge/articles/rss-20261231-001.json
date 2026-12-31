@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261231-001",
+  "source": "rss",
+  "source_url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+  "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+  "summary": "文章比较了 OpenAI 近期三个月的亏损规模与 Anthropic 历史上的累计亏损，聚焦头部人工智能公司的巨额资本投入和盈利能力压力。同时，标题指出 OpenAI 仍计划推进上市，引发市场对其财务状况、商业模式及公开上市前景的讨论。",
+  "tech_stack": [
+    "OpenAI",
+    "Anthropic",
+    "Generative AI",
+    "AI Infrastructure"
+  ],
+  "problem_solved": "通过对比两家头部 AI 公司的亏损数据，揭示大规模模型训练与算力投入带来的财务压力，并讨论其对 OpenAI 上市计划的影响。",
+  "why_valuable": "该内容为投资者判断 AI 行业的商业可持续性、估值逻辑和资本市场风险提供参考。",
+  "tags": [
+    "AI",
+    "Financial Analysis",
+    "OpenAI",
+    "Anthropic",
+    "IPO"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-31T16:08:11.220990+00:00",
+  "updated_at": "2026-12-31T16:10:08.967264+00:00",
+  "published_to": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rss-20261231-018",
+  "source": "rss",
+  "source_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "title": "Claude Sift Beacon Evidence",
+  "summary": "该 GitHub 仓库汇集了与 Claude 的 Sift、Beacon 机制或相关行为有关的文章、证据与可追溯资料，并附有 Hacker News 社区讨论链接。项目旨在为相关技术主张或调查结论提供公开、可核验的证据链，但现有摘要未展示其具体实现与研究方法。",
+  "tech_stack": [
+    "Claude",
+    "GitHub",
+    "Markdown"
+  ],
+  "problem_solved": "为涉及 Claude 的 Sift 和 Beacon 机制的技术主张提供集中、可追溯且可公开核验的证据。",
+  "why_valuable": "透明的证据归档有助于读者复核相关结论，并降低技术研究与社区讨论中的信息不确定性。",
+  "tags": [
+    "Claude",
+    "AI",
+    "Evidence",
+    "Research",
+    "GitHub"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-31T16:09:56.262890+00:00",
+  "updated_at": "2026-12-31T16:10:08.977166+00:00",
+  "published_to": []
+}

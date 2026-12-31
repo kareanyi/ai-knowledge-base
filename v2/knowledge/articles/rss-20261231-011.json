@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261231-011",
+  "source": "rss",
+  "source_url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+  "title": "Goodbye EC-256",
+  "summary": "文章题为“Goodbye EC-256”，核心主题很可能是讨论停止使用或弃用基于 NIST P-256（secp256r1）椭圆曲线的密码学方案。当前提供的内容仅包含文章链接和少量社区互动信息，因此无法确认其具体论证、实施范围及最终建议。",
+  "tech_stack": [
+    "Cryptography",
+    "Elliptic Curve Cryptography",
+    "NIST P-256",
+    "Public-Key Cryptography"
+  ],
+  "problem_solved": "它可能旨在说明继续依赖 EC-256 所面临的密码学、兼容性或长期安全性风险，并推动采用更现代的替代方案。",
+  "why_valuable": "对 EC-256 及其替代方案的评估能够影响密码库、协议设计和密钥迁移决策，从而提升系统的长期安全性。",
+  "tags": [
+    "Cryptography",
+    "EC-256",
+    "NIST",
+    "Security",
+    "Elliptic Curves"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2026-12-31T16:09:12.414622+00:00",
+  "updated_at": "2026-12-31T16:10:08.976081+00:00",
+  "published_to": []
+}

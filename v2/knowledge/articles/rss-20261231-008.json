@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261231-008",
+  "source": "rss",
+  "source_url": "https://ghuntley.com/quine/",
+  "title": "9,502 programming languages in one self-reproducing loop",
+  "summary": "该项目尝试在同一个自复现循环中串联 9,502 种编程语言，使程序能够生成、传递并重新执行自身的源代码。它探索了跨语言 quine、自复制程序以及自动化编译与执行机制的可能性。",
+  "tech_stack": [
+    "Quine",
+    "Polyglot",
+    "Compiler APIs",
+    "Interpreters",
+    "Git"
+  ],
+  "problem_solved": "通过统一的自复制执行链，让数千种编程语言参与同一个跨语言 quine 循环。",
+  "why_valuable": "它为研究编程语言互操作性、自复制计算、代码生成及大规模自动化编译测试提供了罕见且富有启发性的实验框架。",
+  "tags": [
+    "Quine",
+    "Self-Reproduction",
+    "Programming Languages",
+    "Polyglot",
+    "Code Generation"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2026-12-31T16:08:54.556996+00:00",
+  "updated_at": "2026-12-31T16:10:08.975556+00:00",
+  "published_to": []
+}

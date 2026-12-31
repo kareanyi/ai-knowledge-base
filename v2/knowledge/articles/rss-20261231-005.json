@@ -1,0 +1,23 @@
+{
+  "id": "rss-20261231-005",
+  "source": "rss",
+  "source_url": "https://dr-knz.net/ha/",
+  "title": "Home Assistant, beyond the light switch",
+  "summary": "文章围绕 Home Assistant 的进阶用法展开，主题不限于基础的灯光与开关控制，而是探索其在家庭自动化、传感器集成和场景编排方面的更多潜力。当前输入仅包含文章标题、链接及讨论区元数据，未提供正文，因此具体技术方案无法确认。",
+  "tech_stack": [
+    "Home Assistant"
+  ],
+  "problem_solved": "帮助用户从简单的设备开关控制进阶到更完整的家庭自动化场景构建。",
+  "why_valuable": "能够拓展智能家居的使用边界，并提升家庭环境的自动化、联动与可定制能力。",
+  "tags": [
+    "Home Automation",
+    "Smart Home",
+    "Home Assistant",
+    "Automation"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-31T16:08:35.649869+00:00",
+  "updated_at": "2026-12-31T16:10:08.974903+00:00",
+  "published_to": []
+}

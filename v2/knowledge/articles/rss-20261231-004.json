@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261231-004",
+  "source": "rss",
+  "source_url": "https://lwn.net/Articles/1117144/",
+  "title": "Niri 26.12 Released",
+  "summary": "Niri 26.12 是一次以 Wayland 桌面合成器 Niri 为核心的版本发布。Niri 由 Rust 构建，采用 Smithay 等现代 Wayland 组件，重点面向平铺式、滚动式窗口管理和高度可配置的 Linux 桌面体验。",
+  "tech_stack": [
+    "Rust",
+    "Wayland",
+    "Smithay",
+    "Linux",
+    "Wayland Protocols"
+  ],
+  "problem_solved": "为 Linux 用户提供现代、灵活且适合键盘操作的平铺式 Wayland 桌面环境。",
+  "why_valuable": "它推动 Linux 桌面从传统窗口管理走向可组合、可编程且Wayland 原生的现代工作流。",
+  "tags": [
+    "Wayland",
+    "Linux",
+    "Window Manager",
+    "Rust",
+    "Desktop"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-31T16:08:30.315101+00:00",
+  "updated_at": "2026-12-31T16:10:08.974647+00:00",
+  "published_to": []
+}

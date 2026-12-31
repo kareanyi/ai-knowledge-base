@@ -1,0 +1,28 @@
+{
+  "id": "rss-20261231-014",
+  "source": "rss",
+  "source_url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+  "title": "I just stole $960 from the lemmy.1095.me spambots",
+  "summary": "文章围绕 lemmy.1095.me 上的垃圾信息机器人展开，作者声称从中“窃取”了 960 美元，可能是为了揭示该机器人服务、账户安全或资金管理方面的漏洞。内容还包含该帖在 Fedia、HN 等平台上的讨论链接，以及社区评论和热度数据。",
+  "tech_stack": [
+    "Lemmy",
+    "Fediverse",
+    "ActivityPub",
+    "Spambots",
+    "Security Research"
+  ],
+  "problem_solved": "通过实际利用或验证问题，暴露 Lemmy 垃圾机器人系统在账户安全、自动化操作或资金处理方面的潜在缺陷。",
+  "why_valuable": "该案例提醒实例运营者审查第三方机器人、API 凭据和支付流程，避免自动化服务被滥用或造成资金损失。",
+  "tags": [
+    "Security",
+    "Lemmy",
+    "Spambots",
+    "Fediverse",
+    "Vulnerability"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2026-12-31T16:09:31.843124+00:00",
+  "updated_at": "2026-12-31T16:10:08.976538+00:00",
+  "published_to": []
+}

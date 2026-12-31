@@ -1,0 +1,27 @@
+{
+  "id": "rss-20261231-006",
+  "source": "rss",
+  "source_url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+  "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+  "summary": "美国通过首部针对战争与恐怖主义相关预测市场合约的专门法律，禁止此类事件合约，并加强对预测市场交易的监管。这可能重塑争议事件押注的合规边界，并对相关平台的业务与市场结构产生影响。",
+  "tech_stack": [
+    "Prediction Markets",
+    "Blockchain",
+    "RegTech",
+    "Financial Trading"
+  ],
+  "problem_solved": "通过限制与战争、恐怖主义相关的预测市场合约，降低争议性事件押注带来的法律、伦理及市场风险。",
+  "why_valuable": "这是美国首次以立法方式界定特定预测市场合约的禁区，为新兴交易市场的合规监管提供了重要先例。",
+  "tags": [
+    "Prediction Markets",
+    "Regulation",
+    "FinTech",
+    "Risk Management",
+    "US Law"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2026-12-31T16:08:43.011218+00:00",
+  "updated_at": "2026-12-31T16:10:08.975166+00:00",
+  "published_to": []
+}
