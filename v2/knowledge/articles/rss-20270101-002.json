@@ -1,0 +1,26 @@
+{
+  "id": "rss-20270101-002",
+  "source": "rss",
+  "source_url": "https://thrl.ing/",
+  "title": "Alternative Firmware for Oasis Mini Sand Tables",
+  "summary": "该项目为 Oasis Mini 沙盘提供替代固件，允许用户替换设备原厂软件并扩展其控制能力。现有内容仅包含项目链接和讨论区信息，具体功能、硬件适配范围与实现细节尚未披露。",
+  "tech_stack": [
+    "ESP32",
+    "C/C++",
+    "Firmware"
+  ],
+  "problem_solved": "通过提供可替换的替代固件，突破 Oasis Mini 沙盘原厂固件的功能与控制限制。",
+  "why_valuable": "替代固件可提升设备的开放性、可定制性和长期可维护性，为爱好者提供自主开发与扩展的可能。",
+  "tags": [
+    "Firmware",
+    "Embedded",
+    "Hardware",
+    "Open Source",
+    "Sand Table"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2027-01-01T16:30:35.365999+00:00",
+  "updated_at": "2027-01-01T16:32:26.445872+00:00",
+  "published_to": []
+}

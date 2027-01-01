@@ -1,0 +1,21 @@
+{
+  "id": "rss-20270101-004",
+  "source": "rss",
+  "source_url": "https://37signals.com/notice/2026-12-30/post-mortem",
+  "title": "We exposed customer account details on December 30",
+  "summary": "这是一篇关于 37signals 在 12 月 30 日意外暴露客户账户信息的复盘文章。现有内容仅提供文章链接及讨论数据，未披露具体受影响的数据类型、技术原因、修复措施或经验教训。",
+  "tech_stack": [],
+  "problem_solved": "通过公开事故复盘，分析客户账户信息泄露事件的原因、影响及后续整改措施。",
+  "why_valuable": "公开透明地披露安全事件并总结经验，有助于客户评估风险，也能为其他团队改进访问控制和事件响应机制提供参考。",
+  "tags": [
+    "Security",
+    "Data Exposure",
+    "Postmortem",
+    "Incident Response"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2027-01-01T16:30:45.415366+00:00",
+  "updated_at": "2027-01-01T16:32:26.452603+00:00",
+  "published_to": []
+}

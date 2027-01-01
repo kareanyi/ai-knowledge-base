@@ -1,0 +1,23 @@
+{
+  "id": "rss-20270101-012",
+  "source": "rss",
+  "source_url": "https://github.com/ianchitdas/Cadence",
+  "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+  "summary": "Cadence 是一款将全年 12 个月集中展示在单一屏幕上的年度规划工具，交互方式类似墙上日历，无需反复滚动即可浏览。它为需要长期规划、回顾时间线和同时管理多个目标的用户提供更直观的时间视图。",
+  "tech_stack": [
+    "Web"
+  ],
+  "problem_solved": "解决传统日历需要逐月翻页、难以同时掌握全年计划与重要时间节点的问题。",
+  "why_valuable": "全年任务的集中可视化能够降低规划成本，并帮助用户快速发现时间冲突、空白周期和目标之间的关系。",
+  "tags": [
+    "Calendar",
+    "Planning",
+    "Productivity",
+    "Web App"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-01T16:31:46.751009+00:00",
+  "updated_at": "2027-01-01T16:32:26.453650+00:00",
+  "published_to": []
+}

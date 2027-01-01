@@ -1,0 +1,27 @@
+{
+  "id": "rss-20270101-001",
+  "source": "rss",
+  "source_url": "https://vitez.me/functor-applicative-monad",
+  "title": "Functor, Applicative, Monad",
+  "summary": "文章围绕函数式编程中的 Functor、Applicative 与 Monad 展开，解释这些抽象概念的结构、层级关系及其在组合和处理上下文中的核心作用。内容旨在帮助读者理解它们为何构成函数式编程中处理副作用、错误和异步计算的重要基础。",
+  "tech_stack": [
+    "Haskell",
+    "函数式编程",
+    "范畴论",
+    "类型系统"
+  ],
+  "problem_solved": "为复杂数据上下文、错误处理及副作用的函数式组合提供一套抽象且可复用的类型化机制。",
+  "why_valuable": "掌握这些抽象有助于编写可组合、可预测且易于推理的函数式程序，并深入理解现代函数式编程范式。",
+  "tags": [
+    "Functor",
+    "Applicative",
+    "Monad",
+    "Functional Programming",
+    "Category Theory"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-01T16:30:30.714847+00:00",
+  "updated_at": "2027-01-01T16:32:26.445558+00:00",
+  "published_to": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rss-20270101-003",
+  "source": "rss",
+  "source_url": "https://timjansen.id/p/feed/post/21",
+  "title": "The frustrations of Show HN in the AI age",
+  "summary": "文章讨论 AI 时代 Show HN 社区所面临的新问题与挫折，重点可能涉及 AI 生成项目增多带来的同质化、真实性与质量判断困难。现有信息仅包含标题和社区互动数据，具体观点仍需阅读正文确认。",
+  "tech_stack": [
+    "Generative AI",
+    "Hacker News"
+  ],
+  "problem_solved": "分析 AI 普及背景下 Show HN 项目展示、创业发布与社区评价机制所面临的挑战。",
+  "why_valuable": "它促使开发者和社区思考如何识别 AI 项目的内容质量、技术真实性及实际创新价值。",
+  "tags": [
+    "AI",
+    "Show HN",
+    "Hacker News",
+    "Community",
+    "Product Launch"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2027-01-01T16:30:40.502229+00:00",
+  "updated_at": "2027-01-01T16:32:26.446037+00:00",
+  "published_to": []
+}

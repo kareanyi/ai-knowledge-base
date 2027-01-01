@@ -1,0 +1,28 @@
+{
+  "id": "rss-20270101-016",
+  "source": "rss",
+  "source_url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+  "title": "Keeping SSH keys off my laptop",
+  "summary": "文章探讨如何避免在笔记本电脑上保存 SSH 私钥，从而降低设备丢失或被入侵后凭据泄露的风险。其核心思路是将私钥隔离在硬件安全设备或受控的认证代理中，笔记本仅保留用于解锁和签名的临时凭据。",
+  "tech_stack": [
+    "SSH",
+    "Hardware Security Key",
+    "FIDO2",
+    "YubiKey",
+    "Linux"
+  ],
+  "problem_solved": "解决 SSH 私钥长期存储在本地设备上所带来的凭据泄露和设备失窃风险。",
+  "why_valuable": "通过将密钥操作与普通终端环境分离，攻击者即使获得笔记本访问权限，也更难直接提取或复用 SSH 私钥。",
+  "tags": [
+    "SSH",
+    "Security",
+    "Hardware Key",
+    "FIDO2",
+    "Key Management"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-01T16:32:11.136319+00:00",
+  "updated_at": "2027-01-01T16:32:26.454147+00:00",
+  "published_to": []
+}

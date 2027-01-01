@@ -1,0 +1,21 @@
+{
+  "id": "rss-20270101-007",
+  "source": "rss",
+  "source_url": "https://www.notrace.how/",
+  "title": "No Trace Project",
+  "summary": "No Trace Project 是一个旨在降低个人数字足迹的隐私服务，帮助用户移除被数据经纪商、人物搜索引擎或其他在线平台收集的个人信息。现有内容仅提供项目主页和 Hacker News 讨论链接，未展示具体功能、实现细节或效果数据。",
+  "tech_stack": [],
+  "problem_solved": "帮助用户删除在线公开及被聚合的个人信息，从而减少隐私泄露、垃圾营销和身份滥用风险。",
+  "why_valuable": "个人数据通常分散在大量难以逐一发现和删除的平台上，集中化的隐私清理工具可以显著降低用户维护数字隐私的成本。",
+  "tags": [
+    "Privacy",
+    "Digital Footprint",
+    "Data Removal",
+    "Personal Data"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2027-01-01T16:31:11.412943+00:00",
+  "updated_at": "2027-01-01T16:32:26.453084+00:00",
+  "published_to": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rss-20270101-019",
+  "source": "rss",
+  "source_url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+  "title": "Squid reveal a different evolutionary route to complex nervous systems",
+  "summary": "该研究揭示了鱿鱼在复杂神经系统演化过程中采取了不同于脊椎动物的发育路径。研究通过比较鱿鱼与脊椎动物的神经发育机制，展示了头足类动物独立演化出复杂大脑和神经系统的可能性。",
+  "tech_stack": [
+    "Comparative Genomics",
+    "Transcriptomics",
+    "Evolutionary Developmental Biology",
+    "Comparative Neuroscience",
+    "Cephalopod Biology"
+  ],
+  "problem_solved": "该研究解释了鱿鱼如何通过与脊椎动物不同的发育机制演化出高度复杂的神经系统。",
+  "why_valuable": "这些发现拓宽了人们对复杂大脑演化路径的理解，并为比较神经发育学提供了新的进化视角。",
+  "tags": [
+    "Neuroscience",
+    "Evolution",
+    "Cephalopods",
+    "Brain Development",
+    "Genomics"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-01T16:32:25.353746+00:00",
+  "updated_at": "2027-01-01T16:32:26.454451+00:00",
+  "published_to": []
+}

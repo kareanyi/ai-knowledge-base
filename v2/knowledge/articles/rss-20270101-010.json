@@ -1,0 +1,21 @@
+{
+  "id": "rss-20270101-010",
+  "source": "rss",
+  "source_url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+  "title": "How not to release historic source code (2024)",
+  "summary": "文章讨论发布历史源代码时容易忽略的准备工作，核心目标不是简单地公开代码，而是让代码得到妥善归档、能够验证与构建，并避免泄露凭据或敏感信息。当前输入仅包含标题、链接和讨论数据，未提供正文，因此无法确认文章涉及的具体项目与实现细节。",
+  "tech_stack": [],
+  "problem_solved": "指导历史软件项目的维护者以安全、可验证且便于长期保存的方式发布旧有源代码。",
+  "why_valuable": "历史代码的公开发布可促进软件考古、技术研究与长期保存，但处理不当可能造成泄密、许可证冲突或无法复现构建。",
+  "tags": [
+    "Source Code",
+    "Software Preservation",
+    "Release Management",
+    "Open Source"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2027-01-01T16:31:35.483073+00:00",
+  "updated_at": "2027-01-01T16:32:26.453433+00:00",
+  "published_to": []
+}

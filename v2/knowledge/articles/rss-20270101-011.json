@@ -1,0 +1,26 @@
+{
+  "id": "rss-20270101-011",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51145835",
+  "title": "Tell HN: You can't ever change your Anthropic email",
+  "summary": "文章指出 Anthropic 个人账户的绑定邮箱无法变更，即使原邮箱已被邮件服务商锁定，用户仍无法登录账户、接收通知或导出 Claude 订阅数据。该产品设计暴露出账户恢复机制和数据可移植性方面的安全与可用性缺陷。",
+  "tech_stack": [
+    "Anthropic Claude",
+    "Web Platform",
+    "Email Service"
+  ],
+  "problem_solved": "揭示了固定绑定邮箱机制在原邮箱失访时会导致账户不可恢复、订阅数据无法导出的问题。",
+  "why_valuable": "提醒 AI 订阅用户提前维护账户恢复方式，并促使服务商改进账户迁移、紧急支持和数据导出机制。",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Account Security",
+    "Data Portability",
+    "Product Design"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2027-01-01T16:31:40.646090+00:00",
+  "updated_at": "2027-01-01T16:32:26.453544+00:00",
+  "published_to": []
+}

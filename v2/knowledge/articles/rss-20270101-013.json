@@ -1,0 +1,27 @@
+{
+  "id": "rss-20270101-013",
+  "source": "rss",
+  "source_url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+  "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+  "summary": "文章讲述了一款在 Amazon 上销售的玩具手机被发现内置隐藏程序，能够定期向服务器签到并发送文本信息。文章重点揭示消费电子设备中不透明的网络通信与固件行为，并引发对隐私、安全和供应链透明度的关注。",
+  "tech_stack": [
+    "Amazon",
+    "Embedded Firmware",
+    "Text Messaging",
+    "Network Communication"
+  ],
+  "problem_solved": "揭示玩具手机等消费电子产品中未经用户明确了解的后台签到和短信发送行为，暴露潜在的隐私与安全风险。",
+  "why_valuable": "该案例提醒用户审查联网设备的固件和网络活动，并为厂商加强供应链透明度、设备安全测试及隐私披露提供参考。",
+  "tags": [
+    "IoT Security",
+    "Privacy",
+    "Reverse Engineering",
+    "Firmware",
+    "Supply Chain"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-01T16:31:52.835318+00:00",
+  "updated_at": "2027-01-01T16:32:26.453824+00:00",
+  "published_to": []
+}

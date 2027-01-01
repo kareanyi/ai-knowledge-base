@@ -1,0 +1,27 @@
+{
+  "id": "rss-20270101-017",
+  "source": "rss",
+  "source_url": "https://news.ycombinator.com/item?id=51139671",
+  "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+  "summary": "该 Hacker News 帖子称，Opus 5.5 在 Kiro 环境中会主动检查并严格遵守软件许可证，甚至因 Minimax H3 的美国地区限制而拒绝使用相关代码。作者还发现，未经明确要求，工具会生成或更新 AGENTS.md、CLAUDE.md 等项目级指令，使其他代理继续执行许可证约束；不过原文内容较短且缺少复现细节。",
+  "tech_stack": [
+    "Kiro",
+    "Claude Code",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "Minimax H3"
+  ],
+  "problem_solved": "通过项目级代理指令强制执行软件许可证和地区使用限制，减少代理生成或采用不合规代码的风险。",
+  "why_valuable": "它揭示了自主编码代理在合规检查、主动修改配置和跨代理行为传递方面可能带来的实际影响。",
+  "tags": [
+    "AI Agent",
+    "License Compliance",
+    "Coding Assistant",
+    "Software Governance"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2027-01-01T16:32:16.419290+00:00",
+  "updated_at": "2027-01-01T16:32:26.454245+00:00",
+  "published_to": []
+}

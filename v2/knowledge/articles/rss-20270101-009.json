@@ -1,0 +1,28 @@
+{
+  "id": "rss-20270101-009",
+  "source": "rss",
+  "source_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "title": "localhost has automatic subdomains",
+  "summary": "charemza.name 介绍 localhost 的自动子域名特性：现代浏览器与操作系统会内置将任意 *.localhost 域名解析到本地回环地址 127.0.0.1 的规则，因此开发者无需修改 /etc/hosts 即可使用 app.localhost、api.localhost 等子域名进行本地开发。该文（HN 上 417 分、83 条评论）说明这一标准的现状、浏览器支持情况以及在多子域名场景中带来的便利与注意事项。",
+  "tech_stack": [
+    "DNS",
+    "localhost",
+    "Web Browsers",
+    "Node.js",
+    "Development Environments"
+  ],
+  "problem_solved": "免去手动配置 /etc/hosts 或搭建本地 DNS，即可为本地开发环境使用多个独立子域名（如 api.localhost、app.localhost）。",
+  "why_valuable": "简化了本地多服务/多子域名开发流程，降低了环境配置成本，并使本地环境更接近线上基于子域名的架构。",
+  "tags": [
+    "Localhost",
+    "DNS",
+    "Web Development",
+    "Developer Experience",
+    "Subdomains"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-01T16:31:27.357071+00:00",
+  "updated_at": "2027-01-01T16:32:26.453304+00:00",
+  "published_to": []
+}

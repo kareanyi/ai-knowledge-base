@@ -1,0 +1,25 @@
+{
+  "id": "rss-20270101-006",
+  "source": "rss",
+  "source_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+  "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+  "summary": "文章探讨了硅谷对人工智能的狂热与宗教信仰之间的相似之处，聚焦技术叙事、群体信仰、仪式化表达和对未来近乎末日论的想象。作者并非单纯反对 AI，而是试图揭示产业化热情、权力结构与信仰体系如何共同塑造科技行业的话语。",
+  "tech_stack": [
+    "Artificial Intelligence",
+    "Generative AI"
+  ],
+  "problem_solved": "通过宗教与社会文化批评的视角，分析硅谷围绕 AI 形成的信仰化叙事及其对技术发展和社会认知的影响。",
+  "why_valuable": "它帮助读者区分 AI 的真实技术能力、商业利益与文化崇拜，避免被宗教式热情和末日叙事所误导。",
+  "tags": [
+    "AI",
+    "Silicon Valley",
+    "Religion",
+    "Tech Culture",
+    "Social Critique"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-01T16:31:03.617903+00:00",
+  "updated_at": "2027-01-01T16:32:26.452975+00:00",
+  "published_to": []
+}

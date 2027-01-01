@@ -1,0 +1,21 @@
+{
+  "id": "rss-20270101-018",
+  "source": "rss",
+  "source_url": "https://historyproblems.com/about",
+  "title": "Open Problems in History",
+  "summary": "Open Problems in History 是一个集中整理历史领域开放研究问题的网站，核心内容是按主题或时期列出现有历史研究中尚未解决的重要问题。页面同时提供关于项目和历史问题清单的入口，便于读者探索该领域的研究空白。",
+  "tech_stack": [],
+  "problem_solved": "帮助研究者和学习者快速了解历史学中尚未解决的关键问题及研究方向。",
+  "why_valuable": "它将分散的开放研究问题集中呈现，为历史研究、学术选题和深度学习提供了清晰入口。",
+  "tags": [
+    "History",
+    "Open Problems",
+    "Research",
+    "Education"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2027-01-01T16:32:20.979973+00:00",
+  "updated_at": "2027-01-01T16:32:26.454347+00:00",
+  "published_to": []
+}
