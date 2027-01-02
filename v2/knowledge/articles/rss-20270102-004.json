@@ -1,0 +1,27 @@
+{
+  "id": "rss-20270102-004",
+  "source": "rss",
+  "source_url": "https://42-decks.vercel.app/",
+  "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+  "summary": "该项目以 3D 剖面形式展示《星际迷航》中的企业号星舰 NCC-1701-D，让用户能够直观了解飞船的内部结构与各层布局。项目部署于 Vercel，并在 Hacker News 获得较高关注，但提供的内容未披露完整的实现细节。",
+  "tech_stack": [
+    "Three.js",
+    "WebGL",
+    "JavaScript",
+    "Vercel"
+  ],
+  "problem_solved": "将复杂的科幻星舰设计转化为可交互观察的 3D 剖面模型，降低理解和欣赏虚构飞船内部构造的门槛。",
+  "why_valuable": "它结合了科幻文化与交互式可视化，为爱好者、科幻界面设计者和 Web 图形开发者提供了具有参考价值的创意实现。",
+  "tags": [
+    "3D",
+    "WebGL",
+    "Star Trek",
+    "Visualization",
+    "Interactive"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-02T15:14:27.094444+00:00",
+  "updated_at": "2027-01-02T15:16:10.389245+00:00",
+  "published_to": []
+}

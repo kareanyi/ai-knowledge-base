@@ -1,0 +1,26 @@
+{
+  "id": "rss-20270102-013",
+  "source": "rss",
+  "source_url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+  "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+  "summary": "Internet Archive 宣布将 1931 年出版的《The Joy of Cooking》数字化并制作成 ePub，供手机或电子阅读器使用。文章面向希望以现代设备阅读经典食谱和烹饪指南的用户，并提供相关评论与讨论入口。",
+  "tech_stack": [
+    "ePub",
+    "e-ink",
+    "Internet Archive"
+  ],
+  "problem_solved": "让经典烹饪书籍摆脱实体印刷限制，方便读者在手机或电子阅读器上便携阅读。",
+  "why_valuable": "以开放、可携带的现代格式保存并传播具有历史价值的经典食谱，有助于扩大其可访问性与长期保存范围。",
+  "tags": [
+    "eBook",
+    "Digital Archive",
+    "Cooking",
+    "E-reader",
+    "Internet Archive"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-02T15:15:33.038271+00:00",
+  "updated_at": "2027-01-02T15:16:10.390012+00:00",
+  "published_to": []
+}

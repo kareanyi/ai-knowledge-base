@@ -1,0 +1,24 @@
+{
+  "id": "rss-20270102-008",
+  "source": "rss",
+  "source_url": "https://ghost.hack.build",
+  "title": "StarCraft Ghost Full Game Restored (Mostly)",
+  "summary": "该项目尝试恢复未正式发行的《星际争霸：幽灵》，并在网站中提供接近完整版本的可玩体验。标题中的“Mostly”表明部分游戏内容、机制或还原程度仍有待完善。",
+  "tech_stack": [
+    "Web"
+  ],
+  "problem_solved": "它让一款被取消且长期难以获取的《星际争霸：幽灵》游戏得到保存、修复并重新面向玩家开放。",
+  "why_valuable": "该项目既具有游戏历史与电子游戏保存价值，也为研究早期《星际争霸》技术和未完成项目的恢复提供了实践案例。",
+  "tags": [
+    "StarCraft",
+    "Game Restoration",
+    "Gaming",
+    "Preservation",
+    "Web"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-02T15:14:56.505568+00:00",
+  "updated_at": "2027-01-02T15:16:10.389675+00:00",
+  "published_to": []
+}

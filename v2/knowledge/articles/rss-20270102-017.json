@@ -1,0 +1,27 @@
+{
+  "id": "rss-20270102-017",
+  "source": "rss",
+  "source_url": "https://ooopsie.dev/",
+  "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+  "summary": "OoOpsie 是一个交互式乱序 CPU 流水线模拟器与可视化工具，用于展示乱序执行、推测、分支预测等现代处理器机制。项目提供多种 CPU 架构模型供用户实验，帮助理解复杂的处理器行为与性能特征；网站在开发过程中大量借助了 AI。",
+  "tech_stack": [
+    "WebAssembly",
+    "JavaScript/TypeScript",
+    "CPU Architecture Simulation",
+    "Interactive Data Visualization"
+  ],
+  "problem_solved": "将抽象且难以理解的乱序 CPU 执行流程转化为可交互、可视化的实验环境，降低现代处理器架构的学习与调试难度。",
+  "why_valuable": "通过在多种 CPU 架构上观察指令执行状态和流水线行为，使用户能够直观验证设计假设并学习真实处理器的关键机制。",
+  "tags": [
+    "CPU",
+    "Pipeline Simulator",
+    "Out-of-order Execution",
+    "Computer Architecture",
+    "Visualization"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2027-01-02T15:16:09.393625+00:00",
+  "updated_at": "2027-01-02T15:16:10.390243+00:00",
+  "published_to": []
+}

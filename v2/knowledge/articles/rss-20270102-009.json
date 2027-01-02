@@ -1,0 +1,27 @@
+{
+  "id": "rss-20270102-009",
+  "source": "rss",
+  "source_url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+  "title": "Stewart Brand has died",
+  "summary": "文章报道科技思想家、未来学家 Stewart Brand 去世。Brand 因创办《Whole Earth Catalog》、推动个人计算机与互联网文化发展，以及建立 The WELL 和 Global Business Network 等项目而闻名；页面还收录了相关报道存档与 Hacker News 讨论。",
+  "tech_stack": [
+    "Internet",
+    "Personal Computing",
+    "Online Communities",
+    "Digital Publishing"
+  ],
+  "problem_solved": "通过出版与社群项目传播新兴技术思想，并连接早期互联网及未来主义研究者。",
+  "why_valuable": "他的工作和项目深刻影响了互联网文化、可持续发展理念及科技未来主义的发展。",
+  "tags": [
+    "Obituary",
+    "Internet History",
+    "Futurism",
+    "Tech Culture",
+    "Whole Earth Catalog"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-02T15:15:03.358903+00:00",
+  "updated_at": "2027-01-02T15:16:10.389745+00:00",
+  "published_to": []
+}

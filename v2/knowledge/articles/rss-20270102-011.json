@@ -1,0 +1,26 @@
+{
+  "id": "rss-20270102-011",
+  "source": "rss",
+  "source_url": "https://spacexsi.com/legal/terms-of-service",
+  "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+  "summary": "文章分析 Grok 用户服务条款中一项具有重大影响的权利主张：平台声称对用户提交的作品拥有不可撤销的使用、复制和再分发权。该条款可能让用户在隐私保护、版权归属、内容训练及商业利用方面承担风险，但现有内容未提供具体条款原文或法律分析细节。",
+  "tech_stack": [
+    "Grok",
+    "xAI",
+    "Web"
+  ],
+  "problem_solved": "揭示 Grok 服务条款可能对用户内容的授权范围及知识产权归属产生广泛影响。",
+  "why_valuable": "帮助用户在使用 Grok 上传或发布内容前识别潜在的数据利用、版权和隐私风险。",
+  "tags": [
+    "Grok",
+    "Terms of Service",
+    "Copyright",
+    "Data Licensing",
+    "Privacy"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2027-01-02T15:15:16.718135+00:00",
+  "updated_at": "2027-01-02T15:16:10.389882+00:00",
+  "published_to": []
+}

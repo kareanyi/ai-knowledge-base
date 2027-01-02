@@ -1,0 +1,28 @@
+{
+  "id": "rss-20270102-014",
+  "source": "rss",
+  "source_url": "https://microsoft.github.io/TRELLIS.3/",
+  "title": "TRELLIS.3",
+  "summary": "TRELLIS.3 是微软推出的新一代 3D 生成项目，目标是在可扩展的统一框架中生成高质量、结构一致的三维资产。该项目受到较高关注，Hacker News 获得了 852 分和 263 条评论，但当前提供的内容仅包含标题、链接及社区热度数据，缺少具体方法与实验细节。",
+  "tech_stack": [
+    "Python",
+    "PyTorch",
+    "3D Gaussian Splatting",
+    "Diffusion Models",
+    "Neural Radiance Fields"
+  ],
+  "problem_solved": "解决高质量 3D 资产生成中输出格式多样、结构一致性不足以及生成流程难以统一扩展的问题。",
+  "why_valuable": "统一的 3D 生成与表示框架可显著降低内容创作、游戏开发和数字孪生等场景中制作复杂三维资产的门槛。",
+  "tags": [
+    "3D Generation",
+    "Generative AI",
+    "Diffusion",
+    "Gaussian Splatting",
+    "Open Source"
+  ],
+  "score": 8,
+  "status": "published",
+  "created_at": "2027-01-02T15:15:40.765013+00:00",
+  "updated_at": "2027-01-02T15:16:10.390069+00:00",
+  "published_to": []
+}

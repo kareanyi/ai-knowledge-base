@@ -1,0 +1,27 @@
+{
+  "id": "rss-20270102-006",
+  "source": "rss",
+  "source_url": "https://font.subf.dev/?v=8",
+  "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+  "summary": "Maple Mono 8 是一款开源的圆角等宽字体，支持可变字重，可通过官方网站浏览和获取。该项目兼顾现代视觉风格与等宽字体的代码排版需求，并开放字体资源供个人和商业使用。",
+  "tech_stack": [
+    "Variable Fonts",
+    "OpenType",
+    "Web",
+    "Font Design"
+  ],
+  "problem_solved": "为开发者和界面设计者提供兼具圆角外观、可变字重与等宽特性的开源字体选择。",
+  "why_valuable": "可定制的开源等宽字体既能提升代码和文本界面的可读性，也能减少对商业字体授权的依赖。",
+  "tags": [
+    "Typography",
+    "Open Source",
+    "Monospace Font",
+    "Variable Font",
+    "Font Design"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-02T15:14:41.136298+00:00",
+  "updated_at": "2027-01-02T15:16:10.389505+00:00",
+  "published_to": []
+}

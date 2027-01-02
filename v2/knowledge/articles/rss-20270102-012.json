@@ -1,0 +1,27 @@
+{
+  "id": "rss-20270102-012",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/2612.49265",
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "summary": "该项目探讨如何仅用约 18 KiB 字节的 C 语言代码实现语音检测，而不依赖 AI 模型。其核心方向可能是在资源受限的嵌入式设备上，利用轻量级信号处理完成关键词或语音活动检测。",
+  "tech_stack": [
+    "C",
+    "Digital Signal Processing",
+    "Embedded Systems",
+    "Audio Processing"
+  ],
+  "problem_solved": "在极小的存储与计算预算下实现无需 AI 模型的语音检测，适用于资源受限的低功耗设备。",
+  "why_valuable": "极小的代码体积可降低内存、算力和功耗需求，同时避免引入复杂的机器学习运行时。",
+  "tags": [
+    "Speech Detection",
+    "Embedded",
+    "Signal Processing",
+    "TinyML",
+    "C"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-02T15:15:24.471333+00:00",
+  "updated_at": "2027-01-02T15:16:10.389943+00:00",
+  "published_to": []
+}

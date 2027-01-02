@@ -1,0 +1,25 @@
+{
+  "id": "rss-20270102-005",
+  "source": "rss",
+  "source_url": "https://data.pewdiepie.com/",
+  "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+  "summary": "该项目发布了名为 Ajax 的微调模型，基于 Qwen 3.5 9B，由 PewDiePie 提供相关数据与资源。内容通过一个数据网站和 Hacker News 讨论页面展示该模型的发布信息，但未提供具体的训练方法、数据集构成或评测结果。",
+  "tech_stack": [
+    "Qwen 3.5 9B",
+    "LLM Fine-tuning"
+  ],
+  "problem_solved": "探索并展示基于 Qwen 3.5 9B 进行微调后的语言模型及其相关数据资源。",
+  "why_valuable": "它为研究社区提供了由个人创作者主导的开放模型实例，可用于了解微调模型的设计、发布与社区讨论流程。",
+  "tags": [
+    "LLM",
+    "Fine-tuning",
+    "Qwen",
+    "Open Model",
+    "Hacker News"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2027-01-02T15:14:34.329622+00:00",
+  "updated_at": "2027-01-02T15:16:10.389419+00:00",
+  "published_to": []
+}

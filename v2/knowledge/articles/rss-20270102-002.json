@@ -1,0 +1,23 @@
+{
+  "id": "rss-20270102-002",
+  "source": "rss",
+  "source_url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+  "title": "CoMaps release 2026.12.27 – Indoor maps",
+  "summary": "CoMaps 发布 2026.12.27 版本更新，主要内容聚焦于室内地图功能。现有材料仅包含发布说明链接及 Hacker News 讨论数据，未提供具体功能、实现方式或技术细节。",
+  "tech_stack": [
+    "Indoor Mapping"
+  ],
+  "problem_solved": "该版本旨在改进室内环境下的地图展示与定位导航体验。",
+  "why_valuable": "室内地图可弥补传统室外地图对复杂室内空间覆盖不足的问题，从而提升室内导航的实用性。",
+  "tags": [
+    "Indoor Maps",
+    "Mapping",
+    "Navigation",
+    "Release Notes"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2027-01-02T15:14:13.473370+00:00",
+  "updated_at": "2027-01-02T15:16:10.382928+00:00",
+  "published_to": []
+}

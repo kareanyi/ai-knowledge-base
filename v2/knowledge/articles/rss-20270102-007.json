@@ -1,0 +1,21 @@
+{
+  "id": "rss-20270102-007",
+  "source": "rss",
+  "source_url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+  "title": "Blood language: More sweat and tears than proper benchmarking",
+  "summary": "该内容指向一篇关于技术基准测试实践的文章，标题强调某项工作投入了大量时间与精力，却未能体现严谨、标准的 benchmarking 方法。文章可能对基准测试的设计、比较方法及其可信度提出批评，但现有信息未包含具体技术实现或实验细节。",
+  "tech_stack": [],
+  "problem_solved": "指出技术性能基准测试中常见的验证不足、方法不严谨和结果可能缺乏可信度的问题。",
+  "why_valuable": "有助于开发者识别不公平或不可靠的基准测试，并建立更严谨的性能评估流程。",
+  "tags": [
+    "Benchmarking",
+    "Performance Testing",
+    "Software Engineering",
+    "Methodology"
+  ],
+  "score": 6,
+  "status": "published",
+  "created_at": "2027-01-02T15:14:46.605384+00:00",
+  "updated_at": "2027-01-02T15:16:10.389598+00:00",
+  "published_to": []
+}

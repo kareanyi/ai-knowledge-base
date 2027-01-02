@@ -1,0 +1,22 @@
+{
+  "id": "rss-20270102-015",
+  "source": "rss",
+  "source_url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+  "title": "What if the bottleneck is software demand, not supply?",
+  "summary": "文章提出一个反直觉观点：软件行业当前的主要瓶颈可能不是开发工具、代码生成能力或技术人才供给，而是有效软件需求不足。它鼓励业界从“如何提高软件供给”转向审视用户是否真正需要这些软件，以及如何验证和激活需求。",
+  "tech_stack": [],
+  "problem_solved": "指出软件行业过度关注供给侧效率，却较少诊断和解决真实需求不足这一根本问题。",
+  "why_valuable": "该观点有助于技术团队和产品决策者重新评估优先级，避免在缺乏用户需求的情况下持续投入开发和 AI 自动化。",
+  "tags": [
+    "Software",
+    "Product Demand",
+    "Market Analysis",
+    "AI",
+    "Strategy"
+  ],
+  "score": 5,
+  "status": "published",
+  "created_at": "2027-01-02T15:15:48.278669+00:00",
+  "updated_at": "2027-01-02T15:16:10.390131+00:00",
+  "published_to": []
+}

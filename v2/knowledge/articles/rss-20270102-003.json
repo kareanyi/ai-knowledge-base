@@ -1,0 +1,27 @@
+{
+  "id": "rss-20270102-003",
+  "source": "rss",
+  "source_url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+  "title": "Greece becomes first EU country to ban social media for children under 15",
+  "summary": "希腊将成为欧盟首个禁止15岁以下儿童使用社交媒体的国家，相关政策旨在降低未成年人遭遇网络欺凌、不良内容成瘾和隐私风险的影响。文章还关联了 Hacker News 社区讨论，显示公众对这一监管措施的合法性、执行方式及潜在影响存在广泛关注。",
+  "tech_stack": [
+    "Social Media Platforms",
+    "Age Verification",
+    "Content Moderation",
+    "Digital Identity"
+  ],
+  "problem_solved": "通过限制未成年人接触社交媒体，减少网络欺凌、不良内容、网络成瘾和隐私泄露等数字安全风险。",
+  "why_valuable": "该政策为未成年人数字保护提供了具有显著约束力的监管先例，也可能推动欧盟及其他国家完善类似规则。",
+  "tags": [
+    "Social Media",
+    "Child Safety",
+    "Online Regulation",
+    "Age Verification",
+    "Digital Privacy"
+  ],
+  "score": 7,
+  "status": "published",
+  "created_at": "2027-01-02T15:14:20.419250+00:00",
+  "updated_at": "2027-01-02T15:16:10.383033+00:00",
+  "published_to": []
+}
